@@ -19,6 +19,7 @@ PLAYLISTS = [
     {"name": "JIOTV++",      "icon": "📡", "url": "https://stlittleqawesrdtyuytrhegwfds.higuifytdrseaw.workers.dev/m3u"},
     {"name": "SONY1",        "icon": "📺", "url": "https://sonydismthjgdtarsadfsghdjf.higuifytdrseaw.workers.dev/m3u"},
     {"name": "JIO-TV",      "icon": "📡", "url": "https://jiobkl.ytzinadabaad.workers.dev/"},
+    {"name": "JIOTV1",      "icon": "📡", "url": "https://jiostbplus.saregojo99.workers.dev/m3u"},
 ]
 
 OUTPUT_FILE = "Combined.m3u"
