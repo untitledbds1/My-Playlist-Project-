@@ -18,6 +18,7 @@ PLAYLISTS = [
     {"name": "Jio Hotstar", "icon": "⭐", "url": "https://sportlink-tv10.pages.dev/tstar.m3u"},
     {"name": "LiveEvents",     "icon": "🏏", "url": "https://kliv.in/live-events"}, 
     {"name": "JIOTV++",      "icon": "📡", "url": "https://stlittleqawesrdtyuytrhegwfds.higuifytdrseaw.workers.dev/m3u"},
+    {"name": "SONY1",        "icon": "📺", "url": "https://sonydismthjgdtarsadfsghdjf.higuifytdrseaw.workers.dev/m3u"},
 ]
 
 OUTPUT_FILE = "Combined.m3u"
