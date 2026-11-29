@@ -15,9 +15,10 @@ PLAYLISTS = [
     {"name": "SONY",        "icon": "📺", "url": "https://raw.githubusercontent.com/sportlive18/Sonyliv-Playlist-Autoupdate/refs/heads/main/sony.m3u"},
     {"name": "SUN",         "icon": "☀️", "url": "https://vk-playlist.pages.dev/sun.m3u"},
     {"name": "Jio Hotstar", "icon": "⭐", "url": "https://sportlink-tv10.pages.dev/tstar.m3u"},
-    {"name": "LiveEvents",     "icon": "🏏", "url": "https://kliv.in/live-events"}, 
-    {"name": "JIOTV++",      "icon": "📡", "url": "https://stlittleqawesrdtyuytrhegwfds.higuifytdrseaw.workers.dev/m3u"},
-    {"name": "SONY1",        "icon": "📺", "url": "https://sonydismthjgdtarsadfsghdjf.higuifytdrseaw.workers.dev/m3u"},
+    {"name": "PrimexSliv",  "icon": "📺", "url": "https://raw.githubusercontent.com/srhady/sonyliv_X_prime/refs/heads/main/live.m3u"},
+    {"name": "LiveEvents",  "icon": "🏏", "url": "https://kliv.in/live-events"}, 
+    {"name": "JIOTV++",     "icon": "📡", "url": "https://stlittleqawesrdtyuytrhegwfds.higuifytdrseaw.workers.dev/m3u"},
+    {"name": "SONY1",       "icon": "📺", "url": "https://sonydismthjgdtarsadfsghdjf.higuifytdrseaw.workers.dev/m3u"},
     {"name": "JIO-TV",      "icon": "📡", "url": "https://jiobkl.ytzinadabaad.workers.dev/"},
     {"name": "JIOTV1",      "icon": "📡", "url": "https://df6d.short.gy/sspjio.m3u"},
 ]
