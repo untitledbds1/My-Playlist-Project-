@@ -20,7 +20,9 @@ PLAYLISTS = [
     {"name": "JIOTV++",     "icon": "📡", "url": "https://stlittleqawesrdtyuytrhegwfds.higuifytdrseaw.workers.dev/m3u"},
     {"name": "SONY1",       "icon": "📺", "url": "https://sonydismthjgdtarsadfsghdjf.higuifytdrseaw.workers.dev/m3u"},
     {"name": "JIO-TV",      "icon": "📡", "url": "https://jiobkl.ytzinadabaad.workers.dev/"},
-    {"name": "JIOTV1",      "icon": "📡", "url": "https://df6d.short.gy/sspjio.m3u"},
+    {"name": "JIOTV1",      "icon": "📡", "url": "https://df6d.short.gy/io.m3u"},
+    {"name": "WowKidz",     "icon": "📡", "url": "https://raw.githubusercontent.com/untitledbds1/My-Playlist-Project-/refs/heads/main/wowkidz.m3u"},
+    {"name": "LiveEvents2", "icon": "📺", "url": "https://df6d.short.gy/ccxcvm.m3u"},
 ]
 
 OUTPUT_FILE = "Combined.m3u"
