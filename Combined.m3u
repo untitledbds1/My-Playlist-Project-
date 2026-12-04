@@ -2,7 +2,7 @@
 #===== Fancode (7 channels) =====
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Friday, 4 December 2026 at 7:29:36 pm
+#DATE:- Friday, 4 December 2026 at 8:44:33 pm
 
 #EXTINF:-1 tvg-id="4250653" tvg-name="South Africa Vs Bangladesh" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/SA_vs_BAN_ODI_2026_FC-WEB.jpg" tvg-language="English" group-title="Fancode",ENG | South Africa Vs Bangladesh
 https://in-mc-vod.fancode.com/mumbai/4250653_english_hls_68885284ec92350_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
@@ -10,18 +10,11 @@ https://in-mc-vod.fancode.com/mumbai/4250653_english_hls_68885284ec92350_1ta-di_
 #EXTINF:-1 tvg-id="4251066" tvg-name="Desert Vipers Vs Sharjah Warriorz" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251066_53162_DV_SW_FC-APP.jpg" tvg-language="English" group-title="Fancode",ENG | Desert Vipers Vs Sharjah Warriorz
 https://in-mc-vod.fancode.com/mumbai/4251066_english_hls_4c344897481406_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4250978" tvg-name="Al Khaleej Fc Vs Al Ittihad" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250978_53025_AKH_ITT_FC-App_1795077050604.png" tvg-language="English" group-title="Fancode",ENG | Al Khaleej Fc Vs Al Ittihad
-https://in-mc-vod.fancode.com/mumbai/4250978_english_hls_a13d3ede2c51791_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4250920" tvg-name="Muscat Shaheens  Women Vs Oca Strikers Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg" tvg-language="English" group-title="Fancode",ENG | Muscat Shaheens  Women Vs Oca Strikers Women
+https://in-mc-vod.fancode.com/mumbai/4250920_english_hls_3e10d6933f18301_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="139528" tvg-name="Practice 2" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/F1-ETIHAD-AIRWAYS-ABU-DHABI-GRAND-PRIX-2026-web.png" group-title="Fancode",[DRM] ENG | Practice 2
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"k":"5GERyDLKWF-d02sN7uU_yQ","kid":"2CsNOhzsRVKSxuojA9Q08Q","kty":"oct"}],"type":"temporary"}
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-#EXTVLCOPT:http-referrer=https://fancode.com/
-#EXTHTTP:{"user-agent":"ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1","referer":"https://fancode.com/"}
-https://in-mc-flive.fancode.com/mumbai/139528_english_dash_80652_1drmta-di_h264/index.mpd
+#EXTINF:-1 tvg-id="4250979" tvg-name="Al Ahli Saudi Fc Vs Al Faisaly Saudi" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250979_53025_AAS_ALF_FC-App_1795077050601.png" tvg-language="English" group-title="Fancode",ENG | Al Ahli Saudi Fc Vs Al Faisaly Saudi
+https://in-mc-vod.fancode.com/mumbai/4250979_english_hls_21cc946f7f68574_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4251318" tvg-name="Thailand Vs Maldives" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251318_53177_THA_MDV_fc-app.jpg" group-title="Fancode",Thailand Vs Maldives
 https://in-mc-vod.fancode.com/mumbai/4251318_english_hls_cb91e0937c56909_1ta-di_h264/1080p.m3u8
@@ -29,21 +22,21 @@ https://in-mc-vod.fancode.com/mumbai/4251318_english_hls_cb91e0937c56909_1ta-di_
 #EXTINF:-1 tvg-id="139527" tvg-name="[DRM] ENG | Practice 1" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/F1-ETIHAD-AIRWAYS-ABU-DHABI-GRAND-PRIX-2026-web.png" group-title="Fancode",[DRM] ENG | Practice 1
 https://in-mc-flive.fancode.com/mumbai/139527_english_dash_91090_1drmta-di_h264/index.mpd
 
-#===== SonyLIV (8 channels) =====
+#===== SonyLIV (10 channels) =====
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703125362934_ISL26_EBFC_vs_PunjabFC_landscape_thumb.jpg" group-title="SonyLIV", East Bengal FC vs Punjab FC - 4 Dec 2026 [ENG] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796436114~acl=/*~id=03796513129036601317364653713428~hmac=f1bd6ac30b0deb60164a9cc940c8ebddc6f0423c8c9088d5406a2c97fb2d2744
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796440984~acl=/*~id=17838434605057519308847492664035~hmac=b05bc2d865e9074314a0c663436e17045995167b2dc293aff3992dd8bd976716
 
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703125362934_ISL26_EBFC_vs_PunjabFC_landscape_thumb.jpg" group-title="SonyLIV", East Bengal FC vs Punjab FC - 4 Dec 2026 [HIN] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive0412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796436114~acl=/*~id=03796513129036601317364653713428~hmac=f1bd6ac30b0deb60164a9cc940c8ebddc6f0423c8c9088d5406a2c97fb2d2744
+https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive0412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796440984~acl=/*~id=17838434605057519308847492664035~hmac=b05bc2d865e9074314a0c663436e17045995167b2dc293aff3992dd8bd976716
 
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703125362934_ISL26_EBFC_vs_PunjabFC_landscape_thumb.jpg" group-title="SonyLIV", East Bengal FC vs Punjab FC - 4 Dec 2026 [BEN] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive0412/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796436114~acl=/*~id=03796513129036601317364653713428~hmac=f1bd6ac30b0deb60164a9cc940c8ebddc6f0423c8c9088d5406a2c97fb2d2744
+https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive0412/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796440984~acl=/*~id=17838434605057519308847492664035~hmac=b05bc2d865e9074314a0c663436e17045995167b2dc293aff3992dd8bd976716
 
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030529/1796281664543456_Zuffa-Boxing_Prelim-Main-Card_landscape_thumb.jpg" group-title="SonyLIV", Prelims & Main Card - 4 Dec 2026 [ENG] - Zuffa Boxing
-https://sonyeventsglobal.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796436114~acl=/*~id=03796513129036601317364653713428~hmac=f1bd6ac30b0deb60164a9cc940c8ebddc6f0423c8c9088d5406a2c97fb2d2744
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796440984~acl=/*~id=17838434605057519308847492664035~hmac=b05bc2d865e9074314a0c663436e17045995167b2dc293aff3992dd8bd976716
 
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611719504995_DP-World_27_Nedbank-Golf-Challenge_Day2_landscape_thumb.jpg" group-title="SonyLIV", Nedbank Golf Challenge - Day 2 - 4 Dec 2026 [ENG] - DP World Tour
-https://sonyeventsglobal.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796436114~acl=/*~id=03796513129036601317364653713428~hmac=f1bd6ac30b0deb60164a9cc940c8ebddc6f0423c8c9088d5406a2c97fb2d2744
+https://sonyeventsglobal.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796440984~acl=/*~id=17838434605057519308847492664035~hmac=b05bc2d865e9074314a0c663436e17045995167b2dc293aff3992dd8bd976716
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.dd61c24b-a091-4f34-b81c-7173b55c04db" tvg-name="Nedbank Golf Challenge - Day 2 - 4 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.dd61c24b-a091-4f34-b81c-7173b55c04db/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Nedbank Golf Challenge - Day 2 - 4 Dec 2026
 #KODIPROP:inputstream=inputstream.adaptive
@@ -57,18 +50,32 @@ https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/uiodbuw3wx/
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0165661fe6d22af7019bd82f5c797b9f:8ba65bf101c7275c0a1c5872596857fb
-https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/uz2wyn0jvs/out/v1/e4fc19d35abc4ca39984c42343da4ebc/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/uz2wyn0jvs/out/v1/e4fc19d35abc4ca39984c42343da4ebc/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.b2868bed-6d0e-4c7c-89f0-47893856019b" tvg-name="East Bengal FC vs Punjab FC - 4 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b2868bed-6d0e-4c7c-89f0-47893856019b/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",East Bengal FC vs Punjab FC - 4 Dec 2026
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4634d9dd0da89c52ee3021bc6096a671:474540a5a907b19e044ab3edbc72e918
-https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/uowwntb6fm/out/v1/d7e66dfd0cd641efa3b0b6f88ab5523a/cenc.mpd
+https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/uowwntb6fm/out/v1/d7e66dfd0cd641efa3b0b6f88ab5523a/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.1fe45320-9793-49be-87bd-fdd6de697401" tvg-name="Kon Honaar Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1fe45320-9793-49be-87bd-fdd6de697401/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Kon Honaar Crorepati
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f93631dcd02a31a70b3f6c7528ca577b:d9e393bc99b0565b2e229037cad18186
+https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/inx1joqmfd/out/v1/f285d3694e0e47e1832ddb5ae26327a5/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.ccb19975-5f85-4f99-99d8-38cfa954a55a" tvg-name="Kaun Banega Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.ccb19975-5f85-4f99-99d8-38cfa954a55a/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Kaun Banega Crorepati
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4e36f71bbed9122eec9aa4b250ed3bd9:ffbcd5ebfd6134118820a7fe917d4d65
+https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/enzedjofp3/out/v1/3aecfbe085ab4379ae5cfaf259aee47f/cenc.mpd
 
 #===== Willow (3 channels) =====
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:08:02 PM 04-12-2026
+#LAST_UPDATE:09:02 PM 04-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:2
@@ -86,7 +93,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kyviiznwbf/out/v1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cae87571dc1c5934c75f2babf333a4cb:14a5c4d6d3539c2cfe24cf498b9da4b6
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rxwrzbqvhd/out/v1/658390730ffa4c1eba07eb1bb42a2e5a/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rxwrzbqvhd/out/v1/658390730ffa4c1eba07eb1bb42a2e5a/cenc.mpd
 
 #===== Prime Video (3 channels) =====
 #DATE:- 03-12-2026 13:19
@@ -4125,7 +4132,7 @@ https://fastly.live.brightcove.com/1850722103624061910/ap-southeast-1/6195549636
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://chatgpt.hereisman.net/playlist/61127/load-playlist?&.m3u8
 
-#===== AMAIRA Cricket (21 channels) =====
+#===== AMAIRA Cricket (23 channels) =====
 #EXTINF:-1 tvg-id="B0HR9Z19YK" tvg-name="South Africa vs. Bangladesh" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.373c15a7-8824-4a64-a4bc-c84c6a09a2a3/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="AMAIRA Cricket",South Africa vs. Bangladesh
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -4138,13 +4145,13 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kyviiznwbf/out/v1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cae87571dc1c5934c75f2babf333a4cb:14a5c4d6d3539c2cfe24cf498b9da4b6
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rxwrzbqvhd/out/v1/658390730ffa4c1eba07eb1bb42a2e5a/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rxwrzbqvhd/out/v1/658390730ffa4c1eba07eb1bb42a2e5a/cenc.mpd
 #=================================
 #  Developed by: Monirul Islam
 #  Telegram: https://t.me/monirul_Islam_SM
 #  Telegram channel : https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-04 07:36:02 PM (BD Time)
-#  Live Channels Count: 109
+#  Last Updated: 2026-12-04 09:06:38 PM (BD Time)
+#  Live Channels Count: 115
 #=================================
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20Bangladesh.jpg" group-title="AMAIRA Cricket", South Africa Vs Bangladesh - WILLOW FHD
@@ -4211,11 +4218,21 @@ https://cdn03lhr-n.tamashaweb.com:8087/appcast/BANvsSAF-SVOD-abr/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20Bangladesh.jpg" group-title="AMAIRA Cricket", South Africa Vs Bangladesh - FANCODE [IND]
 https://in-mc-vod.fancode.com/mumbai/4250652_english_hls_f13b811eed34290_1ta-di_h264/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20Vs%20ILT20.jpg" group-title="AMAIRA Cricket", ILT20 Vs ILT20 - WILLOW FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5c90a66c4c90b906cc6569b7d1518336:d8e4818fd86361f9590f7b253c550ae4
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lqtrvhuixl/out/v1/29720bce6bb14162a3b11b1ebfa4c1d8/cenc.mpd
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20Vs%20ILT20.jpg" group-title="AMAIRA Cricket", ILT20 Vs ILT20 - TNT1UK SPORTS FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20Vs%20ILT20.jpg" group-title="AMAIRA Cricket", ILT20 Vs ILT20 - WILLOW ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5c90a66c4c90b906cc6569b7d1518336:d8e4818fd86361f9590f7b253c550ae4
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lqtrvhuixl/out/v1/29720bce6bb14162a3b11b1ebfa4c1d8/cenc.mpd
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20Vs%20ILT20.jpg" group-title="AMAIRA Cricket", ILT20 Vs ILT20 - FANCODE2 FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -4232,7 +4249,7 @@ http://103.205.132.29:8081/Unite8-sports-1/index.m3u8
 #KODIPROP:inputstream.adaptive.license_key=82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
 
-#===== AMAIRA Football (23 channels) =====
+#===== AMAIRA Football (27 channels) =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Real%20%C3%81vila%20CF%20Vs%20Getafe.jpg" group-title="AMAIRA Football", Real Ávila CF Vs Getafe - SHAHID AR AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=50a7f3afc00a40b38face4db639d0e4c:ad7000691326064706281a700b7d6714
@@ -4248,35 +4265,6 @@ http://193.47.62.41/hls/httt.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ab081a704aad41829b1123b09b6ecafd:dd51609092fff15e68b91debf5d591f9
 https://shahid-sports-1-enc.edgenextcdn.net/out/v1/0169cfa282614ebe97ef0201da87bb04/index.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Odisha%20FC%20Vs%20Bengaluru%20FC.jpg" group-title="AMAIRA Football", Odisha FC Vs Bengaluru FC - SONYLIV PPV -
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4db609bd3dfc8a248b89025e67593861:a337dd413d59c4e7e85f1ce944609708
-https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/vpomj28ors/out/v1/e14583fcca034a7aa4049c024cbeb00b/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Odisha%20FC%20Vs%20Bengaluru%20FC.jpg" group-title="AMAIRA Football", Odisha FC Vs Bengaluru FC - SERVER TV+ HD
-#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
-http://193.47.62.41/hls/JJ777AA.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/China%20Vs%20Malawi.jpg" group-title="AMAIRA Football", China Vs Malawi - SERVER TV+ HD
-#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
-http://193.47.62.41/hls/JJ777AAA.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Neom%20SC%20Vs%20Al-Kholood.jpg" group-title="AMAIRA Football", Neom SC Vs Al-Kholood - HD STREAMING.
-#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
-https://fhlsport956.cdq805neth.xyz/token-I0JykrmSKv-G6GF6y_Y5kTrQlMOHhX_jOHaox6YdETOks-LKHUFbA5QtqRJWWkkGQHzBwzNplfx4fJFNVhMK_JFkT0yyN4I.b/cfall/s2001/v3b/2q153p5snUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%3D/hedy/sx_1001634/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Neom%20SC%20Vs%20Al-Kholood.jpg" group-title="AMAIRA Football", Neom SC Vs Al-Kholood - SERVER TV+ HD
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel19.m3u8?
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Neom%20SC%20Vs%20Al-Kholood.jpg" group-title="AMAIRA Football", Neom SC Vs Al-Kholood - LOW QUALITY (USE VPN)
-#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
-http://193.47.62.50/hls/FAFAFA.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Ajman%20Vs%20United.jpg" group-title="AMAIRA Football", Ajman Vs United - SERVER TV+ HD
 #EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
@@ -4338,6 +4326,55 @@ http://193.47.62.41/hls/JJ777AA.m3u8
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel17.m3u8?
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Serbia%20U17%20Vs%20France%20U17.jpg" group-title="AMAIRA Football", Serbia U17 Vs France U17 - TSN5 SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Serbia%20U17%20Vs%20France%20U17.jpg" group-title="AMAIRA Football", Serbia U17 Vs France U17 - FOX2 SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Serbia%20U17%20Vs%20France%20U17.jpg" group-title="AMAIRA Football", Serbia U17 Vs France U17 - LOW QUALITY (USE VPN)
+#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
+http://193.47.62.50/hls/FAFAFAAAQQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Ahli%20Vs%20Al%20Faisaly.jpg" group-title="AMAIRA Football", Al-Ahli Vs Al Faisaly - FOX DEPORTES FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Ahli%20Vs%20Al%20Faisaly.jpg" group-title="AMAIRA Football", Al-Ahli Vs Al Faisaly - LOW QUALITY (USE VPN)
+#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
+http://193.47.62.50/hls/H666QQQQAAA.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Nasr%20Dubai%20Vs%20Shabab%20Al-Ahli%20Dubai.jpg" group-title="AMAIRA Football", Al-Nasr Dubai Vs Shabab Al-Ahli Dubai - SERVER TV+ HD
+#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
+http://193.47.62.50/hls/H666QQQQAAAQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Durban%20City%20FC%20Vs%20Azam%20FC.jpg" group-title="AMAIRA Football", Durban City FC Vs Azam FC - beIN SPORTS 1 FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Japan%20U17%20Vs%20Colombia%20U17.jpg" group-title="AMAIRA Football", Japan U17 Vs Colombia U17 - DSPORTS + FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/C%C3%B4te%20d%27Ivoire%20Vs%20Senegal.jpg" group-title="AMAIRA Football", Côte d'Ivoire Vs Senegal - SERVER TV+ HD
+https://file.genoads.com/ch1.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Algeria%20Vs%20Nigeria.jpg" group-title="AMAIRA Football", Algeria Vs Nigeria - SERVER TV+ HD
+https://file.genoads.com/ch1.m3u8
+
 #===== AMAIRA Motorsports (21 channels) =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Formula%201%20Vs%20Formula%201.jpg" group-title="AMAIRA Motorsports", Formula 1 Vs Formula 1 - FANCODE FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -4357,7 +4394,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Formula%201%20Vs%20Formula%201.jpg" group-title="AMAIRA Motorsports", Formula 1 Vs Formula 1 - FORMULA TV HD
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/61118/load-playlist-multi?
+https://chatgpt.hereisman.net/playlist/61789/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Formula%201%20Vs%20Formula%201.jpg" group-title="AMAIRA Motorsports", Formula 1 Vs Formula 1 - TSN2 SPORTS FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -4637,34 +4674,13 @@ https://dash2.antik.sk/stream/nvidia_eurosport2/playlist_cenc.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Snooker%20Vs%20Snooker.jpg" group-title="AMAIRA Other", Snooker Vs Snooker - EUROSPORT RU - AQ
 https://spovt.ru/bpk-tv/000002478/tve/index.m3u8
 
-#===== AMAIRA Prime Video Sports (7 channels) =====
+#===== AMAIRA Prime Video Sports (8 channels) =====
 #EXTINF:-1 tvg-id="B0HT5XN2HQ" tvg-name="ONE Friday Fights 181" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8819ec0e-6674-4645-9a2a-45485e914403/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",ONE Friday Fights 181
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd
-
-#EXTINF:-1 tvg-id="B0HT319PLT" tvg-name="Regional Showdown, Qualifying" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c95c52fe-ba1d-4a93-9da0-ee7384ffbd2b/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",Regional Showdown, Qualifying
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=08c7d255bdb53b54f38735c2529492f9:7eafb46d7206f2cb19ef0751e3466a5a
-https://ABAGKU5AAAAAAAAMBKGB3ZURKZJ7R.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprJoBuBhprErnuA2pjbG91ZGZyb250AngoZmlkOjAxYTI0MTI2LTRhNjMtNzJkMS05MzRlLTJjYTRjZWViNTdhNxkBOKEFoQJ4My9idmlwbmphY2Y3L291dC92MS82OTIzNWVmNjQ4NmI0OGUwYmJlZWEwMmIyMGZhYWMzZVggMvopoNFtx77aOBAyBq8AUh85EEh5hk4AuI8bvb54GPg/PDX/f1d5711e7938446f8ba77aa4cace74fe/v1/dash/159325541587/imdb_ottera_amzn1_dv_live_csid_610ccc26-479b-4d79-8c18-5ac0e6ceff38_us-west-2_pdx_dash_h264_none_stereo/startover/clients/dash/manipulated-manifest-pdx-prod/enc/bvipnjacf7/out/v1/69235ef6486b48e0bbeea02b20faac3e/9fa7e210-fc6b-4ad7-a49a-3c16fdde7928-cenc.mpd?aws.sessionId=3626b731-5a84-4e5c-9d70-007ee7fb4c96
-
-#EXTINF:-1 tvg-id="B0HQNNY2BL" tvg-name="Conah Walker vs Alexis Rocha" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.560a8cfb-82f2-4820-9fa6-aa35e323c42b/8/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",Conah Walker vs Alexis Rocha
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=99f2d8b38451875101393cfda6cc5e77:3d32bdfa5fe52cf74567eb20716b5a65
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qkvxe8ubng/out/v1/dcedefedc735415a9f9d36d3d3016629/cenc.mpd
-
-#EXTINF:-1 tvg-id="B0HSFH21KZ" tvg-name="Day 2" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.26ee822d-30b6-42c8-8a94-735e75cee2c0/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",Day 2
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5d6c647cd1b56550bd34349b68ec8c82:09f952780ba5b30bc222439aaa3ac09b
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/3e2jwzlivy/out/v1/8093f930120e4a9ca62422f5b18ded4f/cenc.mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd
 
 #EXTINF:-1 tvg-id="B0HM93QCJZ" tvg-name="LIVE: Nedbank Golf Challenge in Honour of Gary Player, Day 2" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.b2ce5d48-2a7f-4cd9-9b2e-c7ce1b1c4e28/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",LIVE: Nedbank Golf Challenge in Honour of Gary Player, Day 2
 #KODIPROP:inputstream=inputstream.adaptive
@@ -4673,21 +4689,49 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/3e2jwzlivy/
 #KODIPROP:inputstream.adaptive.license_key=9590ea43d0f770c24205e23440d8af8c:b127454380d8fffc3acd12575b2b4adb
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mnxueephr4/out/v1/b0eeb77d4e1f4b02b4e3325fd712267e/cenc.mpd
 
+#EXTINF:-1 tvg-id="B0HT319PLT" tvg-name="Regional Showdown, Qualifying" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c95c52fe-ba1d-4a93-9da0-ee7384ffbd2b/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",Regional Showdown, Qualifying
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=08c7d255bdb53b54f38735c2529492f9:7eafb46d7206f2cb19ef0751e3466a5a
+https://ABAGKU5AAAAAAAAMBKGB3ZURKZJ7R.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprJoBuBhprErnuA2pjbG91ZGZyb250AngoZmlkOjAxYTI0MTI2LTRhNjMtNzJkMS05MzRlLTJjYTRjZWViNTdhNxkBOKEFoQJ4My9idmlwbmphY2Y3L291dC92MS82OTIzNWVmNjQ4NmI0OGUwYmJlZWEwMmIyMGZhYWMzZVggMvopoNFtx77aOBAyBq8AUh85EEh5hk4AuI8bvb54GPg/PDX/f1d5711e7938446f8ba77aa4cace74fe/v1/dash/159325541587/imdb_ottera_amzn1_dv_live_csid_610ccc26-479b-4d79-8c18-5ac0e6ceff38_us-west-2_pdx_dash_h264_none_stereo/startover/clients/dash/manipulated-manifest-pdx-prod/enc/bvipnjacf7/out/v1/69235ef6486b48e0bbeea02b20faac3e/9fa7e210-fc6b-4ad7-a49a-3c16fdde7928-cenc.mpd?aws.sessionId=3626b731-5a84-4e5c-9d70-007ee7fb4c96
+
+#EXTINF:-1 tvg-id="B0HSFH21KZ" tvg-name="Day 2" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.26ee822d-30b6-42c8-8a94-735e75cee2c0/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",Day 2
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5d6c647cd1b56550bd34349b68ec8c82:09f952780ba5b30bc222439aaa3ac09b
+https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/3e2jwzlivy/out/v1/8093f930120e4a9ca62422f5b18ded4f/cenc.mpd
+
+#EXTINF:-1 tvg-id="B0H3FLVC1B" tvg-name="Winston-Salem State at Clark Atlanta" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8e7f2732-5c96-44b0-a971-5360e99aa3fa/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",Winston-Salem State at Clark Atlanta
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6670dbc6eb97a1c7fc6395d952fb00b7:72a3574c534811db5a4804695a184221
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ed2ez0prtb/out/v1/811d58e2ba00485eb2a4d5724a2ba196/cenc.mpd
+
+#EXTINF:-1 tvg-id="B0HS41R27Q" tvg-name="Snowbird Outlaw Nationals at Bradenton Motorsports Park" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.73ca3c9f-add0-4eae-b5c4-8afc0416aab3/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",Snowbird Outlaw Nationals at Bradenton Motorsports Park
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2bead1627019ccc863e138410a8893ad:9fcd23f01aaef2bcf9c5cb2907f86aca
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/piohtevobl/out/v1/5492835514884933abee7a9b852dd1af/cenc.mpd
+
 #EXTINF:-1 tvg-id="B0HR9Z19YK" tvg-name="South Africa vs. Bangladesh" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.373c15a7-8824-4a64-a4bc-c84c6a09a2a3/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",South Africa vs. Bangladesh
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=18923ed9e05486fd7eb501f0e549031f:0f6df1d7484875048f2b1f94cb42d15a
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kyviiznwbf/out/v1/a91cb57f7de9467d8e91aecaa3140f8a/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kyviiznwbf/out/v1/a91cb57f7de9467d8e91aecaa3140f8a/cenc.mpd
 
 #EXTINF:-1 tvg-id="B0HSBB9KPX" tvg-name="International League T20 2026 - 18th Match - Sharjah Warriorz vs Desert Vipers" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.bcfd7104-29f9-4d09-9229-034c1248fd93/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",International League T20 2026 - 18th Match - Sharjah Warriorz vs Desert Vipers
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cae87571dc1c5934c75f2babf333a4cb:14a5c4d6d3539c2cfe24cf498b9da4b6
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rxwrzbqvhd/out/v1/658390730ffa4c1eba07eb1bb42a2e5a/cenc.mpd
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rxwrzbqvhd/out/v1/658390730ffa4c1eba07eb1bb42a2e5a/cenc.mpd
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:08:02 PM 04-12-2026
+#LAST_UPDATE:09:02 PM 04-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:2
@@ -4704,7 +4748,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/
 #KODIPROP:inputstream.adaptive.license_key=2b8cd782fe332547063317b3f58de936:98c9c8f4e23e3a7a083d26857d5881ab
 https://hoast-plm.shop/playztv/links.php?id=tennistv1.mpd
 
-#===== AMAIRA primevideo (28 channels) =====
+#===== AMAIRA primevideo (30 channels) =====
 #EXTINF:-1 tvg-name="ONE Friday Fights 181 (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8819ec0e-6674-4645-9a2a-45485e914403/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",ONE Friday Fights 181 (Fastly Server)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -4732,76 +4776,6 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kkfdbi2d
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd
-
-#EXTINF:-1 tvg-name="Abu Dhabi: Practice 2" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.133dfca1-016e-4ce8-a763-0b4dac26603a/9/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/appletvus/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1607,885,234,117_kv6e4ed7a60d36179896a92487d4bec652_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Abu Dhabi: Practice 2
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9a5975de1e443a2a8c388a5178dd2447:30813dffeddbc04da14b2e313cb8b585
-https://ABAGKU5AAAAAAAAMM2JG5QJHGLWWW.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprJoBzBhprErnzA2pjbG91ZGZyb250AngoZmlkOjAxYTI0MTI2LTVmMDgtNzI2Zi04NDZmLTg5MDA3YjhjMWMzOBkBOKEFoQJ4My8wdW02emp6bmx0L291dC92MS8xZjNlNjFlMjU3ZGU0MTQ1OTJlMGVjMjZmNzM5MzQ1Y1ggNnw-On8mWz0H18aFvm_ikmZdYmITGuxjTtbKb58CFcg/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/0um6zjznlt/out/v1/1f3e61e257de414592e0ec26f739345c/c4eed67c-c31c-444c-9a70-635ad0e3cc79-cenc.mpd
-
-#EXTINF:-1 tvg-name="Regional Showdown, Qualifying" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c95c52fe-ba1d-4a93-9da0-ee7384ffbd2b/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Regional Showdown, Qualifying
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=08c7d255bdb53b54f38735c2529492f9:7eafb46d7206f2cb19ef0751e3466a5a
-https://ABAGKU5AAAAAAAAMBKGB3ZURKZJ7R.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprJoBuBhprErnuA2pjbG91ZGZyb250AngoZmlkOjAxYTI0MTI2LTRhNjMtNzJkMS05MzRlLTJjYTRjZWViNTdhNxkBOKEFoQJ4My9idmlwbmphY2Y3L291dC92MS82OTIzNWVmNjQ4NmI0OGUwYmJlZWEwMmIyMGZhYWMzZVggMvopoNFtx77aOBAyBq8AUh85EEh5hk4AuI8bvb54GPg/PDX/f1d5711e7938446f8ba77aa4cace74fe/v1/dash/159325541587/imdb_ottera_amzn1_dv_live_csid_610ccc26-479b-4d79-8c18-5ac0e6ceff38_us-west-2_pdx_dash_h264_none_stereo/startover/clients/dash/manipulated-manifest-pdx-prod/enc/bvipnjacf7/out/v1/69235ef6486b48e0bbeea02b20faac3e/9fa7e210-fc6b-4ad7-a49a-3c16fdde7928-cenc.mpd?aws.sessionId=3626b731-5a84-4e5c-9d70-007ee7fb4c96
-
-#EXTINF:-1 tvg-name="Conah Walker vs Alexis Rocha (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.560a8cfb-82f2-4820-9fa6-aa35e323c42b/8/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Conah Walker vs Alexis Rocha (Fastly Server)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=99f2d8b38451875101393cfda6cc5e77:3d32bdfa5fe52cf74567eb20716b5a65
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qkvxe8ubng/out/v1/dcedefedc735415a9f9d36d3d3016629/cenc.mpd
-
-#EXTINF:-1 tvg-name="Conah Walker vs Alexis Rocha (Amazon Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.560a8cfb-82f2-4820-9fa6-aa35e323c42b/8/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Conah Walker vs Alexis Rocha (Amazon Server)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=99f2d8b38451875101393cfda6cc5e77:3d32bdfa5fe52cf74567eb20716b5a65
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qkvxe8ubng/out/v1/dcedefedc735415a9f9d36d3d3016629/cenc.mpd
-
-#EXTINF:-1 tvg-name="Conah Walker vs Alexis Rocha (Cloudfront Server 1)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.560a8cfb-82f2-4820-9fa6-aa35e323c42b/8/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Conah Walker vs Alexis Rocha (Cloudfront Server 1)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=99f2d8b38451875101393cfda6cc5e77:3d32bdfa5fe52cf74567eb20716b5a65
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/qkvxe8ubng/out/v1/dcedefedc735415a9f9d36d3d3016629/cenc.mpd
-
-#EXTINF:-1 tvg-name="Conah Walker vs Alexis Rocha (Cloudfront Server 2)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.560a8cfb-82f2-4820-9fa6-aa35e323c42b/8/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Conah Walker vs Alexis Rocha (Cloudfront Server 2)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=99f2d8b38451875101393cfda6cc5e77:3d32bdfa5fe52cf74567eb20716b5a65
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/qkvxe8ubng/out/v1/dcedefedc735415a9f9d36d3d3016629/cenc.mpd
-
-#EXTINF:-1 tvg-name="Day 2 (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.26ee822d-30b6-42c8-8a94-735e75cee2c0/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Day 2 (Fastly Server)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5d6c647cd1b56550bd34349b68ec8c82:09f952780ba5b30bc222439aaa3ac09b
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/3e2jwzlivy/out/v1/8093f930120e4a9ca62422f5b18ded4f/cenc.mpd
-
-#EXTINF:-1 tvg-name="Day 2 (Amazon Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.26ee822d-30b6-42c8-8a94-735e75cee2c0/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Day 2 (Amazon Server)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5d6c647cd1b56550bd34349b68ec8c82:09f952780ba5b30bc222439aaa3ac09b
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/3e2jwzlivy/out/v1/8093f930120e4a9ca62422f5b18ded4f/cenc.mpd
-
-#EXTINF:-1 tvg-name="Day 2 (Cloudfront Server 1)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.26ee822d-30b6-42c8-8a94-735e75cee2c0/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Day 2 (Cloudfront Server 1)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5d6c647cd1b56550bd34349b68ec8c82:09f952780ba5b30bc222439aaa3ac09b
-https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/3e2jwzlivy/out/v1/8093f930120e4a9ca62422f5b18ded4f/cenc.mpd
-
-#EXTINF:-1 tvg-name="Day 2 (Cloudfront Server 2)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.26ee822d-30b6-42c8-8a94-735e75cee2c0/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Day 2 (Cloudfront Server 2)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5d6c647cd1b56550bd34349b68ec8c82:09f952780ba5b30bc222439aaa3ac09b
-https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/3e2jwzlivy/out/v1/8093f930120e4a9ca62422f5b18ded4f/cenc.mpd
 
 #EXTINF:-1 tvg-name="LIVE: Nedbank Golf Challenge in Honour of Gary Player, Day 2 (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.b2ce5d48-2a7f-4cd9-9b2e-c7ce1b1c4e28/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",LIVE: Nedbank Golf Challenge in Honour of Gary Player, Day 2 (Fastly Server)
 #KODIPROP:inputstream=inputstream.adaptive
@@ -4831,12 +4805,96 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mnxueeph
 #KODIPROP:inputstream.adaptive.license_key=9590ea43d0f770c24205e23440d8af8c:b127454380d8fffc3acd12575b2b4adb
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mnxueephr4/out/v1/b0eeb77d4e1f4b02b4e3325fd712267e/cenc.mpd
 
-#EXTINF:-1 tvg-name="Abu Dhabi: Practice 2 (Sky Sports)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.b434c7ee-e805-4109-a56e-0f97fba53eb9/9/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/appletvus/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1607,885,234,117_kv6e4ed7a60d36179896a92487d4bec652_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Abu Dhabi: Practice 2 (Sky Sports)
+#EXTINF:-1 tvg-name="Regional Showdown, Qualifying" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c95c52fe-ba1d-4a93-9da0-ee7384ffbd2b/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Regional Showdown, Qualifying
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d6f03ceb1e3ec2e83ecbe884f0c93109:9421229c94ab51c45886a5b7455804ff
-https://a161live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprJoByBhprErnyA2Zha2FtYWkCeChmaWQ6MDFhMjQxMjYtNWMxZS03MWY3LWI0NzUtMTIwOGNhMzFhODUwGQE4oQWhAngzLzN5YW1sYThmYTYvb3V0L3YxL2YzNTUwM2M3NzZiNDQ0NTQ4OGE1YjdjMzJlYzg5NjQyWCBYCvAolW1dZqHrTj3YJ_7q5PjvZ2Z57yzJzkdl8BNtsQ/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/3yamla8fa6/out/v1/f35503c776b4445488a5b7c32ec89642/a95ef8cd-f6b3-4bc2-870e-ba919bea5c9e-cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=08c7d255bdb53b54f38735c2529492f9:7eafb46d7206f2cb19ef0751e3466a5a
+https://ABAGKU5AAAAAAAAMBKGB3ZURKZJ7R.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprJoBuBhprErnuA2pjbG91ZGZyb250AngoZmlkOjAxYTI0MTI2LTRhNjMtNzJkMS05MzRlLTJjYTRjZWViNTdhNxkBOKEFoQJ4My9idmlwbmphY2Y3L291dC92MS82OTIzNWVmNjQ4NmI0OGUwYmJlZWEwMmIyMGZhYWMzZVggMvopoNFtx77aOBAyBq8AUh85EEh5hk4AuI8bvb54GPg/PDX/f1d5711e7938446f8ba77aa4cace74fe/v1/dash/159325541587/imdb_ottera_amzn1_dv_live_csid_610ccc26-479b-4d79-8c18-5ac0e6ceff38_us-west-2_pdx_dash_h264_none_stereo/startover/clients/dash/manipulated-manifest-pdx-prod/enc/bvipnjacf7/out/v1/69235ef6486b48e0bbeea02b20faac3e/9fa7e210-fc6b-4ad7-a49a-3c16fdde7928-cenc.mpd?aws.sessionId=3626b731-5a84-4e5c-9d70-007ee7fb4c96
+
+#EXTINF:-1 tvg-name="Day 2 (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.26ee822d-30b6-42c8-8a94-735e75cee2c0/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Day 2 (Fastly Server)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5d6c647cd1b56550bd34349b68ec8c82:09f952780ba5b30bc222439aaa3ac09b
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/3e2jwzlivy/out/v1/8093f930120e4a9ca62422f5b18ded4f/cenc.mpd
+
+#EXTINF:-1 tvg-name="Day 2 (Amazon Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.26ee822d-30b6-42c8-8a94-735e75cee2c0/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Day 2 (Amazon Server)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5d6c647cd1b56550bd34349b68ec8c82:09f952780ba5b30bc222439aaa3ac09b
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/3e2jwzlivy/out/v1/8093f930120e4a9ca62422f5b18ded4f/cenc.mpd
+
+#EXTINF:-1 tvg-name="Day 2 (Cloudfront Server 1)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.26ee822d-30b6-42c8-8a94-735e75cee2c0/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Day 2 (Cloudfront Server 1)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5d6c647cd1b56550bd34349b68ec8c82:09f952780ba5b30bc222439aaa3ac09b
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/3e2jwzlivy/out/v1/8093f930120e4a9ca62422f5b18ded4f/cenc.mpd
+
+#EXTINF:-1 tvg-name="Day 2 (Cloudfront Server 2)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.26ee822d-30b6-42c8-8a94-735e75cee2c0/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Day 2 (Cloudfront Server 2)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5d6c647cd1b56550bd34349b68ec8c82:09f952780ba5b30bc222439aaa3ac09b
+https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/3e2jwzlivy/out/v1/8093f930120e4a9ca62422f5b18ded4f/cenc.mpd
+
+#EXTINF:-1 tvg-name="Winston-Salem State at Clark Atlanta (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8e7f2732-5c96-44b0-a971-5360e99aa3fa/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Winston-Salem State at Clark Atlanta (Fastly Server)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6670dbc6eb97a1c7fc6395d952fb00b7:72a3574c534811db5a4804695a184221
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ed2ez0prtb/out/v1/811d58e2ba00485eb2a4d5724a2ba196/cenc.mpd
+
+#EXTINF:-1 tvg-name="Winston-Salem State at Clark Atlanta (Amazon Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8e7f2732-5c96-44b0-a971-5360e99aa3fa/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Winston-Salem State at Clark Atlanta (Amazon Server)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6670dbc6eb97a1c7fc6395d952fb00b7:72a3574c534811db5a4804695a184221
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ed2ez0prtb/out/v1/811d58e2ba00485eb2a4d5724a2ba196/cenc.mpd
+
+#EXTINF:-1 tvg-name="Winston-Salem State at Clark Atlanta (Cloudfront Server 1)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8e7f2732-5c96-44b0-a971-5360e99aa3fa/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Winston-Salem State at Clark Atlanta (Cloudfront Server 1)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6670dbc6eb97a1c7fc6395d952fb00b7:72a3574c534811db5a4804695a184221
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ed2ez0prtb/out/v1/811d58e2ba00485eb2a4d5724a2ba196/cenc.mpd
+
+#EXTINF:-1 tvg-name="Winston-Salem State at Clark Atlanta (Cloudfront Server 2)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8e7f2732-5c96-44b0-a971-5360e99aa3fa/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Winston-Salem State at Clark Atlanta (Cloudfront Server 2)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6670dbc6eb97a1c7fc6395d952fb00b7:72a3574c534811db5a4804695a184221
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ed2ez0prtb/out/v1/811d58e2ba00485eb2a4d5724a2ba196/cenc.mpd
+
+#EXTINF:-1 tvg-name="Snowbird Outlaw Nationals at Bradenton Motorsports Park (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.73ca3c9f-add0-4eae-b5c4-8afc0416aab3/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Snowbird Outlaw Nationals at Bradenton Motorsports Park (Fastly Server)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2bead1627019ccc863e138410a8893ad:9fcd23f01aaef2bcf9c5cb2907f86aca
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/piohtevobl/out/v1/5492835514884933abee7a9b852dd1af/cenc.mpd
+
+#EXTINF:-1 tvg-name="Snowbird Outlaw Nationals at Bradenton Motorsports Park (Amazon Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.73ca3c9f-add0-4eae-b5c4-8afc0416aab3/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Snowbird Outlaw Nationals at Bradenton Motorsports Park (Amazon Server)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2bead1627019ccc863e138410a8893ad:9fcd23f01aaef2bcf9c5cb2907f86aca
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/piohtevobl/out/v1/5492835514884933abee7a9b852dd1af/cenc.mpd
+
+#EXTINF:-1 tvg-name="Snowbird Outlaw Nationals at Bradenton Motorsports Park (Cloudfront Server 1)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.73ca3c9f-add0-4eae-b5c4-8afc0416aab3/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Snowbird Outlaw Nationals at Bradenton Motorsports Park (Cloudfront Server 1)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2bead1627019ccc863e138410a8893ad:9fcd23f01aaef2bcf9c5cb2907f86aca
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/piohtevobl/out/v1/5492835514884933abee7a9b852dd1af/cenc.mpd
+
+#EXTINF:-1 tvg-name="Snowbird Outlaw Nationals at Bradenton Motorsports Park (Cloudfront Server 2)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.73ca3c9f-add0-4eae-b5c4-8afc0416aab3/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Snowbird Outlaw Nationals at Bradenton Motorsports Park (Cloudfront Server 2)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2bead1627019ccc863e138410a8893ad:9fcd23f01aaef2bcf9c5cb2907f86aca
+https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/piohtevobl/out/v1/5492835514884933abee7a9b852dd1af/cenc.mpd
 
 #EXTINF:-1 tvg-name="South Africa vs. Bangladesh (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.373c15a7-8824-4a64-a4bc-c84c6a09a2a3/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",South Africa vs. Bangladesh (Fastly Server)
 #KODIPROP:inputstream=inputstream.adaptive
@@ -4901,10 +4959,10 @@ https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rxwrzbqvh
 #KODIPROP:inputstream.adaptive.license_key=fa9a6943de406bc477520e41407752e1:bd7bc05a42f241db2adf6aec88576629
 https://a59live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprJo57BhprEsf7A2Zha2FtYWkCeChmaWQ6MDFhMjQxNWQtMmRkYi03MGFjLTlmMWQtZGRiNGU0ZDU3OGEwGQE4oQWhAngzLzZ1aGhybDViZnkvb3V0L3YxLzA5M2RiYTEyNzk1ODRmZWRiYzc0ZmMwMTI3OTFmYTJkWCBrNabGnk2bUfVgqLKS1zU1Q9RcOmkIUngEThBSWHREEA/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/6uhhrl5bfy/out/v1/093dba1279584fedbc74fc012791fa2d/3f7b4819-4124-409c-a153-afb16d107b4c-cenc.mpd
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:08:02 PM 04-12-2026
+#LAST_UPDATE:09:02 PM 04-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:10
+#LIVE_COUNT:9
 #UPCOMING_COUNT:0
 
 #===== Assamese (17 channels) =====
@@ -9861,11 +9919,11 @@ https://livestream.sunnxt.com/a4b4f71a8b4344f3a280e906657a517a/GeminiLifeB_IN_in
 https://livestream.sunnxt.com/1893b9ab790747cb80a584873a608dcb/KochuTVB_IN_index.mpd
 
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:08:01 PM 04-12-2026
+#LAST_UPDATE:09:01 PM 04-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:3
-#UPCOMING_COUNT:17
+#LIVE_COUNT:5
+#UPCOMING_COUNT:15
 
 <!DOCTYPE html>
 <html>
@@ -9928,7 +9986,7 @@ https://livestream.sunnxt.com/1893b9ab790747cb80a584873a608dcb/KochuTVB_IN_index
 </g>
 </svg>
 </a>
-<a class="tgme_head_right_btn" href="//telegram.org/dl?tme=f0ba5c30ef0b5443dd_883133769610473155">
+<a class="tgme_head_right_btn" href="//telegram.org/dl?tme=bc1152d3fddff6127e_12895790596913633116">
 Download
 </a>
 </div>
@@ -10003,7 +10061,7 @@ toggleTheme(e.matches);
 </script>
 </body>
 </html>
-<!-- page generated in 5.3ms -->
+<!-- page generated in 6.34ms -->
 
 #===== Punjabi (43 channels) =====
 #EXTINF:-1 tvg-id="517" tvg-name="Chardikla Time TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Chardikla_Time_TV.png" group-title="Punjabi", Chardikla Time TV
@@ -10331,9 +10389,9 @@ https://df6d.short.gy/chuum
 # Developer      : MD ANAMUL HOQUE
 # Telegram       : https://t.me/ireentv
 # Website        : https://anamul.pages.dev
-# Channels Amount: 11
-# Live Count     : 11
-# Last Update    : 08:03 PM 04-12-2026 BST
+# Channels Amount: 10
+# Live Count     : 10
+# Last Update    : 09:16 PM 04-12-2026 BST
 
 #===== Sony Live (23 channels) =====
 #EXTINF:-1 tvg-name="Sony Entertainment Television HD" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_HD.png" group-title="Sony Live",Sony Entertainment Television HD
