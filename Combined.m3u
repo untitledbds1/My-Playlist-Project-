@@ -2,7 +2,7 @@
 #===== Fancode (8 channels) =====
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Sunday, 6 December 2026 at 5:59:32 pm
+#DATE:- Sunday, 6 December 2026 at 7:44:29 pm
 
 #EXTINF:-1 tvg-id="4251068" tvg-name="Sharjah Warriorz Vs Mi Emirates" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251068_53162_MIE_SW_FC-APP.jpg" tvg-language="English" group-title="Fancode",ENG | Sharjah Warriorz Vs Mi Emirates
 https://in-mc-vod.fancode.com/mumbai/4251068_english_hls_d697d6477b3740_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
@@ -10,8 +10,8 @@ https://in-mc-vod.fancode.com/mumbai/4251068_english_hls_d697d6477b3740_1ta-di_h
 #EXTINF:-1 tvg-id="4251093" tvg-name="Muscat Thunderers Vs Yalla Shabab Giants" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251093_53163_MUT_YSG_fc-App.jpg" tvg-language="English" group-title="Fancode",ENG | Muscat Thunderers Vs Yalla Shabab Giants
 https://in-mc-vod.fancode.com/mumbai/4251093_english_hls_0d7257c7fa32817_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4250023" tvg-name="Burnley Vs Preston North End F.c." tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250023_52993_BUR_PST_fc-web.jpg" tvg-language="English" group-title="Fancode",ENG | Burnley Vs Preston North End F.c.
-https://in-mc-vod.fancode.com/mumbai/4250023_english_hls_07a9f2b0cb59722_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251069" tvg-name="Desert Vipers Vs Dubai Capitals" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251069_53162_DV_DC_FC-APP.jpg" tvg-language="English" group-title="Fancode",ENG | Desert Vipers Vs Dubai Capitals
+https://in-mc-vod.fancode.com/mumbai/4251069_english_hls_6f109413f571623_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4247717" tvg-name="Ca Osasuna Vs Elche Cf" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247717_53004_OSN_ELC_FC-App.png" group-title="Fancode",[DRM] ENG | Ca Osasuna Vs Elche Cf
 #KODIPROP:inputstream=inputstream.adaptive
@@ -46,27 +46,18 @@ https://in-mc-flive.fancode.com/mumbai/139531_hindi_dash_64055_1drmta-di_h264/in
 #EXTINF:-1 tvg-id="4249867" tvg-name="Sydney Fc Vs Melbourne Victory" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249867_53101_SYD_MLV_fc-Web_1792223293951.jpg" group-title="Fancode",Sydney Fc Vs Melbourne Victory
 https://in-mc-vod.fancode.com/mumbai/4249867_english_hls_cc13b0c9ff90315_1ta-di_h264/1080p.m3u8
 
-#===== SonyLIV (9 channels) =====
+#===== SonyLIV (6 channels) =====
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030264/1795893981348109_ISL_NorthEast_United_vs_Chennaiyin_live_landscape_thumb.jpg" group-title="SonyLIV", NorthEast United FC vs Chennaiyin FC - 6 Dec 2026 [ENG] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796606386~acl=/*~id=77622482082629550858301233793700~hmac=e2e47175ed2485916a9d0cc0b18d0bc9066728d8dc34f9e566c04a468bc8fc10
+https://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796610027~acl=/*~id=68245139692973360508545934626506~hmac=d5f95a6f98ab97d769cfffd31c9c3171b30f35afc97f041e98bbacaab9bdac61
 
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030264/1795893981348109_ISL_NorthEast_United_vs_Chennaiyin_live_landscape_thumb.jpg" group-title="SonyLIV", NorthEast United FC vs Chennaiyin FC - 6 Dec 2026 [HIN] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796606386~acl=/*~id=77622482082629550858301233793700~hmac=e2e47175ed2485916a9d0cc0b18d0bc9066728d8dc34f9e566c04a468bc8fc10
+https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796610027~acl=/*~id=68245139692973360508545934626506~hmac=d5f95a6f98ab97d769cfffd31c9c3171b30f35afc97f041e98bbacaab9bdac61
 
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030264/1795893981348109_ISL_NorthEast_United_vs_Chennaiyin_live_landscape_thumb.jpg" group-title="SonyLIV", NorthEast United FC vs Chennaiyin FC - 6 Dec 2026 [TAM] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796606386~acl=/*~id=77622482082629550858301233793700~hmac=e2e47175ed2485916a9d0cc0b18d0bc9066728d8dc34f9e566c04a468bc8fc10
-
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030263/1795892986628325_ISL_Kerala_Blasters_vs_Churchill_Brothers_live_landscape_thumb.jpg" group-title="SonyLIV", Kerala Blasters FC vs Churchill Brothers FC - 6 Dec 2026 [ENG] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796606386~acl=/*~id=77622482082629550858301233793700~hmac=e2e47175ed2485916a9d0cc0b18d0bc9066728d8dc34f9e566c04a468bc8fc10
-
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030263/1795892986628325_ISL_Kerala_Blasters_vs_Churchill_Brothers_live_landscape_thumb.jpg" group-title="SonyLIV", Kerala Blasters FC vs Churchill Brothers FC - 6 Dec 2026 [HIN] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2018458/footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796606386~acl=/*~id=77622482082629550858301233793700~hmac=e2e47175ed2485916a9d0cc0b18d0bc9066728d8dc34f9e566c04a468bc8fc10
-
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030263/1795892986628325_ISL_Kerala_Blasters_vs_Churchill_Brothers_live_landscape_thumb.jpg" group-title="SonyLIV", Kerala Blasters FC vs Churchill Brothers FC - 6 Dec 2026 [MAL] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2094587/footlive0612/MAL/std_lrh-800300010.m3u8?hdnea=exp=1796606386~acl=/*~id=77622482082629550858301233793700~hmac=e2e47175ed2485916a9d0cc0b18d0bc9066728d8dc34f9e566c04a468bc8fc10
+https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796610027~acl=/*~id=68245139692973360508545934626506~hmac=d5f95a6f98ab97d769cfffd31c9c3171b30f35afc97f041e98bbacaab9bdac61
 
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611721532195_DP-World_27_Nedbank-Golf-Challenge_Day4_landscape_thumb.jpg" group-title="SonyLIV", Nedbank Golf Challenge - Day 4 - 6 Dec 2026 [ENG] - DP World Tour
-https://sonyeventsglobal.akamaized.net/hls/live/2120308/Golf_Ned0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796606386~acl=/*~id=77622482082629550858301233793700~hmac=e2e47175ed2485916a9d0cc0b18d0bc9066728d8dc34f9e566c04a468bc8fc10
+https://sonyeventsglobal.akamaized.net/hls/live/2120308/Golf_Ned0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796610027~acl=/*~id=68245139692973360508545934626506~hmac=d5f95a6f98ab97d769cfffd31c9c3171b30f35afc97f041e98bbacaab9bdac61
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.9266edc4-1e44-4008-9d6a-51524ec9c46a" tvg-name="Nedbank Golf Challenge - Day 4 - 6 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9266edc4-1e44-4008-9d6a-51524ec9c46a/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Nedbank Golf Challenge - Day 4 - 6 Dec 2026
 #KODIPROP:inputstream=inputstream.adaptive
@@ -75,16 +66,16 @@ https://sonyeventsglobal.akamaized.net/hls/live/2120308/Golf_Ned0612/ENG/std_lrh
 #KODIPROP:inputstream.adaptive.license_key=c4c745fca40ab63c1f0faff117d8d457:d97d6469791b96fc791b81a1a61a07d9
 https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/no7dtmarjs/out/v1/984d21511ea742a299b0a87e5f3a4632/cenc.mpd
 
-#EXTINF:-1 tvg-id="amzn1.dv.gti.a01b77f4-a4df-4391-bdb1-b287f12cc405" tvg-name="Kerala Blasters FC vs Churchill Brothers FC - 6 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a01b77f4-a4df-4391-bdb1-b287f12cc405/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Kerala Blasters FC vs Churchill Brothers FC - 6 Dec 2026
+#EXTINF:-1 tvg-id="amzn1.dv.gti.5d00c847-96e1-4cbc-b624-8494b3cc52cb" tvg-name="NorthEast United FC vs Chennaiyin FC - 6 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.5d00c847-96e1-4cbc-b624-8494b3cc52cb/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",NorthEast United FC vs Chennaiyin FC - 6 Dec 2026
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b5642db06684d63312549575a1cf5b3b:afa30d2c0ddb2603c6bd3be9669667b2
-https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/anioo6lies/out/v1/d23158554ea34a1e819c9aaf0257989d/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=70943d878e753e932514dd6dfc3ab558:621fa2b1b5e4a9c9ea7c8d0bbe9a1fbe
+https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/quyzkcp6nx/out/v1/0c42c879525c4693b48b0ffce5e6a9dc/cenc.mpd
 
 #===== Willow (2 channels) =====
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:07:02 PM 06-12-2026
+#LAST_UPDATE:08:02 PM 06-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:1
@@ -4150,8 +4141,8 @@ https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/furr
 #  Developed by: Monirul Islam
 #  Telegram: https://t.me/monirul_Islam_SM
 #  Telegram channel : https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-06 07:05:32 PM (BD Time)
-#  Live Channels Count: 59
+#  Last Updated: 2026-12-06 08:05:35 PM (BD Time)
+#  Live Channels Count: 60
 #=================================
 
 #===== AMAIRA Football (2 channels) =====
@@ -4415,49 +4406,63 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/jvrno3jef2/out/v1
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://chatgpt.hereisman.net/playlist/54923/load-playlist-multi?&.m3u8
 
-#===== AMAIRA Prime Video Sports (5 channels) =====
+#===== AMAIRA Prime Video Sports (6 channels) =====
 #EXTINF:-1 tvg-id="B0HR9FST7B" tvg-name="LIVE: Nedbank Golf Challenge in honour of Gary Player Day 4" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.fcf4e01b-db86-4ad2-9e06-7592fb2f686d/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",LIVE: Nedbank Golf Challenge in honour of Gary Player Day 4
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9590ea43d0f770c24205e23440d8af8c:b127454380d8fffc3acd12575b2b4adb
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mnxueephr4/out/v1/b0eeb77d4e1f4b02b4e3325fd712267e/cenc.mpd
-
-#EXTINF:-1 tvg-id="B0HTJXXBS4" tvg-name="Burnley vs. Preston North End" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.03c291e3-499e-4adb-9b44-2e856f923e2d/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",Burnley vs. Preston North End
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mnxueephr4/out/v1/b0eeb77d4e1f4b02b4e3325fd712267e/cenc.mpd
 
 #EXTINF:-1 tvg-id="B0HRJH7F28" tvg-name="International League T20 2026 - 20th Match - Mi Emirates vs Sharjah Warriorz" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.9171619a-177c-4f9f-96f4-d6427f1e9882/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",International League T20 2026 - 20th Match - Mi Emirates vs Sharjah Warriorz
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f6b679fd30a437081cc825d1e6266c4a:796b0f8808bcb8ceb9dae5cbea607953
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/furr7le93j/out/v1/ce49569673f146f6b75150f258ecef10/cenc.mpd
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/furr7le93j/out/v1/ce49569673f146f6b75150f258ecef10/cenc.mpd
+
+#EXTINF:-1 tvg-id="B0HTJXXBS4" tvg-name="Burnley vs. Preston North End" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.03c291e3-499e-4adb-9b44-2e856f923e2d/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",Burnley vs. Preston North End
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
 
 #EXTINF:-1 tvg-id="B0HRLTL8D1" tvg-name="LIVE: F3X3 Africa Cup 2026 - Day Four" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f04f8d9e-d182-4c33-9700-ca7ddf11232f/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",LIVE: F3X3 Africa Cup 2026 - Day Four
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5d6c647cd1b56550bd34349b68ec8c82:09f952780ba5b30bc222439aaa3ac09b
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/igtio3ifkx/out/v1/3e305fd8d7eb4c489e80a71513206a7d/cenc.mpd
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/igtio3ifkx/out/v1/3e305fd8d7eb4c489e80a71513206a7d/cenc.mpd
+
+#EXTINF:-1 tvg-id="B0HTZLB2JZ" tvg-name="Sweden vs. Scotland" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.cba1a0e9-5d5a-4ab3-a35b-a8ca822fedb5/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",Sweden vs. Scotland
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
 
 #EXTINF:-1 tvg-id="B0HNGZTD8L" tvg-name="Indian Racing Festival Round 6" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f6dbcaa6-ac99-4677-b253-05fa84c1cb52/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",Indian Racing Festival Round 6
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
+https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:07:02 PM 06-12-2026
+#LAST_UPDATE:08:02 PM 06-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:1
 #UPCOMING_COUNT:19
 
-#===== AMAIRA primevideo (20 channels) =====
+#===== AMAIRA Rugby (1 channels) =====
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sale%20Sharks%20Vs%20Exeter%20Chiefs.jpg" group-title="AMAIRA Rugby", Sale Sharks Vs Exeter Chiefs - TNT1UK SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+
+#===== AMAIRA primevideo (26 channels) =====
 #EXTINF:-1 tvg-name="LIVE: Nedbank Golf Challenge in honour of Gary Player Day 4 (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.fcf4e01b-db86-4ad2-9e06-7592fb2f686d/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",LIVE: Nedbank Golf Challenge in honour of Gary Player Day 4 (Fastly Server)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -4485,34 +4490,6 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mnxueeph
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9590ea43d0f770c24205e23440d8af8c:b127454380d8fffc3acd12575b2b4adb
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mnxueephr4/out/v1/b0eeb77d4e1f4b02b4e3325fd712267e/cenc.mpd
-
-#EXTINF:-1 tvg-name="Burnley vs. Preston North End (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.03c291e3-499e-4adb-9b44-2e856f923e2d/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Burnley vs. Preston North End (Fastly Server)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
-
-#EXTINF:-1 tvg-name="Burnley vs. Preston North End (Amazon Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.03c291e3-499e-4adb-9b44-2e856f923e2d/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Burnley vs. Preston North End (Amazon Server)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
-
-#EXTINF:-1 tvg-name="Burnley vs. Preston North End (Cloudfront Server 1)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.03c291e3-499e-4adb-9b44-2e856f923e2d/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Burnley vs. Preston North End (Cloudfront Server 1)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
-
-#EXTINF:-1 tvg-name="Burnley vs. Preston North End (Cloudfront Server 2)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.03c291e3-499e-4adb-9b44-2e856f923e2d/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Burnley vs. Preston North End (Cloudfront Server 2)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
 
 #EXTINF:-1 tvg-name="International League T20 2026 - 20th Match - Mi Emirates vs Sharjah Warriorz (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.9171619a-177c-4f9f-96f4-d6427f1e9882/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",International League T20 2026 - 20th Match - Mi Emirates vs Sharjah Warriorz (Fastly Server)
 #KODIPROP:inputstream=inputstream.adaptive
@@ -4542,6 +4519,48 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/furr7le9
 #KODIPROP:inputstream.adaptive.license_key=f6b679fd30a437081cc825d1e6266c4a:796b0f8808bcb8ceb9dae5cbea607953
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/furr7le93j/out/v1/ce49569673f146f6b75150f258ecef10/cenc.mpd
 
+#EXTINF:-1 tvg-name="Burnley vs. Preston North End (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.03c291e3-499e-4adb-9b44-2e856f923e2d/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Burnley vs. Preston North End (Fastly Server)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
+
+#EXTINF:-1 tvg-name="Burnley vs. Preston North End (Amazon Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.03c291e3-499e-4adb-9b44-2e856f923e2d/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Burnley vs. Preston North End (Amazon Server)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
+
+#EXTINF:-1 tvg-name="Burnley vs. Preston North End (Cloudfront Server 1)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.03c291e3-499e-4adb-9b44-2e856f923e2d/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Burnley vs. Preston North End (Cloudfront Server 1)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
+
+#EXTINF:-1 tvg-name="Burnley vs. Preston North End (Cloudfront Server 2)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.03c291e3-499e-4adb-9b44-2e856f923e2d/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Burnley vs. Preston North End (Cloudfront Server 2)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
+
+#EXTINF:-1 tvg-name="Dec 6 - PTT Winston Salem" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f51b3844-ffec-407d-b2aa-e85e78f71cee/5/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="AMAIRA primevideo",Dec 6 - PTT Winston Salem
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=98750e75fdf0e66e1a578923f0de13b8:d0212fa19b51799f74f5b3acb257df89
+https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprKTF0BhprFWr0A2ZmYXN0bHkCeChmaWQ6MDFhMjRiYTktY2M4My03MWFmLTlkODItYjZhMDQzNWJiMzUyGQE4oQWhAngzL244ejJpaHppZ28vb3V0L3YxL2VmN2Y2YTc3ZjBkOTQzM2E4NDY2YjgwMzRjNGEwODQ3WCCq0IYOiHmF_fPHtPObTAJHnfFxVdFbwIcnbCHwUj47Jw/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/n8z2ihzigo/out/v1/ef7f6a77f0d9433a8466b8034c4a0847/36a4460b-97d2-4542-ac37-4a94e73a9875-cenc.mpd
+
+#EXTINF:-1 tvg-name="Dec 6 - UTR Pro Fall Slam Champs Miami" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e133d574-4ad8-4cf7-907d-2324ec1b01a7/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="AMAIRA primevideo",Dec 6 - UTR Pro Fall Slam Champs Miami
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=bebcbdc4ae9d972c8e26d9b6dd665bd9:a3099fdc51dc5a152e1e1982479a8a80
+https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprKTF1BhprFWr1A2ZmYXN0bHkCeChmaWQ6MDFhMjRiYTktY2ZhOS03MDQ5LThhY2QtZjNkYTg2MjVhYjJjGQE4oQWhAngzL2tlbDVsYTBmd3Mvb3V0L3YxL2Q5OTYyNDdkMTEwNzQyZTQ4ZGFlYTA1OGY3Y2NmNjIzWCC7gxzzu2BkMLXpnngg5Mr8RCvxt-cisKuFS0TtJFCf2Q/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/kel5la0fws/out/v1/d996247d110742e48daea058f7ccf623/40938f86-4f9f-4004-9750-e6359bf89cca-cenc.mpd
+
 #EXTINF:-1 tvg-name="LIVE: F3X3 Africa Cup 2026 - Day Four (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f04f8d9e-d182-4c33-9700-ca7ddf11232f/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",LIVE: F3X3 Africa Cup 2026 - Day Four (Fastly Server)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -4569,6 +4588,34 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/igtio3if
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5d6c647cd1b56550bd34349b68ec8c82:09f952780ba5b30bc222439aaa3ac09b
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/igtio3ifkx/out/v1/3e305fd8d7eb4c489e80a71513206a7d/cenc.mpd
+
+#EXTINF:-1 tvg-name="Sweden vs. Scotland (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.cba1a0e9-5d5a-4ab3-a35b-a8ca822fedb5/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Sweden vs. Scotland (Fastly Server)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
+
+#EXTINF:-1 tvg-name="Sweden vs. Scotland (Amazon Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.cba1a0e9-5d5a-4ab3-a35b-a8ca822fedb5/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Sweden vs. Scotland (Amazon Server)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
+
+#EXTINF:-1 tvg-name="Sweden vs. Scotland (Cloudfront Server 1)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.cba1a0e9-5d5a-4ab3-a35b-a8ca822fedb5/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Sweden vs. Scotland (Cloudfront Server 1)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
+
+#EXTINF:-1 tvg-name="Sweden vs. Scotland (Cloudfront Server 2)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.cba1a0e9-5d5a-4ab3-a35b-a8ca822fedb5/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Sweden vs. Scotland (Cloudfront Server 2)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
 
 #EXTINF:-1 tvg-name="Indian Racing Festival Round 6 (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f6dbcaa6-ac99-4677-b253-05fa84c1cb52/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Indian Racing Festival Round 6 (Fastly Server)
 #KODIPROP:inputstream=inputstream.adaptive
@@ -4598,10 +4645,10 @@ https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/tll6uwep
 #KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
 https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:07:02 PM 06-12-2026
+#LAST_UPDATE:08:02 PM 06-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:5
+#LIVE_COUNT:8
 #UPCOMING_COUNT:0
 
 #===== Assamese (17 channels) =====
@@ -9535,7 +9582,7 @@ https://livestream.sunnxt.com/a4b4f71a8b4344f3a280e906657a517a/GeminiLifeB_IN_in
 https://livestream.sunnxt.com/1893b9ab790747cb80a584873a608dcb/KochuTVB_IN_index.mpd
 
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:07:01 PM 06-12-2026
+#LAST_UPDATE:08:01 PM 06-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:2
@@ -9602,7 +9649,7 @@ https://livestream.sunnxt.com/1893b9ab790747cb80a584873a608dcb/KochuTVB_IN_index
 </g>
 </svg>
 </a>
-<a class="tgme_head_right_btn" href="//telegram.org/dl?tme=e88663491ed5184af3_9768541926315627675">
+<a class="tgme_head_right_btn" href="//telegram.org/dl?tme=c0db2581c72682edf1_9237321087132179701">
 Download
 </a>
 </div>
@@ -9677,7 +9724,7 @@ toggleTheme(e.matches);
 </script>
 </body>
 </html>
-<!-- page generated in 7.38ms -->
+<!-- page generated in 9.34ms -->
 
 #===== Punjabi (43 channels) =====
 #EXTINF:-1 tvg-id="517" tvg-name="Chardikla Time TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Chardikla_Time_TV.png" group-title="Punjabi", Chardikla Time TV
@@ -10005,9 +10052,9 @@ https://df6d.short.gy/chuum
 # Developer      : MD ANAMUL HOQUE
 # Telegram       : https://t.me/ireentv
 # Website        : https://anamul.pages.dev
-# Channels Amount: 6
-# Live Count     : 6
-# Last Update    : 07:19 PM 06-12-2026 BST
+# Channels Amount: 9
+# Live Count     : 9
+# Last Update    : 08:16 PM 06-12-2026 BST
 
 #===== Sony Live (23 channels) =====
 #EXTINF:-1 tvg-name="Sony Entertainment Television HD" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_HD.png" group-title="Sony Live",Sony Entertainment Television HD
