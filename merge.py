@@ -14,7 +14,7 @@ PLAYLISTS = [
     {"name": "ZEE",         "icon": "📺", "url": ""},
     {"name": "SONY",        "icon": "📺", "url": "https://raw.githubusercontent.com/sportlive18/Sonyliv-Playlist-Autoupdate/refs/heads/main/sony.m3u"},
     {"name": "SUN",         "icon": "☀️", "url": "https://vk-playlist.pages.dev/sun.m3u"},
-    {"name": "Jio Hotstar", "icon": "⭐", "url": "https://sportlink-tv10.pages.dev/tstar.m3u"},
+    {"name": "Jio Hotstar", "icon": "⭐", "url": "https://cricsaga-tstar.pages.dev/tstar.m3u"},
     {"name": "PrimexSliv",  "icon": "📺", "url": "https://raw.githubusercontent.com/srhady/sonyliv_X_prime/refs/heads/main/live.m3u"},
     {"name": "LiveEvents",  "icon": "🏏", "url": "https://kliv.in/live-events"}, 
     {"name": "JIOTV++",     "icon": "📡", "url": "https://lodalahsun.com/"},
