@@ -17,10 +17,10 @@ PLAYLISTS = [
     {"name": "Jio Hotstar", "icon": "⭐", "url": "https://sportlink-tv10.pages.dev/tstar.m3u"},
     {"name": "PrimexSliv",  "icon": "📺", "url": "https://raw.githubusercontent.com/srhady/sonyliv_X_prime/refs/heads/main/live.m3u"},
     {"name": "LiveEvents",  "icon": "🏏", "url": "https://kliv.in/live-events"}, 
-    {"name": "JIOTV++",     "icon": "📡", "url": "https://stlittleqawesrdtyuytrhegwfds.higuifytdrseaw.workers.dev/m3u"},
+    {"name": "JIOTV++",     "icon": "📡", "url": "https://zeotvyash.streamxlivenow.workers.dev/"},
     {"name": "SONY1",       "icon": "📺", "url": "https://sonydismthjgdtarsadfsghdjf.higuifytdrseaw.workers.dev/m3u"},
-    {"name": "JIO-TV",      "icon": "📡", "url": "https://jiobkl.ytzinadabaad.workers.dev/"},
-    {"name": "JIOTV1",      "icon": "📡", "url": "https://df6d.short.gy/io.m3u"},
+    {"name": "JIO-TV",      "icon": "📡", "url": "https://jiobkl.ytzinabaad.workers.dev/"},
+    {"name": "JIOTV1",      "icon": "📡", "url": "https://df6d.short.gy/o.m3u"},
     {"name": "WowKidz",     "icon": "📡", "url": "https://raw.githubusercontent.com/untitledbds1/My-Playlist-Project-/refs/heads/main/wowkidz.m3u"},
     {"name": "LiveEvents2", "icon": "📺", "url": "https://df6d.short.gy/ccxcvm.m3u"},
 ]
