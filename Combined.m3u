@@ -2,45 +2,31 @@
 #===== Fancode (5 channels) =====
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Monday, 7 December 2026 at 8:49:33 am
+#DATE:- Monday, 7 December 2026 at 1:44:35 pm
 
-#EXTINF:-1 tvg-id="4251180" tvg-name="Kuwait Vs Jersey" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251180_53172_KUW_JSY_FC-App.png" tvg-language="English" group-title="Fancode",ENG | Kuwait Vs Jersey
-https://in-mc-vod.fancode.com/mumbai/4251180_english_hls_61f6d52ef065214_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251322" tvg-name="Bhutan Vs Thailand" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251322_53177_BHU_THA_fc-app.jpg" tvg-language="English" group-title="Fancode",ENG | Bhutan Vs Thailand
+https://in-mc-vod.fancode.com/mumbai/4251322_english_hls_eb7d00888d25027_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4251181" tvg-name="United Arab Emirates Vs Canada" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251181_53172_CAN_UAE_FC-App.png" tvg-language="English" group-title="Fancode",ENG | United Arab Emirates Vs Canada
-https://in-mc-vod.fancode.com/mumbai/4251181_english_hls_fd9d545b9e97314_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251180" tvg-name="Kuwait Vs Jersey" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251180_53172_KUW_JSY_FC-App.png" group-title="Fancode",Kuwait Vs Jersey
+https://in-mc-vod.fancode.com/mumbai/4251180_english_hls_61f6d52ef065214_1ta-di_h264/1080p.m3u8
 
-#EXTINF:-1 tvg-id="4251321" tvg-name="Maldives Vs Bahrain" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251321_53177_MDV_BRN_fc-app.jpg" tvg-language="English" group-title="Fancode",ENG | Maldives Vs Bahrain
-https://in-mc-vod.fancode.com/mumbai/4251321_english_hls_da116fb24f69212_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251181" tvg-name="United Arab Emirates Vs Canada" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251181_53172_CAN_UAE_FC-App.png" group-title="Fancode",United Arab Emirates Vs Canada
+https://in-mc-vod.fancode.com/mumbai/4251181_english_hls_fd9d545b9e97314_1ta-di_h264/1080p.m3u8
 
-#EXTINF:-1 tvg-id="4250619" tvg-name="Atl Vs La" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/8_web.png" group-title="Fancode",Atl Vs La
-https://in-mc-vod.fancode.com/mumbai/4250619_english_hls_245a309c6c89562_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251322" tvg-name="Bhutan Vs Thailand" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251322_53177_BHU_THA_fc-app.jpg" group-title="Fancode",Bhutan Vs Thailand
+https://in-mc-vod.fancode.com/mumbai/4251322_english_hls_eb7d00888d25027_1ta-di_h264/1080p.m3u8
 
 #===== Willow (1 channels) =====
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:12:32 PM 07-12-2026
+#LAST_UPDATE:02:02 PM 07-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:0
 #UPCOMING_COUNT:20
 
-#===== Prime Video (3 channels) =====
+#===== Prime Video (1 channels) =====
 #DATE:- 03-12-2026 13:19
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
-
-#EXTINF:-1 tvg-id="B0HPM6FYXM" tvg-name="USHL Hockey: Dubuque Fighting Saints vs Madison Capitols" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.2b1419f7-dcef-4a78-8002-7739ce9d5dc6/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video",USHL Hockey: Dubuque Fighting Saints vs Madison Capitols
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b74568d74a6d7f5d2a07d903f820cdb1:ea92e2f4ec746aa5e64fd9c4fc6ed3e9
-https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/n0gubjzzdn/out/v1/4a96409cca884f9780798b74a4a90017/cenc.mpd
-
-#EXTINF:-1 tvg-id="B0HRYYYWST" tvg-name="American Formula Sim Series-Round 2: Circuit Of The Americas" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f1906aaf-5aa9-45b1-aaa9-59b7e14263bd/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video",American Formula Sim Series-Round 2: Circuit Of The Americas
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b3c143f76cc86fcaf89268bb8881b23a:f957c339c7098930d2421c15b64b1452
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ac4wkwd8nd/out/v1/67df1a7f8a284bef90b219be4aeec7e8/cenc.mpd
 
 #===== Jio Hotstar (127 channels) =====
 #DATE:- 07-12-2026 01:44
@@ -12235,6 +12221,27 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/jvrno3jef2/out/v1
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://chatgpt.hereisman.net/playlist/54923/load-playlist-multi?&.m3u8
 
+#===== AMAIRA Prime Video Sports (1 channels) =====
+#EXTINF:-1 tvg-id="B0HSS2V22X" tvg-name="Polish Billiards Championships" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.89dca9f4-814d-4457-ad78-7e71450bea5a/6/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",Polish Billiards Championships
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=18ebe4e0e59f5ff07ed9879c4c0e0008:e172cb6887761bf883aa925e173e7b67
+https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/2idyuu2ecl/out/v1/8b521304de804ce5a5ac4ff27eb85eb3/cenc.mpd
+#PLAYLIST:Willow Cricket Event Info
+#LAST_UPDATE:02:02 PM 07-12-2026
+#TELEGRAM:https://t.me/livesportsplay
+#OWNER:Md Sohanur Rahman Hady
+#LIVE_COUNT:0
+#UPCOMING_COUNT:20
+#=================================
+#  Developed by: Monirul Islam
+#  Telegram: https://t.me/monirul_Islam_SM
+#  Telegram channel : https://t.me/sm_iptv_bd
+#  Last Updated: 2026-12-07 02:05:35 PM (BD Time)
+#  Live Channels Count: 59
+#=================================
+
 #===== AMAIRA primevideo (4 channels) =====
 #EXTINF:-1 tvg-name="Clutch vs. Vanguards (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.babf7944-13de-48ff-96ef-93abfb2cd341/3/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="AMAIRA primevideo",Clutch vs. Vanguards (Fastly Server)
 #KODIPROP:inputstream=inputstream.adaptive
@@ -12264,24 +12271,11 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/qy6usrjq
 #KODIPROP:inputstream.adaptive.license_key=ad6e7091d1d36a16d5475bdb2d900888:8c67e6b1e4bcf1ee1f12167526ef2503
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/qy6usrjqzw/out/v1/48d0ffdc0c354fc8bf9b565c245d0f07/cenc.mpd
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:12:32 PM 07-12-2026
+#LAST_UPDATE:02:02 PM 07-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:0
+#LIVE_COUNT:1
 #UPCOMING_COUNT:0
-#PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:12:32 PM 07-12-2026
-#TELEGRAM:https://t.me/livesportsplay
-#OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:0
-#UPCOMING_COUNT:20
-#=================================
-#  Developed by: Monirul Islam
-#  Telegram: https://t.me/monirul_Islam_SM
-#  Telegram channel : https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-07 12:35:31 PM (BD Time)
-#  Live Channels Count: 59
-#=================================
 
 #===== Action & Live Action (1 channels) =====
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzYtkLQgvtLc630beUtIYUX8VCtQHWCqGAYrfFU7R0nQ&s=10" group-title="Action & Live Action",Power Rangers · BrowserPlay
@@ -13141,7 +13135,7 @@ https://delta13tatasky.akamaized.net/out/i/5615195.mpd?
 #EXTINF:-1 tvg-logo="https://lumiere-a.akamaihd.net/v1/images/p_thejunglebook2016_19751_6b8cfcec.jpeg" group-title="Cartoons",Jungle Book · BrowserPlay
 https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
 
-#===== Cricfy (43 channels) =====
+#===== Cricfy (42 channels) =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Formula%201%20Vs%20Formula%201.jpg" group-title="Cricfy", Formula 1 Vs Formula 1 - FANCODE FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -13348,9 +13342,6 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/jvrno3jef2/out/v1
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SPORTS%20LIVE%20Vs%20SPORTS%20LIVE.jpg" group-title="Cricfy", SPORTS LIVE Vs SPORTS LIVE - NFL NETWORK HD
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://chatgpt.hereisman.net/playlist/54923/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Vancouver%20Whitecaps%20Vs%20San%20Jose%20Earthquakes.jpg" group-title="Cricfy", Vancouver Whitecaps Vs San Jose Earthquakes - SERVER TV+ HD
-https://file.genoads.com/ch1.m3u8
 
 #===== DD Channels (23 channels) =====
 #EXTINF:-1 tvg-id="202" tvg-name="DD National" tvg-logo="https://img.media.jio.com/tvpimages/91/80/300004_1769426552435_l_medium.jpg" group-title="DD Channels", DD National
@@ -17735,6 +17726,29 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Pradesh24_Gujarati_MOB/WDVLive/index.mpd
 #EXTHTTP:{"cookie":"__hdnea__=st=1796597690~exp=1796684090~acl=/*~hmac=f2d2fd8aa8b6074058bc4741dc7e5045a01b639fd6c999b5a45d0b4893690d52"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/BHP_News_Gujarat_MOB/WDVLive/index.mpd
 
+#===== ICC TV (2 channels) =====
+#EXTINF:-1 tvg-id="bbc6b4a5-14d3-4099-92d9-366feda885fa" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/frcsqltnt81k9dv5hug2" tvg-lang="English" group-title="ICC TV",English | Kuwait v Jersey (2nd Innings)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"mGn4BLoY1-UIy_94GCkiHA","kid":"Ob0wLN7tNxCon7AE0jKrZw"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
+#EXTVLCOPT:http-referrer=https://www.icc-cricket.com/
+#EXTVLCOPT:http-origin=https://www.icc-cricket.com
+#EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
+https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1796655871~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=284f9e5592abbe9d05676838f3a25912be7147b5b1f72ce0c8f8f0d5462c320e/manifest.mpd?vcfilter=bbc6b4a5-14d3-4099-92d9-366feda885fa&
+
+#EXTINF:-1 tvg-id="925a6559-1218-419c-b9f5-c14862a48d1b" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/xbm3cdkaodeqin9afojs" tvg-lang="English" group-title="ICC TV",English | Canada v United Arab Emirates (2nd Innings)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"mGn4BLoY1-UIy_94GCkiHA","kid":"Ob0wLN7tNxCon7AE0jKrZw"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
+#EXTVLCOPT:http-referrer=https://www.icc-cricket.com/
+#EXTVLCOPT:http-origin=https://www.icc-cricket.com
+#EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
+https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1796655869~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=8686960a19d2a7b91ee6e113b87b89f96c214746084dc480c8e6763718fa1209/manifest.mpd?vcfilter=925a6559-1218-419c-b9f5-c14862a48d1b&
+
 #===== Infotainment (61 channels) =====
 #EXTINF:-1 tvg-id="146" tvg-name="History TV18 HD" tvg-logo="https://img.media.jio.com/tvpimages/73/77/300210_1752672874647_l_medium.jpg" group-title="Infotainment", History TV18 HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -20334,7 +20348,7 @@ https://livestream.sunnxt.com/a4b4f71a8b4344f3a280e906657a517a/GeminiLifeB_IN_in
 https://livestream.sunnxt.com/1893b9ab790747cb80a584873a608dcb/KochuTVB_IN_index.mpd
 
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:12:31 PM 07-12-2026
+#LAST_UPDATE:02:01 PM 07-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:0
