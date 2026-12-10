@@ -1,11 +1,17 @@
 #EXTM3U x-tvg-url="https://www.tsepg.cf/epg.xml.gz"
-#===== Fancode (7 channels) =====
+#===== Fancode (9 channels) =====
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Friday, 11 December 2026 at 1:24:35 am
+#DATE:- Friday, 11 December 2026 at 3:24:35 am
+
+#EXTINF:-1 tvg-id="4251352" tvg-name="Argentina Vs Great Britain" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg" tvg-language="English" group-title="Fancode",ENG | Argentina Vs Great Britain
+https://in-mc-vod.fancode.com/mumbai/4251352_english_hls_7e395ab5dc92775_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4249807" tvg-name="Leicester City F.c. Vs Sheffield Wednesday F.c." tvg-logo="https://images.fancode.com/aig/match/v1795506753039/4249807_CASACARDS_SPORTY_APP.png" tvg-language="English" group-title="Fancode",ENG | Leicester City F.c. Vs Sheffield Wednesday F.c.
 https://in-mc-vod.fancode.com/mumbai/4249807_english_hls_f7f0f7a17111177_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4251157" tvg-name="World Feed" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/ATP-Next-Gen-Finals_fc-web.jpg" tvg-language="English" group-title="Fancode",ENG | World Feed
+https://in-mc-vod.fancode.com/mumbai/4251157_english_hls_b13a8e1f1785328_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4250655" tvg-name="South Africa Vs Bangladesh" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web123.png" group-title="Fancode",South Africa Vs Bangladesh
 https://in-mc-vod.fancode.com/mumbai/4250655_english_hls_d0870eb8d191286_1ta-di_h264/1080p.m3u8
@@ -22,23 +28,9 @@ https://in-mc-vod.fancode.com/mumbai/4251096_english_hls_a01157962d96819_1ta-di_
 #EXTINF:-1 tvg-id="4251157" tvg-name="World Feed" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/ATP-Next-Gen-Finals_fc-web.jpg" group-title="Fancode",World Feed
 https://in-mc-vod.fancode.com/mumbai/4251157_english_hls_b13a8e1f1785328_1ta-di_h264/1080p.m3u8
 
-#===== SonyLIV (18 channels) =====
+#===== SonyLIV (15 channels) =====
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030597/1796215031932822_UEL_MD6_AC-Milan-vs-Sunderland_live_landscape_thumb.jpg" group-title="SonyLIV", AC Milan vs Sunderland AFC - 11 Dec 2026 [ENG] - UEFA Europa League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2037143/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796978454~acl=/*~id=06396306734150782605676225839955~hmac=3745b34002ad4d1e46c8850e1f09e78fc1b76486d46a22c63ce95ebf95e9724f
-
-#EXTINF:-1 tvg-id="amzn1.dv.gti.1ef49e48-81bd-47d5-a32d-bae25a70cb49" tvg-name="Poznań vs. Ferencváros" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1ef49e48-81bd-47d5-a32d-bae25a70cb49/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="SonyLIV",Poznań vs. Ferencváros
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8f85c25933fe21ca96bd0ca464322b55:4b34c13424fbb67d5d555a3a3aaaa623
-https://a170live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprLsunBhprGwUnA2Zha2FtYWkCeChmaWQ6MDFhMjYxOGMtMjJhOS03NWQ5LWI1MzUtMWU0N2ZkOTRjMWRmGQE4oQWhAnghL3BsYXliYWNrL20vM2RpcDBhcHhpdC8zZGlwMGFweGl0WCBTschcm9dzz3A2Tj_YIBJfMUA6bjXvqVCZi9rjdb2o3w/fra-nitro/playback/m/3dip0apxit/3dip0apxit/cenc.mpd
-
-#EXTINF:-1 tvg-id="amzn1.dv.gti.273f87ba-ecd4-4fc2-9c1d-c5c4621783d4" tvg-name="Benfica vs. OFI FC" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.273f87ba-ecd4-4fc2-9c1d-c5c4621783d4/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Benfica vs. OFI FC
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ddcf37e167bbe57984e610bbc2be13b8:9accfe2414a0eca85e40d79d30fe4e25
-https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/jfgray7cak/out/v1/6c6534c9140f4f9a9cd3c36fac970782/cenc.mpd
+https://sonyeventsglobal.akamaized.net/hls/live/2037143/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796982692~acl=/*~id=11875960874364092394661893812770~hmac=bb67469388c7dbbcf435d188fe57d707235911fa130728b5bd3180c928da1cc9
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.381f42e0-233c-4e78-8bb3-9e1eb119551a" tvg-name="Heart of Midlothian FC vs. Borac Banja Luka" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.381f42e0-233c-4e78-8bb3-9e1eb119551a/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV",Heart of Midlothian FC vs. Borac Banja Luka
 #KODIPROP:inputstream=inputstream.adaptive
@@ -59,7 +51,7 @@ https://ABGOGXCAAAAAAAAMMU5KSDH55O3JL.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhA
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2e9158a7b948e41f672ee627bc414175:648ba12a3cbc420208b8f4a4554a191c
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/zlesalfme5/out/v1/d80ed87a95d6458a8862767311e43161/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/zlesalfme5/out/v1/d80ed87a95d6458a8862767311e43161/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.65181a2f-9b34-4968-99f6-f72ec0899d83" tvg-name="Lyon vs. Union SG" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.65181a2f-9b34-4968-99f6-f72ec0899d83/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="SonyLIV",Lyon vs. Union SG
 #KODIPROP:inputstream=inputstream.adaptive
@@ -81,13 +73,6 @@ https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=410717b52f6d5382dc2359f8c2d2c401:7fce534dbe5eadce7fb47c47b4b6835c
 https://a186live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprLsvLBhprGwVLA2Zha2FtYWkCeChmaWQ6MDFhMjYxOGMtYjAwMy03MGQ4LTkyOGEtMDQzYjRlYTc4N2VkGQE4oQWhAnghL3BsYXliYWNrL20vYzRhenk3ejhudC9jNGF6eTd6OG50WCCBTRJ5nNQxHZmWWUfcAkbxN23z1y2NepYbG17786Zmrg/lhr-nitro/playback/m/c4azy7z8nt/c4azy7z8nt/cenc.mpd
-
-#EXTINF:-1 tvg-id="amzn1.dv.gti.77a8d590-baf5-4b1d-b6e0-2c812c153604" tvg-name="Salzburg vs. AC Sparta Praha" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.77a8d590-baf5-4b1d-b6e0-2c812c153604/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="SonyLIV",Salzburg vs. AC Sparta Praha
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=12418be9de0ac666be488f79a7de55c2:628c1abea25b265ac4ae6af7cd422d9a
-https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLsvQBhprGwVQA2ZmYXN0bHkCeChmaWQ6MDFhMjYxOGMtYzA1NS03NmVlLWFkNWItMmU2NWRmYzA3ZTk0GQE4oQWhAnghL3BsYXliYWNrL20venZjanZjeGV3ci96dmNqdmN4ZXdyWCCw09XnI-l_MN5rK5L2xA3ANE0Ln_Gv9MjIgUC4BmASMw/fra-nitro/playback/m/zvcjvcxewr/zvcjvcxewr/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.9c2a202a-4437-4213-b82b-27cfa97b6290" tvg-name="Brighton vs. Monaco" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9c2a202a-4437-4213-b82b-27cfa97b6290/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="SonyLIV",Brighton vs. Monaco
 #KODIPROP:inputstream=inputstream.adaptive
@@ -143,11 +128,11 @@ https://ABGOGXCAAAAAAAAME4WDM4GO2XOU3.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhA
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7e3294c5921139ec30ac63dcd4b1cd8a:1a89b51586942c21c2fb32e6402c370c
-https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/yb1bctcwiy/out/v1/adeedd12ab04439dbf7b4ecf6cd01b8e/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/yb1bctcwiy/out/v1/adeedd12ab04439dbf7b4ecf6cd01b8e/cenc.mpd
 
 #===== Willow (4 channels) =====
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:02:32 AM 11-12-2026
+#LAST_UPDATE:03:32 AM 11-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:0
@@ -12152,11 +12137,11 @@ https://live20.bozztv.com/giatvplayout7/giatv-209902/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIHYx5JQbJK6JalkTrEKm8UlLfLnVjLYBtt2-UIS7pKQ&s=10" group-title="24/7 Channels",24/7 Oggy and the Cockroaches · BrowserPlay
 https://live20.bozztv.com/giatvplayout7/giatv-210728/index.m3u8
 
-#===== AMAIRA Basketball (6 channels) =====
+#===== AMAIRA Basketball (4 channels) =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Paris%20Basketball%20Vs%20Real%20Madrid.jpg" group-title="AMAIRA Basketball", Paris Basketball Vs Real Madrid - SERVER TV+ HD
 https://file.genoads.com/ch1.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/EA7%20Emporio%20Armani%20Milano%20Vs%20Bayern%20M%C3%BCnchen.jpg" group-title="AMAIRA Basketball", EA7 Emporio Armani Milano Vs Bayern München - SERVER TV+ HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/EA7%20Emporio%20Armani%20Milano%20Vs%20Bayern%20M%C3%BCnchen.jpg" group-title="AMAIRA Basketball", EA7 Emporio Armani Milano Vs Bayern MÃ¼nchen - SERVER TV+ HD
 https://file.genoads.com/ch1.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Valencia%20Basket%20Vs%20KK%20Crvena%20zvezda.jpg" group-title="AMAIRA Basketball", Valencia Basket Vs KK Crvena zvezda - SERVER TV+ HD
@@ -12165,43 +12150,16 @@ https://file.genoads.com/ch1.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Hapoel%20Tel-Aviv%20Vs%20LDLC%20ASVEL%20Lyon-Villeurbanne.jpg" group-title="AMAIRA Basketball", Hapoel Tel-Aviv Vs LDLC ASVEL Lyon-Villeurbanne - SERVER TV+ HD
 https://file.genoads.com/ch1.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kauno%20%C5%BDalgiris%20Vs%20Kosner%20Baskonia.jpg" group-title="AMAIRA Basketball", Kauno Žalgiris Vs Kosner Baskonia - SERVER TV+ HD
-https://file.genoads.com/ch1.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Fenerbah%C3%A7e%20Tarfin%20Vs%20Anadolu%20Efes.jpg" group-title="AMAIRA Basketball", Fenerbahçe Tarfin Vs Anadolu Efes - SERVER TV+ HD
-https://file.genoads.com/ch1.m3u8
-
 #===== AMAIRA Boxing (1 channels) =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/TNA%20iMPACT%20Vs%20TNA%20iMPACT.jpg" group-title="AMAIRA Boxing", TNA iMPACT Vs TNA iMPACT - FHD QUALITY
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b3078f110af847bcbd17f0055ebdfe3:7a508691533bb75e71ec2e2cd694459d
 https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/wgd1hgui8j/out/v1/5a8f361959cc446c8d0f419884351dc0/cenc.mpd
 
-#===== AMAIRA Cricket (8 channels) =====
+#===== AMAIRA Cricket (5 channels) =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20Bangladesh.jpg" group-title="AMAIRA Cricket", South Africa Vs Bangladesh - SKY CRICKET FHD
 #EXTVLCOPT:http-user-agent=Mozilla
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20Vs%20ILT20.jpg" group-title="AMAIRA Cricket", ILT20 Vs ILT20 - TNT2UK SPORTS FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20Vs%20ILT20.jpg" group-title="AMAIRA Cricket", ILT20 Vs ILT20 - FANCODE2 FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20Vs%20ILT20.jpg" group-title="AMAIRA Cricket", ILT20 Vs ILT20 - FANCODE1 FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20Vs%20ILT20.jpg" group-title="AMAIRA Cricket", ILT20 Vs ILT20 - UNITE8 HIN HD
-http://103.205.132.29:8081/Unite8-sports-1/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20Vs%20India%20Women.jpg" group-title="AMAIRA Cricket", South Africa Women Vs India Women - WILLOW FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -12217,7 +12175,18 @@ https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=ui
 #KODIPROP:inputstream.adaptive.license_key=1f05c1406225822d64a481123fb1fecd:d467ae1dd1115d8758db07e863e10a59
 https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/q9sxmfsvmw/out/v1/dd951f9edb7f4e8c93168c7c79c4b488/cenc.mpd
 
-#===== AMAIRA Football (12 channels) =====
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/West%20Indies%20Women%20Vs%20Pakistan%20Women.jpg" group-title="AMAIRA Cricket", West Indies Women Vs Pakistan Women - TNT2UK SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
+
+#===== AMAIRA Football (8 channels) =====
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Club%20Xelaj%C3%BC%20Vs%20Antigua%20Guatemala.jpg" group-title="AMAIRA Football", Club XelajÃ¼ Vs Antigua Guatemala - FOX DEPORTES FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Brighton%20%26%20Hove%20Albion%20Vs%20AS%20Monaco.jpg" group-title="AMAIRA Football", Brighton & Hove Albion Vs AS Monaco - TNT3UK SPORTS FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -12236,60 +12205,27 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1
 #KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bournemouth%20Vs%20FC%20Viktoria%20Plze%C5%88.jpg" group-title="AMAIRA Football", Bournemouth Vs FC Viktoria Plzeň - PREMIERE2 SPORTS FHD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bournemouth%20Vs%20FC%20Viktoria%20Plze%C5%88.jpg" group-title="AMAIRA Football", Bournemouth Vs FC Viktoria PlzeÅˆ - PREMIERE2 SPORTS FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bournemouth%20Vs%20FC%20Viktoria%20Plze%C5%88.jpg" group-title="AMAIRA Football", Bournemouth Vs FC Viktoria Plzeň - NOVA1 SPORTS FHD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bournemouth%20Vs%20FC%20Viktoria%20Plze%C5%88.jpg" group-title="AMAIRA Football", Bournemouth Vs FC Viktoria PlzeÅˆ - NOVA1 SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
 https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bayer%2004%20Leverkusen%20Vs%20Be%C5%9Fikta%C5%9F%20JK.jpg" group-title="AMAIRA Football", Bayer 04 Leverkusen Vs Beşiktaş JK - NOVA2 SPORTS FHD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bayer%2004%20Leverkusen%20Vs%20Be%C5%9Fikta%C5%9F%20JK.jpg" group-title="AMAIRA Football", Bayer 04 Leverkusen Vs BeÅŸiktaÅŸ JK - NOVA2 SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Trabzonspor%20Vs%20FK%20Jablonec.jpg" group-title="AMAIRA Football", Trabzonspor Vs FK Jablonec - NOVA1 SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Jagiellonia%20Bia%C5%82ystok%20Vs%20Crystal%20Palace.jpg" group-title="AMAIRA Football", Jagiellonia Białystok Vs Crystal Palace - TNT1UK SPORTS FHD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/S%C3%A3o%20Paulo%20W%20Vs%20Palmeiras%20W.jpg" group-title="AMAIRA Football", SÃ£o Paulo W Vs Palmeiras W - SPORTV BR+ FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Jagiellonia%20Bia%C5%82ystok%20Vs%20Crystal%20Palace.jpg" group-title="AMAIRA Football", Jagiellonia Białystok Vs Crystal Palace - PREMIERE2 SPORTS FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Omonia%20Nicosia%20Vs%20Celtic.jpg" group-title="AMAIRA Football", Omonia Nicosia Vs Celtic - TNT4UK SPORTS FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Olympique%20de%20Marseille%20Vs%20Celta%20Vigo.jpg" group-title="AMAIRA Football", Olympique de Marseille Vs Celta Vigo - NOVA2 SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Club%20Xelaj%C3%BC%20Vs%20Antigua%20Guatemala.jpg" group-title="AMAIRA Football", Club Xelajü Vs Antigua Guatemala - FOX DEPORTES FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
-
-#===== AMAIRA Handball (1 channels) =====
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Rhein%20Neckar%20L%C3%B6wen%20Vs%20HC%20Erlangen.jpg" group-title="AMAIRA Handball", Rhein Neckar Löwen Vs HC Erlangen - NOVA1 SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd
 
 #===== AMAIRA Other (8 channels) =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Snooker%20Vs%20Snooker.jpg" group-title="AMAIRA Other", Snooker Vs Snooker - TNT3UK SPORTS FHD
@@ -12340,9 +12276,9 @@ http://193.47.62.55/hls/GOOO.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=18ebe4e0e59f5ff07ed9879c4c0e0008:e172cb6887761bf883aa925e173e7b67
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc.mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc.mpd
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:02:32 AM 11-12-2026
+#LAST_UPDATE:03:32 AM 11-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:0
@@ -12351,39 +12287,39 @@ https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9
 #  Developed by: Monirul Islam
 #  Telegram: https://t.me/monirul_Islam_SM
 #  Telegram channel : https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-11 02:34:30 AM (BD Time)
-#  Live Channels Count: 37
+#  Last Updated: 2026-12-11 03:34:21 AM (BD Time)
+#  Live Channels Count: 27
 #=================================
 
 #===== AMAIRA Volleyball (1 channels) =====
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Vak%C4%B1fBank%20Vs%20Sesi%20V%C3%B4lei%20Bauru.jpg" group-title="AMAIRA Volleyball", VakıfBank Vs Sesi Vôlei Bauru - SPORTV2 BR+ FHD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Vak%C4%B1fBank%20Vs%20Sesi%20V%C3%B4lei%20Bauru.jpg" group-title="AMAIRA Volleyball", VakÄ±fBank Vs Sesi VÃ´lei Bauru - SPORTV2 BR+ FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd
 
 #===== AMAIRA primevideo (11 channels) =====
-#EXTINF:-1 tvg-name="Fenerbahçe Tarfin vs. Anadolu Efes (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.bb2a68e4-1eb7-4884-921e-f9f44ac7e225/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Fenerbahçe Tarfin vs. Anadolu Efes (Fastly Server)
+#EXTINF:-1 tvg-name="FenerbahÃ§e Tarfin vs. Anadolu Efes (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.bb2a68e4-1eb7-4884-921e-f9f44ac7e225/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",FenerbahÃ§e Tarfin vs. Anadolu Efes (Fastly Server)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u64jsmcmni/out/v1/e515a6193dbd406490e8bbad214dac55/cenc.mpd
 
-#EXTINF:-1 tvg-name="Fenerbahçe Tarfin vs. Anadolu Efes (Amazon Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.bb2a68e4-1eb7-4884-921e-f9f44ac7e225/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Fenerbahçe Tarfin vs. Anadolu Efes (Amazon Server)
+#EXTINF:-1 tvg-name="FenerbahÃ§e Tarfin vs. Anadolu Efes (Amazon Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.bb2a68e4-1eb7-4884-921e-f9f44ac7e225/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",FenerbahÃ§e Tarfin vs. Anadolu Efes (Amazon Server)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u64jsmcmni/out/v1/e515a6193dbd406490e8bbad214dac55/cenc.mpd
 
-#EXTINF:-1 tvg-name="Fenerbahçe Tarfin vs. Anadolu Efes (Cloudfront Server 1)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.bb2a68e4-1eb7-4884-921e-f9f44ac7e225/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Fenerbahçe Tarfin vs. Anadolu Efes (Cloudfront Server 1)
+#EXTINF:-1 tvg-name="FenerbahÃ§e Tarfin vs. Anadolu Efes (Cloudfront Server 1)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.bb2a68e4-1eb7-4884-921e-f9f44ac7e225/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",FenerbahÃ§e Tarfin vs. Anadolu Efes (Cloudfront Server 1)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20
 https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/u64jsmcmni/out/v1/e515a6193dbd406490e8bbad214dac55/cenc.mpd
 
-#EXTINF:-1 tvg-name="Fenerbahçe Tarfin vs. Anadolu Efes (Cloudfront Server 2)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.bb2a68e4-1eb7-4884-921e-f9f44ac7e225/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Fenerbahçe Tarfin vs. Anadolu Efes (Cloudfront Server 2)
+#EXTINF:-1 tvg-name="FenerbahÃ§e Tarfin vs. Anadolu Efes (Cloudfront Server 2)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.bb2a68e4-1eb7-4884-921e-f9f44ac7e225/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",FenerbahÃ§e Tarfin vs. Anadolu Efes (Cloudfront Server 2)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -12439,7 +12375,7 @@ https://a92live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYz
 #KODIPROP:inputstream.adaptive.license_key=b2f36bec88037f418fe981032f6a8203:28c18f7a575d2bd91152db8c84d9d548
 https://a111live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprLqiwBhprGuIwA2Zha2FtYWkCeChmaWQ6MDFhMjYxMDMtOGRkNy03NjQ0LTg2NjEtNGY2NTExOGY5ODFkGQE4oQWhAngzL253MmVkajJwb3Uvb3V0L3YxL2QwYmM0NmE0YTY0ZjRjOThhMDViOGYxYmY0MTNmODhkWCBjy0yiZSvK6kL8zotNcwNnPE3EGfld-jMxRzfV2nBcKw/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/nw2edj2pou/out/v1/d0bc46a4a64f4c98a05b8f1bf413f88d/02db8c28-dbaf-428c-aad1-1256ffe64c24-cenc.mpd
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:02:32 AM 11-12-2026
+#LAST_UPDATE:04:02 AM 11-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:4
@@ -20408,11 +20344,11 @@ https://livestream.sunnxt.com/a4b4f71a8b4344f3a280e906657a517a/GeminiLifeB_IN_in
 https://livestream.sunnxt.com/1893b9ab790747cb80a584873a608dcb/KochuTVB_IN_index.mpd
 
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:02:31 AM 11-12-2026
+#LAST_UPDATE:04:01 AM 11-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:17
-#UPCOMING_COUNT:3
+#LIVE_COUNT:14
+#UPCOMING_COUNT:6
 
 # PLAYLIST_NAME: Kids & Cartoons
 # TOTAL_CHANNELS: 24
