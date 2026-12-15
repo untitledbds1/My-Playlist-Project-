@@ -30,7 +30,7 @@ https://in-mc-vod.fancode.com/mumbai/4251646_english_hls_fb4a24488d28330_1ta-di_
 
 #===== Willow (1 channels) =====
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:08:32 PM 15-12-2026
+#LAST_UPDATE:10:02 PM 15-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:0
@@ -4586,6 +4586,12 @@ https://live20.bozztv.com/giatvplayout7/giatv-209902/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIHYx5JQbJK6JalkTrEKm8UlLfLnVjLYBtt2-UIS7pKQ&s=10" group-title="24/7 Channels",24/7 Oggy and the Cockroaches · BrowserPlay
 https://live20.bozztv.com/giatvplayout7/giatv-210728/index.m3u8
 
+#===== AMAIRA Football (1 channels) =====
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Hazem%20Vs%20Al-Qadsiah.jpg" group-title="AMAIRA Football", Al-Hazem Vs Al-Qadsiah - FOX DEPORTES - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
+
 #===== AMAIRA primevideo (9 channels) =====
 #EXTINF:-1 tvg-name="India U19 vs. Thailand U19 (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.ec612627-1aea-4861-9850-d3124642651f/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",India U19 vs. Thailand U19 (Fastly Server)
 #KODIPROP:inputstream=inputstream.adaptive
@@ -4650,13 +4656,13 @@ https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/zqt4jogw3
 #KODIPROP:inputstream.adaptive.license_key=e11400060df25f2c3d3ca1488c801793:fb179676ff9680ca717df89e0fe06c47
 https://a125live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprNGY1BhprIJ-1A2Zha2FtYWkCeChmaWQ6MDFhMjc3NmYtZGJkNS03MmNjLWFmYTctY2Y1MTA5MmZkMzlhGQE4oQWhAnghL3BsYXliYWNrL20vbTV6YWR0amIzZS9tNXphZHRqYjNlWCC_NoDo4H45HTWMjdtB1gfggzzu0IMzUhsdqRkDgSoXSw/CMH/2386fc3229234e56b77d17303694bdd0/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_a0ebfaae-d881-4d8e-9ba1-4e699ba79f4f_us-east-1_cmh_dash_h264/playback/m/m5zadtjb3e/m5zadtjb3e/cenc.mpd?aws.sessionId=353240bc-c3b3-4bbf-b2d0-a73d20236f5b
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:08:32 PM 15-12-2026
+#LAST_UPDATE:10:02 PM 15-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:1
+#LIVE_COUNT:2
 #UPCOMING_COUNT:0
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:08:32 PM 15-12-2026
+#LAST_UPDATE:10:02 PM 15-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:0
@@ -4665,8 +4671,8 @@ https://a125live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZ
 #  Developed by: Monirul Islam
 #  Telegram: https://t.me/monirul_Islam_SM
 #  Telegram channel : https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-15 08:33:55 PM (BD Time)
-#  Live Channels Count: 0
+#  Last Updated: 2026-12-15 10:03:48 PM (BD Time)
+#  Live Channels Count: 1
 #=================================
 
 #===== Action & Live Action (1 channels) =====
