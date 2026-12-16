@@ -2,16 +2,16 @@
 #===== Fancode (9 channels) =====
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Wednesday, 16 December 2026 at 6:49:37 pm
+#DATE:- Wednesday, 16 December 2026 at 7:39:36 pm
 
 #EXTINF:-1 tvg-id="4251104" tvg-name="Majees Titans Vs Mustafa Fragrance House Strikers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251104_53163_MAT_MFR_fc-App.jpg" tvg-language="English" group-title="Fancode",ENG | Majees Titans Vs Mustafa Fragrance House Strikers
 https://in-mc-vod.fancode.com/mumbai/4251104_english_hls_f6649b5f1421519_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4251585" tvg-name="Up Challengers Vs Bihar Yoddhas" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" tvg-language="English" group-title="Fancode",ENG | Up Challengers Vs Bihar Yoddhas
-https://in-mc-vod.fancode.com/mumbai/4251585_english_hls_bd96176e6397234_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
 #EXTINF:-1 tvg-id="4251648" tvg-name="Vedanta Royal Vs Ganga Warriors" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251648_53191_VER_GAW_FC-App.png" tvg-language="English" group-title="Fancode",ENG | Vedanta Royal Vs Ganga Warriors
 https://in-mc-vod.fancode.com/mumbai/4251648_english_hls_fbe3f25aa143555_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4251079" tvg-name="Gulf Giants Vs Abu Dhabi Knight Riders" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251065_53162_GG_ADKR_FC-WEB.jpg" tvg-language="English" group-title="Fancode",ENG | Gulf Giants Vs Abu Dhabi Knight Riders
+https://in-mc-vod.fancode.com/mumbai/4251079_english_hls_60ed2a32e212084_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4251358" tvg-name="Belgium Vs Germany" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg" tvg-language="English" group-title="Fancode",ENG | Belgium Vs Germany
 https://in-mc-vod.fancode.com/mumbai/4251358_english_hls_94c89f134639832_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
@@ -28,50 +28,41 @@ https://in-mc-vod.fancode.com/mumbai/4251103_english_hls_a333445f5e79069_1ta-di_
 #EXTINF:-1 tvg-id="4251316" tvg-name="Auction" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Kakinada-Premier-League-Auction-2026-Web.png" group-title="Fancode",Auction
 https://in-mc-vod.fancode.com/mumbai/4251316_english_hls_ee31f6403f53976_1ta-di_h264/1080p.m3u8
 
-#===== SonyLIV (5 channels) =====
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238729745912_ISL26_ChennaiyinFC_vs_Inter_Kashi_landscape_thumb.jpg" group-title="SonyLIV", Chennaiyin FC vs Inter Kashi - 16 Dec 2026 [ENG] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797470498~acl=/*~id=56207723459454374305503559486221~hmac=19df83c58700faca6c9f85930021b0fa1f3e2cb2ded88172eb092054b9741e55
-
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238729745912_ISL26_ChennaiyinFC_vs_Inter_Kashi_landscape_thumb.jpg" group-title="SonyLIV", Chennaiyin FC vs Inter Kashi - 16 Dec 2026 [HIN] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120305/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797470498~acl=/*~id=56207723459454374305503559486221~hmac=19df83c58700faca6c9f85930021b0fa1f3e2cb2ded88172eb092054b9741e55
-
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238729745912_ISL26_ChennaiyinFC_vs_Inter_Kashi_landscape_thumb.jpg" group-title="SonyLIV", Chennaiyin FC vs Inter Kashi - 16 Dec 2026 [TAM] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive1612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1797470498~acl=/*~id=56207723459454374305503559486221~hmac=19df83c58700faca6c9f85930021b0fa1f3e2cb2ded88172eb092054b9741e55
-
+#===== SonyLIV (2 channels) =====
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796239179780912_ISL26_OdishaFC_vs_SportingClubDelhi_landscape_thumb.jpg" group-title="SonyLIV", Odisha FC vs Sporting Club Delhi - 16 Dec 2026 [ENG] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797470498~acl=/*~id=56207723459454374305503559486221~hmac=19df83c58700faca6c9f85930021b0fa1f3e2cb2ded88172eb092054b9741e55
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797473532~acl=/*~id=72297051146085664480412714496314~hmac=974c4a57c9ed7a97296dcdc693f373fd0eca32774f671440660cbf95c05b0171
 
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796239179780912_ISL26_OdishaFC_vs_SportingClubDelhi_landscape_thumb.jpg" group-title="SonyLIV", Odisha FC vs Sporting Club Delhi - 16 Dec 2026 [HIN] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797470498~acl=/*~id=56207723459454374305503559486221~hmac=19df83c58700faca6c9f85930021b0fa1f3e2cb2ded88172eb092054b9741e55
+https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797473532~acl=/*~id=72297051146085664480412714496314~hmac=974c4a57c9ed7a97296dcdc693f373fd0eca32774f671440660cbf95c05b0171
 
 #===== Willow (6 channels) =====
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:07:02 PM 16-12-2026
+#LAST_UPDATE:08:02 PM 16-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:3
 #UPCOMING_COUNT:17
-
-#EXTINF:-1 tvg-id="B0HT8CPHTK" tvg-name="IPL 2027 Player Auction - IPL 2027 Auction" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b37e3d9-4d8c-4ba5-a01e-171518907b8e/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow",IPL 2027 Player Auction - IPL 2027 Auction
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cd502992984f0196acf899b6979489c9:ea0e1fe8b328277c5db17d6008b697a7
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd
 
 #EXTINF:-1 tvg-id="B0HTC3SWTT" tvg-name="South Africa Women vs. India Women" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9a508e9c-3989-4852-9400-b56bd1a9413c/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow",South Africa Women vs. India Women
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8aa1a32d572bc6b01d6c63ec5e6be0e5:b65ce3f2a8e1d0c0b888a3f0f1ea6329
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/fxasfgzp1r/out/v1/1745c8759f9e4baca74e9b93b687520c/cenc.mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fxasfgzp1r/out/v1/1745c8759f9e4baca74e9b93b687520c/cenc.mpd
 
 #EXTINF:-1 tvg-id="B0HV1LXJBL" tvg-name="India vs. Sri Lanka" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.45e19891-5eee-4ed9-ad07-12d6f5021ffc/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow",India vs. Sri Lanka
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9e8636fa3d960970cb645561ad0619ce:8f547fc07e4ecf4a20531ba44bb25d11
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/uu8psuukri/out/v1/3f49afb735084e47adc933283daa82d3/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/uu8psuukri/out/v1/3f49afb735084e47adc933283daa82d3/cenc.mpd
+
+#EXTINF:-1 tvg-id="B0HTC92MLR" tvg-name="International League T20 2026 - Qualifier 1 - Gulf Giants vs Abu Dhabi Knight Riders" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.fff0dee7-25aa-4260-98c1-751d57ec69e9/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow",International League T20 2026 - Qualifier 1 - Gulf Giants vs Abu Dhabi Knight Riders
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=dabc4c73b628490df2e4f8381a33b5f5:5c66b53f72f04e53cc2554715d346187
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bfd7uidi1i/out/v1/6271bd04e9b349a794a3924600c696eb/cenc.mpd
 
 #EXTINF:-1 tvg-id="B0HT38VYLD" tvg-name="ACC Women's U19 Asia Cup 2026 - 11th Match - Bangladesh Women U19 vs United Arab Emirates Women U19" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8d13c2eb-7092-4007-8e82-272f1f446886/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow",ACC Women's U19 Asia Cup 2026 - 11th Match - Bangladesh Women U19 vs United Arab Emirates Women U19
 #KODIPROP:inputstream=inputstream.adaptive
@@ -4651,34 +4642,68 @@ https://live20.bozztv.com/giatvplayout7/giatv-209902/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIHYx5JQbJK6JalkTrEKm8UlLfLnVjLYBtt2-UIS7pKQ&s=10" group-title="24/7 Channels",24/7 Oggy and the Cockroaches · BrowserPlay
 https://live20.bozztv.com/giatvplayout7/giatv-210728/index.m3u8
 
-#===== AMAIRA Cricket (54 channels) =====
-#EXTINF:-1 tvg-id="B0HT8CPHTK" tvg-name="IPL 2027 Player Auction - IPL 2027 Auction" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b37e3d9-4d8c-4ba5-a01e-171518907b8e/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="AMAIRA Cricket",IPL 2027 Player Auction - IPL 2027 Auction
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cd502992984f0196acf899b6979489c9:ea0e1fe8b328277c5db17d6008b697a7
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd
-
+#===== AMAIRA Cricket (58 channels) =====
 #EXTINF:-1 tvg-id="B0HTC3SWTT" tvg-name="South Africa Women vs. India Women" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9a508e9c-3989-4852-9400-b56bd1a9413c/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="AMAIRA Cricket",South Africa Women vs. India Women
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8aa1a32d572bc6b01d6c63ec5e6be0e5:b65ce3f2a8e1d0c0b888a3f0f1ea6329
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/fxasfgzp1r/out/v1/1745c8759f9e4baca74e9b93b687520c/cenc.mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fxasfgzp1r/out/v1/1745c8759f9e4baca74e9b93b687520c/cenc.mpd
 
 #EXTINF:-1 tvg-id="B0HV1LXJBL" tvg-name="India vs. Sri Lanka" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.45e19891-5eee-4ed9-ad07-12d6f5021ffc/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="AMAIRA Cricket",India vs. Sri Lanka
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9e8636fa3d960970cb645561ad0619ce:8f547fc07e4ecf4a20531ba44bb25d11
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/uu8psuukri/out/v1/3f49afb735084e47adc933283daa82d3/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/uu8psuukri/out/v1/3f49afb735084e47adc933283daa82d3/cenc.mpd
+
+#EXTINF:-1 tvg-id="B0HTC92MLR" tvg-name="International League T20 2026 - Qualifier 1 - Gulf Giants vs Abu Dhabi Knight Riders" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.fff0dee7-25aa-4260-98c1-751d57ec69e9/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="AMAIRA Cricket",International League T20 2026 - Qualifier 1 - Gulf Giants vs Abu Dhabi Knight Riders
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=dabc4c73b628490df2e4f8381a33b5f5:5c66b53f72f04e53cc2554715d346187
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bfd7uidi1i/out/v1/6271bd04e9b349a794a3924600c696eb/cenc.mpd
 #=================================
 #  Developed by: Monirul Islam
 #  Telegram: https://t.me/monirul_Islam_SM
 #  Telegram channel : https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-16 07:07:09 PM (BD Time)
-#  Live Channels Count: 62
+#  Last Updated: 2026-12-16 08:06:57 PM (BD Time)
+#  Live Channels Count: 67
 #=================================
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="AMAIRA Cricket", ILT20 vs ILT20 - WILLOW FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9306915bab41f18535fe2f98863609e8:848c28eb429de04795f59657b3cbe89e
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhko4p0yqv/out/v1/dc84292187214ddc926d71c646a7c265/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="AMAIRA Cricket", ILT20 vs ILT20 - TNT SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="AMAIRA Cricket", ILT20 vs ILT20 - WILLOW ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9306915bab41f18535fe2f98863609e8:848c28eb429de04795f59657b3cbe89e
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rhko4p0yqv/out/v1/dc84292187214ddc926d71c646a7c265/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="AMAIRA Cricket", ILT20 vs ILT20 - TAMASHA FHD
+https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="AMAIRA Cricket", ILT20 vs ILT20 - SandBrix HD
+https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="AMAIRA Cricket", ILT20 vs ILT20 - UNITE8 HIN HD
+http://103.205.132.29:8081/Unite8-sports-1/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="AMAIRA Cricket", ILT20 vs ILT20 - ZEE ZEST (IND)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735
+https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="AMAIRA Cricket", ILT20 vs ILT20 - UNITE SPORTS (IND)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc07a988d49941908240015df4bcf1ce:0e1aec6204677fe10f2aafaf92f43060
+https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg" group-title="AMAIRA Cricket", IND vs SL - WILLOW FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -4827,26 +4852,6 @@ https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clie
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA-W%20vs%20IND-W.jpg" group-title="AMAIRA Cricket", SA-W vs IND-W - SD SERVER
 http://193.47.62.59/hls/AAAA.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%20Vs%20IPL%20Auction.jpg" group-title="AMAIRA Cricket", IPL Auction Vs IPL Auction - WILLOW - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%20Vs%20IPL%20Auction.jpg" group-title="AMAIRA Cricket", IPL Auction Vs IPL Auction - WILLOW - ALT
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%20Vs%20IPL%20Auction.jpg" group-title="AMAIRA Cricket", IPL Auction Vs IPL Auction - HOTSTAR HIN - IN
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774
-https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%20Vs%20IPL%20Auction.jpg" group-title="AMAIRA Cricket", IPL Auction Vs IPL Auction - HOTSTAR ENG - IN
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a
-https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20Vs%20India%20Women.jpg" group-title="AMAIRA Cricket", South Africa Women Vs India Women - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=51c613a7b3e5a4e6cf9ff5133c492db2:3d316c332b31bdcd70a27125199b5903
@@ -4897,12 +4902,18 @@ https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20Vs%20Sri%20Lanka.jpg" group-title="AMAIRA Cricket", India Vs Sri Lanka - FANCODE - IN
 https://in-mc-vod.fancode.com/mumbai/4251162_english_hls_7713744bb573888_1ta-di_h264/index.m3u8
 
-#===== AMAIRA Football (8 channels) =====
+#===== AMAIRA Football (9 channels) =====
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Fateh%20vs%20Al-Kholood.jpg" group-title="AMAIRA Football", Al-Fateh vs Al-Kholood - Link 1
+https://no_link.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Shabab%20vs%20Neom.jpg" group-title="AMAIRA Football", Al-Shabab vs Neom - Link 1
+https://no_link.m3u8
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Borneo%20vs%20Ratchaburi.jpg" group-title="AMAIRA Football", Borneo vs Ratchaburi - SD SERVER
 http://193.47.62.41/hls/JRRRAAAAA.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/C%C3%B4ng%20An%20HCMC%20vs%20Kuching.jpg" group-title="AMAIRA Football", Công An HCMC vs Kuching - SD SERVER
-http://193.47.62.41/hls/JRRRAA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Gil%20Vicente%20vs%20Braga.jpg" group-title="AMAIRA Football", Gil Vicente vs Braga - Link 1
+https://no_link.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="AMAIRA Football", ISL vs ISL - SonyLiv (ENG)
 https://sonymtmnew-akamaized.pages.dev/hls/live/2120304/footlive1612/ENG/master.m3u8
@@ -4918,9 +4929,6 @@ http://193.47.62.41/hls/JRRRAAAAAQ.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="AMAIRA Football", ISL vs ISL - HD SERVER
 https://live3979.zundrixmediapipeline.com/live/channel17.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Manila%20Digger%20vs%20Buriram.jpg" group-title="AMAIRA Football", Manila Digger vs Buriram - SD SERVER
-http://193.47.62.41/hls/JRRRAAA.m3u8
 
 #===== AMAIRA Others (3 channels) =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="AMAIRA Others", GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF FHD
@@ -4951,13 +4959,6 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uu8psuukri/
 #KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
 
-#EXTINF:-1 tvg-id="B0HT8CPHTK" tvg-name="IPL 2027 Player Auction - IPL 2027 Auction" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.3b37e3d9-4d8c-4ba5-a01e-171518907b8e/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",IPL 2027 Player Auction - IPL 2027 Auction
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cd502992984f0196acf899b6979489c9:ea0e1fe8b328277c5db17d6008b697a7
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd
-
 #EXTINF:-1 tvg-id="B0HTC3SWTT" tvg-name="South Africa Women vs. India Women" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.9a508e9c-3989-4852-9400-b56bd1a9413c/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",South Africa Women vs. India Women
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -4970,9 +4971,16 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/fxasfgzp
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e14535ab02e4065cc846047f1feee48d:a51c5c164f9a6b0ae751afeec7f85052
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vax19ewjes/out/v1/f077d112d47e4a899664fa27031ba9fa/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vax19ewjes/out/v1/f077d112d47e4a899664fa27031ba9fa/cenc.mpd
+
+#EXTINF:-1 tvg-id="B0HTC92MLR" tvg-name="International League T20 2026 - Qualifier 1 - Gulf Giants vs Abu Dhabi Knight Riders" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.fff0dee7-25aa-4260-98c1-751d57ec69e9/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",International League T20 2026 - Qualifier 1 - Gulf Giants vs Abu Dhabi Knight Riders
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=dabc4c73b628490df2e4f8381a33b5f5:5c66b53f72f04e53cc2554715d346187
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bfd7uidi1i/out/v1/6271bd04e9b349a794a3924600c696eb/cenc.mpd
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:07:02 PM 16-12-2026
+#LAST_UPDATE:08:02 PM 16-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:3
@@ -5070,10 +5078,10 @@ https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/evewsh19e
 #KODIPROP:inputstream.adaptive.license_key=4f2ff5ddcc887c84c35487e0935c8f5f:5facdc672eb528921529496ac0b78980
 https://a124live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprNYaEBhprIcAEA2Zha2FtYWkCeChmaWQ6MDFhMjdiZDYtMTI5Ny03NGU5LThkYTgtZTNiZThkMDM4MGRhGQE4oQWhAnghL3BsYXliYWNrL20veWh3eHd5d3NpZC95aHd4d3l3c2lkWCBTTDgzbXVCB58SR0Bghzw5qhGcuTV1j0pjdBtX5HSkBA/IAD/c95cf5b3f4a44d3da66f4356ebd26838/v1/dash/791992545818/imdb_ottera_amzn1_dv_live_csid_5eedb251-2714-45a7-baf4-ff836e7170e2_us-east-1_iad_dash_h264_none_stereo/playback/m/yhwxwywsid/yhwxwywsid/cenc.mpd?aws.sessionId=7f369dd5-fe35-4583-831f-3c5043018be5
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:07:02 PM 16-12-2026
+#LAST_UPDATE:08:02 PM 16-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:6
+#LIVE_COUNT:5
 #UPCOMING_COUNT:0
 
 #===== Action & Live Action (1 channels) =====
