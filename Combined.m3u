@@ -2,10 +2,7 @@
 #===== Fancode (10 channels) =====
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Wednesday, 16 December 2026 at 8:24:36 pm
-
-#EXTINF:-1 tvg-id="4251648" tvg-name="Vedanta Royal Vs Ganga Warriors" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251648_53191_VER_GAW_FC-App.png" tvg-language="English" group-title="Fancode",ENG | Vedanta Royal Vs Ganga Warriors
-https://in-mc-vod.fancode.com/mumbai/4251648_english_hls_fbe3f25aa143555_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#DATE:- Wednesday, 16 December 2026 at 9:24:40 pm
 
 #EXTINF:-1 tvg-id="4251079" tvg-name="Abu Dhabi Knight Riders Vs Gulf Giants" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251065_53162_GG_ADKR_FC-WEB.jpg" tvg-language="English" group-title="Fancode",ENG | Abu Dhabi Knight Riders Vs Gulf Giants
 https://in-mc-vod.fancode.com/mumbai/4251079_english_hls_60ed2a32e212084_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
@@ -16,8 +13,11 @@ https://in-mc-vod.fancode.com/mumbai/4251586_english_hls_81a3a61a4159849_1ta-di_
 #EXTINF:-1 tvg-id="4251105" tvg-name="Muscat Thunderers Vs Ias Invincibles" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251105_53163_MUT_IAI_fc-App.jpg" tvg-language="English" group-title="Fancode",ENG | Muscat Thunderers Vs Ias Invincibles
 https://in-mc-vod.fancode.com/mumbai/4251105_english_hls_1da9df14d293741_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4251358" tvg-name="Belgium Vs Germany" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg" tvg-language="English" group-title="Fancode",ENG | Belgium Vs Germany
-https://in-mc-vod.fancode.com/mumbai/4251358_english_hls_94c89f134639832_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4250997" tvg-name="Al Fayha Fc Vs Al Nassr Fc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250997_53025_ALF_ANF_FC-App_1795077051578.png" tvg-language="English" group-title="Fancode",ENG | Al Fayha Fc Vs Al Nassr Fc
+https://in-mc-vod.fancode.com/mumbai/4250997_english_hls_f28803784545430_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4251429" tvg-name="Spain Women Vs Netherlands Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251429_53183_SPA-W_NED-W_FC-App_1796867866304.jpg" tvg-language="English" group-title="Fancode",ENG | Spain Women Vs Netherlands Women
+https://in-mc-vod.fancode.com/mumbai/4251429_english_hls_704573b7ea83883_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4251667" tvg-name="Bahrain Vs Maldives" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251667_53193_BRN_MDV_fc-app.png" group-title="Fancode",Bahrain Vs Maldives
 https://in-mc-vod.fancode.com/mumbai/4251667_english_hls_187470027c66900_1ta-di_h264/1080p.m3u8
@@ -33,39 +33,32 @@ https://in-mc-vod.fancode.com/mumbai/4251316_english_hls_ee31f6403f53976_1ta-di_
 
 #===== SonyLIV (2 channels) =====
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796239179780912_ISL26_OdishaFC_vs_SportingClubDelhi_landscape_thumb.jpg" group-title="SonyLIV", Odisha FC vs Sporting Club Delhi - 16 Dec 2026 [ENG] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797476565~acl=/*~id=57727722668870679047793366229679~hmac=21ef2db791f662f520411910977a5664cee0c1b90af75ff2c5bbc5625adfe134
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797479600~acl=/*~id=22735888211088040585798725859731~hmac=4f57fe934c3589b22a98fa948a8e100b0de7bedc6acc1a3725bb0e211b7cf6c3
 
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796239179780912_ISL26_OdishaFC_vs_SportingClubDelhi_landscape_thumb.jpg" group-title="SonyLIV", Odisha FC vs Sporting Club Delhi - 16 Dec 2026 [HIN] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797476565~acl=/*~id=57727722668870679047793366229679~hmac=21ef2db791f662f520411910977a5664cee0c1b90af75ff2c5bbc5625adfe134
+https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797479600~acl=/*~id=22735888211088040585798725859731~hmac=4f57fe934c3589b22a98fa948a8e100b0de7bedc6acc1a3725bb0e211b7cf6c3
 
-#===== Willow (6 channels) =====
+#===== Willow (5 channels) =====
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:09:02 PM 16-12-2026
+#LAST_UPDATE:09:32 PM 16-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:3
-#UPCOMING_COUNT:17
-
-#EXTINF:-1 tvg-id="B0HTC3SWTT" tvg-name="South Africa Women vs. India Women" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9a508e9c-3989-4852-9400-b56bd1a9413c/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow",South Africa Women vs. India Women
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8aa1a32d572bc6b01d6c63ec5e6be0e5:b65ce3f2a8e1d0c0b888a3f0f1ea6329
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fxasfgzp1r/out/v1/1745c8759f9e4baca74e9b93b687520c/cenc.mpd
+#LIVE_COUNT:2
+#UPCOMING_COUNT:18
 
 #EXTINF:-1 tvg-id="B0HV1LXJBL" tvg-name="India vs. Sri Lanka" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.45e19891-5eee-4ed9-ad07-12d6f5021ffc/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow",India vs. Sri Lanka
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9e8636fa3d960970cb645561ad0619ce:8f547fc07e4ecf4a20531ba44bb25d11
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/uu8psuukri/out/v1/3f49afb735084e47adc933283daa82d3/cenc.mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uu8psuukri/out/v1/3f49afb735084e47adc933283daa82d3/cenc.mpd
 
 #EXTINF:-1 tvg-id="B0HTC92MLR" tvg-name="International League T20 2026 - Qualifier 1 - Gulf Giants vs Abu Dhabi Knight Riders" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.fff0dee7-25aa-4260-98c1-751d57ec69e9/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow",International League T20 2026 - Qualifier 1 - Gulf Giants vs Abu Dhabi Knight Riders
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=dabc4c73b628490df2e4f8381a33b5f5:5c66b53f72f04e53cc2554715d346187
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bfd7uidi1i/out/v1/6271bd04e9b349a794a3924600c696eb/cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/bfd7uidi1i/out/v1/6271bd04e9b349a794a3924600c696eb/cenc.mpd
 
 #EXTINF:-1 tvg-id="B0HT38VYLD" tvg-name="ACC Women's U19 Asia Cup 2026 - 11th Match - Bangladesh Women U19 vs United Arab Emirates Women U19" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8d13c2eb-7092-4007-8e82-272f1f446886/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow",ACC Women's U19 Asia Cup 2026 - 11th Match - Bangladesh Women U19 vs United Arab Emirates Women U19
 #KODIPROP:inputstream=inputstream.adaptive
@@ -4645,33 +4638,26 @@ https://live20.bozztv.com/giatvplayout7/giatv-209902/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIHYx5JQbJK6JalkTrEKm8UlLfLnVjLYBtt2-UIS7pKQ&s=10" group-title="24/7 Channels",24/7 Oggy and the Cockroaches · BrowserPlay
 https://live20.bozztv.com/giatvplayout7/giatv-210728/index.m3u8
 
-#===== AMAIRA Cricket (66 channels) =====
-#EXTINF:-1 tvg-id="B0HTC3SWTT" tvg-name="South Africa Women vs. India Women" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9a508e9c-3989-4852-9400-b56bd1a9413c/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="AMAIRA Cricket",South Africa Women vs. India Women
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8aa1a32d572bc6b01d6c63ec5e6be0e5:b65ce3f2a8e1d0c0b888a3f0f1ea6329
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fxasfgzp1r/out/v1/1745c8759f9e4baca74e9b93b687520c/cenc.mpd
-
+#===== AMAIRA Cricket (65 channels) =====
 #EXTINF:-1 tvg-id="B0HV1LXJBL" tvg-name="India vs. Sri Lanka" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.45e19891-5eee-4ed9-ad07-12d6f5021ffc/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="AMAIRA Cricket",India vs. Sri Lanka
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9e8636fa3d960970cb645561ad0619ce:8f547fc07e4ecf4a20531ba44bb25d11
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/uu8psuukri/out/v1/3f49afb735084e47adc933283daa82d3/cenc.mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uu8psuukri/out/v1/3f49afb735084e47adc933283daa82d3/cenc.mpd
 
 #EXTINF:-1 tvg-id="B0HTC92MLR" tvg-name="International League T20 2026 - Qualifier 1 - Gulf Giants vs Abu Dhabi Knight Riders" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.fff0dee7-25aa-4260-98c1-751d57ec69e9/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="AMAIRA Cricket",International League T20 2026 - Qualifier 1 - Gulf Giants vs Abu Dhabi Knight Riders
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=dabc4c73b628490df2e4f8381a33b5f5:5c66b53f72f04e53cc2554715d346187
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bfd7uidi1i/out/v1/6271bd04e9b349a794a3924600c696eb/cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/bfd7uidi1i/out/v1/6271bd04e9b349a794a3924600c696eb/cenc.mpd
 #=================================
 #  Developed by: Monirul Islam
 #  Telegram: https://t.me/monirul_Islam_SM
 #  Telegram channel : https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-16 09:07:07 PM (BD Time)
-#  Live Channels Count: 78
+#  Last Updated: 2026-12-16 09:37:09 PM (BD Time)
+#  Live Channels Count: 81
 #=================================
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="AMAIRA Cricket", ILT20 vs ILT20 - WILLOW FHD
@@ -4943,7 +4929,7 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mp
 #KODIPROP:inputstream.adaptive.license_key=bc07a988d49941908240015df4bcf1ce:0e1aec6204677fe10f2aafaf92f43060
 https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd
 
-#===== AMAIRA Football (12 channels) =====
+#===== AMAIRA Football (15 channels) =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Fateh%20vs%20Al-Kholood.jpg" group-title="AMAIRA Football", Al-Fateh vs Al-Kholood - HD SERVER
 https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
 
@@ -4955,6 +4941,21 @@ https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Fayha%20vs%20Al-Nassr.jpg" group-title="AMAIRA Football", Al-Fayha vs Al-Nassr - Link 1
 https://no_link.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Fayha%20vs%20Al-Nassr.jpg" group-title="AMAIRA Football", Al-Fayha vs Al-Nassr - FOX SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Fayha%20vs%20Al-Nassr.jpg" group-title="AMAIRA Football", Al-Fayha vs Al-Nassr - FOX DEPORTES - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Fayha%20vs%20Al-Nassr.jpg" group-title="AMAIRA Football", Al-Fayha vs Al-Nassr - SportDigital Fussball
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Shabab%20vs%20Neom.jpg" group-title="AMAIRA Football", Al-Shabab vs Neom - HD SERVER
 https://live3979.zundrixmediapipeline.com/live/channel16.m3u8
@@ -4994,47 +4995,33 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="AMAIRA Others", GOLF EVENTOS vs GOLF EVENTOS - SD SERVER
 http://193.47.62.59/hls/UUUU.m3u8
 
-#===== AMAIRA Prime Video Sports (5 channels) =====
-#EXTINF:-1 tvg-id="B0HT4G19TF" tvg-name="South Africa vs. India" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.24574baf-b069-404b-b04e-1f57143cef84/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",South Africa vs. India
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
-
-#EXTINF:-1 tvg-id="B0HTC92MLR" tvg-name="International League T20 2026 - Qualifier 1 - Gulf Giants vs Abu Dhabi Knight Riders" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.fff0dee7-25aa-4260-98c1-751d57ec69e9/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",International League T20 2026 - Qualifier 1 - Gulf Giants vs Abu Dhabi Knight Riders
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=dabc4c73b628490df2e4f8381a33b5f5:5c66b53f72f04e53cc2554715d346187
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bfd7uidi1i/out/v1/6271bd04e9b349a794a3924600c696eb/cenc.mpd
-
-#EXTINF:-1 tvg-id="B0HTC3SWTT" tvg-name="South Africa Women vs. India Women" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.9a508e9c-3989-4852-9400-b56bd1a9413c/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",South Africa Women vs. India Women
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8aa1a32d572bc6b01d6c63ec5e6be0e5:b65ce3f2a8e1d0c0b888a3f0f1ea6329
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/fxasfgzp1r/out/v1/1745c8759f9e4baca74e9b93b687520c/cenc.mpd
-
-#EXTINF:-1 tvg-id="B0HW83NLXH" tvg-name="The Morning Drive" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.fff36fba-e775-4282-b39e-e25de0805817/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",The Morning Drive
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e14535ab02e4065cc846047f1feee48d:a51c5c164f9a6b0ae751afeec7f85052
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vax19ewjes/out/v1/f077d112d47e4a899664fa27031ba9fa/cenc.mpd
-
+#===== AMAIRA Prime Video Sports (3 channels) =====
 #EXTINF:-1 tvg-id="B0HV1LXJBL" tvg-name="India vs. Sri Lanka" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.45e19891-5eee-4ed9-ad07-12d6f5021ffc/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",India vs. Sri Lanka
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9e8636fa3d960970cb645561ad0619ce:8f547fc07e4ecf4a20531ba44bb25d11
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/uu8psuukri/out/v1/3f49afb735084e47adc933283daa82d3/cenc.mpd
+
+#EXTINF:-1 tvg-id="B0HT4G19TF" tvg-name="South Africa vs. India" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.24574baf-b069-404b-b04e-1f57143cef84/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",South Africa vs. India
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
+
+#EXTINF:-1 tvg-id="B0HTC92MLR" tvg-name="International League T20 2026 - Qualifier 1 - Gulf Giants vs Abu Dhabi Knight Riders" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.fff0dee7-25aa-4260-98c1-751d57ec69e9/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",International League T20 2026 - Qualifier 1 - Gulf Giants vs Abu Dhabi Knight Riders
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=dabc4c73b628490df2e4f8381a33b5f5:5c66b53f72f04e53cc2554715d346187
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bfd7uidi1i/out/v1/6271bd04e9b349a794a3924600c696eb/cenc.mpd
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:09:02 PM 16-12-2026
+#LAST_UPDATE:09:32 PM 16-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:3
-#UPCOMING_COUNT:17
+#LIVE_COUNT:2
+#UPCOMING_COUNT:18
 
 #===== AMAIRA primevideo (20 channels) =====
 #EXTINF:-1 tvg-name="India vs. Sri Lanka (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.45e19891-5eee-4ed9-ad07-12d6f5021ffc/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",India vs. Sri Lanka (Fastly Server)
@@ -5177,10 +5164,10 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bfd7uidi
 #KODIPROP:inputstream.adaptive.license_key=dabc4c73b628490df2e4f8381a33b5f5:5c66b53f72f04e53cc2554715d346187
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bfd7uidi1i/out/v1/6271bd04e9b349a794a3924600c696eb/cenc.mpd
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:09:02 PM 16-12-2026
+#LAST_UPDATE:09:32 PM 16-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:7
+#LIVE_COUNT:5
 #UPCOMING_COUNT:0
 
 #===== Action & Live Action (1 channels) =====
