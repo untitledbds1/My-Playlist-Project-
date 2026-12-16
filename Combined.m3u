@@ -1,11 +1,8 @@
 #EXTM3U x-tvg-url="https://www.tsepg.cf/epg.xml.gz"
-#===== Fancode (20 channels) =====
+#===== Fancode (19 channels) =====
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Thursday, 17 December 2026 at 1:54:30 am
-
-#EXTINF:-1 tvg-id="4250738" tvg-name="Crystal Palace Vs Sunderland" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250738_53016_CRY_SUN_fc-app.png" tvg-language="English" group-title="Fancode",ENG | Crystal Palace Vs Sunderland
-https://in-mc-vod.fancode.com/mumbai/4250738_english_hls_5dc26e50c240584_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#DATE:- Thursday, 17 December 2026 at 3:14:29 am
 
 #EXTINF:-1 tvg-id="4249513" tvg-name="Roma Women Vs Real Madrid Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249513_53078_ROM-W_RM-W_fc-web.jpg" tvg-language="English" group-title="Fancode",ENG | Roma Women Vs Real Madrid Women
 https://in-mc-vod.fancode.com/mumbai/4249513_english_hls_1b79a8207f47444_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
@@ -63,7 +60,7 @@ https://in-mc-vod.fancode.com/mumbai/4251429_english_hls_704573b7ea83883_2ta-di_
 
 #===== Willow (2 channels) =====
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:02:32 AM 17-12-2026
+#LAST_UPDATE:03:32 AM 17-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:0
@@ -4670,7 +4667,7 @@ http://193.47.62.55/hls/lllll.m3u8
 #KODIPROP:inputstream.adaptive.license_key=a49085f8da5e65af1efff0edac830b1f:4659bc58a85c062e3fe0c039a446fe47
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd
 
-#===== AMAIRA Football (102 channels) =====
+#===== AMAIRA Football (101 channels) =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Arosa%20vs%20Atl%C3%A9tico%20Madrid.jpg" group-title="AMAIRA Football", Arosa vs Atlético Madrid - PREMIER SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
@@ -4761,9 +4758,6 @@ http://193.47.62.43/hls/IPPPQQQ.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e52bd909ad75ba51852d7a76a5594353:50293d4c8b339c831202c5b9b01e84e6
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5zlreiia9g/out/v1/f05bf4caca1b4e00965a224a6c8a4061/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Hoek%20vs%20AZ.jpg" group-title="AMAIRA Football", Hoek vs AZ - LOW QUALITY
-http://193.47.62.43/hls/kkkkAA.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Inter%20vs%20Arsenal.jpg" group-title="AMAIRA Football", Inter vs Arsenal - PARAMOUNT+ FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -5136,9 +5130,9 @@ https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:02:32 AM 17-12-2026
+#LAST_UPDATE:03:32 AM 17-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:0
@@ -5147,8 +5141,8 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1
 #  Developed by: Monirul Islam
 #  Telegram: https://t.me/monirul_Islam_SM
 #  Telegram channel : https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-17 02:37:32 AM (BD Time)
-#  Live Channels Count: 116
+#  Last Updated: 2026-12-17 03:36:50 AM (BD Time)
+#  Live Channels Count: 115
 #=================================
 
 #===== AMAIRA primevideo (20 channels) =====
@@ -5292,7 +5286,7 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bfd7uidi
 #KODIPROP:inputstream.adaptive.license_key=dabc4c73b628490df2e4f8381a33b5f5:5c66b53f72f04e53cc2554715d346187
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bfd7uidi1i/out/v1/6271bd04e9b349a794a3924600c696eb/cenc.mpd
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:02:32 AM 17-12-2026
+#LAST_UPDATE:03:32 AM 17-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:6
