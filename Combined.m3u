@@ -1,16 +1,26 @@
 #EXTM3U x-tvg-url="https://www.tsepg.cf/epg.xml.gz"
-#===== Fancode (1 channels) =====
+#===== Fancode (2 channels) =====
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-# Last Checked: Thursday, 17 December 2026 at 4:24:29 am
+#DATE:- Thursday, 17 December 2026 at 5:49:31 am
 
-#===== Willow (1 channels) =====
+#EXTINF:-1 tvg-id="4250960" tvg-name="New Zealand Vs Australia" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png" tvg-language="English" group-title="Fancode",ENG | New Zealand Vs Australia
+https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d11895_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#===== Willow (2 channels) =====
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:05:32 AM 17-12-2026
+#LAST_UPDATE:06:02 AM 17-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:0
-#UPCOMING_COUNT:20
+#LIVE_COUNT:1
+#UPCOMING_COUNT:19
+
+#EXTINF:-1 tvg-id="B0HPMK3QCS" tvg-name="New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.12b18962-e63d-462f-a25f-3a6e7a6c2c79/4/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow",New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=25b957428b76a2ad2bc5f9c88a41c4d0:96b58bd4cb84a6fa4b750a5837012c8e
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd
 
 #===== Prime Video (1 channels) =====
 #DATE:- 03-12-2026 13:19
@@ -4563,10 +4573,10 @@ https://live20.bozztv.com/giatvplayout7/giatv-209902/index.m3u8
 https://live20.bozztv.com/giatvplayout7/giatv-210728/index.m3u8
 
 #===== AMAIRA Basketball (7 channels) =====
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Celtics%20vs%20Wizard.jpg" group-title="AMAIRA Basketball", Celtics vs Wizard - Link 1
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bulls%20vs%20Jazz.jpg" group-title="AMAIRA Basketball", Bulls vs Jazz - Link 1
 https://no_link.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Hornets%20vs%20Clipper.jpg" group-title="AMAIRA Basketball", Hornets vs Clipper - Link 1
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Grizzlies%20vs%20Heat.jpg" group-title="AMAIRA Basketball", Grizzlies vs Heat - Link 1
 https://no_link.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Magic%20vs%20Cavalier.jpg" group-title="AMAIRA Basketball", Magic vs Cavalier - Link 1
@@ -4575,13 +4585,13 @@ https://no_link.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Nets%20vs%20Maverick.jpg" group-title="AMAIRA Basketball", Nets vs Maverick - Link 1
 https://no_link.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Pacers%20vs%20Warrior.jpg" group-title="AMAIRA Basketball", Pacers vs Warrior - Link 1
-https://no_link.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Pistons%20vs%20Sun.jpg" group-title="AMAIRA Basketball", Pistons vs Sun - Link 1
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Pelicans%20vs%20Knick.jpg" group-title="AMAIRA Basketball", Pelicans vs Knick - Link 1
 https://no_link.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Raptors%20vs%20Spur.jpg" group-title="AMAIRA Basketball", Raptors vs Spur - Link 1
+https://no_link.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Thunder%20vs%20King.jpg" group-title="AMAIRA Basketball", Thunder vs King - Link 1
 https://no_link.m3u8
 
 #===== AMAIRA Boxing (14 channels) =====
@@ -4641,7 +4651,21 @@ http://193.47.62.55/hls/lllll.m3u8
 #KODIPROP:inputstream.adaptive.license_key=a49085f8da5e65af1efff0edac830b1f:4659bc58a85c062e3fe0c039a446fe47
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd
 
-#===== AMAIRA Cricket (8 channels) =====
+#===== AMAIRA Cricket (9 channels) =====
+#EXTINF:-1 tvg-id="B0HPMK3QCS" tvg-name="New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.12b18962-e63d-462f-a25f-3a6e7a6c2c79/4/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="AMAIRA Cricket",New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=25b957428b76a2ad2bc5f9c88a41c4d0:96b58bd4cb84a6fa4b750a5837012c8e
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd
+#=================================
+#  Developed by: Monirul Islam
+#  Telegram: https://t.me/monirul_Islam_SM
+#  Telegram channel : https://t.me/sm_iptv_bd
+#  Last Updated: 2026-12-17 06:07:14 AM (BD Time)
+#  Live Channels Count: 32
+#=================================
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg" group-title="AMAIRA Cricket", AUS vs NZ - WILLOW FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2ac9be49f23b9852faec01d7cfb2ca8f:8aff3a6c7dea7c0ad9c7f5ced99d9064
@@ -4688,6 +4712,34 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="AMAIRA Others", GOLF EVENTOS vs GOLF EVENTOS - SD SERVER
 http://193.47.62.59/hls/UUUU.m3u8
 
+#===== AMAIRA Prime Video Sports (3 channels) =====
+#EXTINF:-1 tvg-id="B0HTYTZCNH" tvg-name="Longwood vs. Elon" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.5cc56e77-e678-4b7c-a363-9d4d65accf6c/2/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="AMAIRA Prime Video Sports",Longwood vs. Elon
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd
+
+#EXTINF:-1 tvg-id="B0HNFH385B" tvg-name="Duke vs. UCLA" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.95221c9a-4e60-437f-a4e8-2e317c89d31b/3/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="AMAIRA Prime Video Sports",Duke vs. UCLA
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=96b08d24b0fa4b65fee721844ee216e0:f22e996f6bd18b571e3f9d25167a0526
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/evewsh19eb/out/v1/5ff67c8e84a148ac8407bbf1269b2049/cenc.mpd
+
+#EXTINF:-1 tvg-id="B0HPMK3QCS" tvg-name="New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.12b18962-e63d-462f-a25f-3a6e7a6c2c79/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=25b957428b76a2ad2bc5f9c88a41c4d0:96b58bd4cb84a6fa4b750a5837012c8e
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd
+#PLAYLIST:Willow Cricket Event Info
+#LAST_UPDATE:06:02 AM 17-12-2026
+#TELEGRAM:https://t.me/livesportsplay
+#OWNER:Md Sohanur Rahman Hady
+#LIVE_COUNT:1
+#UPCOMING_COUNT:19
+
 #===== AMAIRA primevideo (4 channels) =====
 #EXTINF:-1 tvg-name="Pro Billiard Series: All Stars" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f5a00e3e-77db-4fe4-ba9c-55e3605de1de/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Pro Billiard Series: All Stars
 #KODIPROP:inputstream=inputstream.adaptive
@@ -4717,24 +4769,11 @@ https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk
 #KODIPROP:inputstream.adaptive.license_key=5465d9b8bc692d6de7e5779bce4c6a5f:ad3020bbbcba331e0ec0dcfc21bacefe
 https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprNm6JBhprIqgJA2ZmYXN0bHkCeChmaWQ6MDFhMjdmNjAtNjUwNi03NzE3LTg4YmYtMGM4OGJkNWZjMjkzGQE4oQWhAngzLzBzbDd4eG9nMzMvb3V0L3YxLzlkYTk2ZTgwZjBlNDQ4NmRhMmY5NzQyZGRiNjk0Y2UxWCASVjIMlgrfAUFxnCc67OYSrdRwk9Cx8G-oAewotQpvCg/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/0sl7xxog33/out/v1/9da96e80f0e4486da2f9742ddb694ce1/ca118ddd-2afc-4ae3-aacf-98a09a483268-cenc.mpd
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:05:32 AM 17-12-2026
+#LAST_UPDATE:06:02 AM 17-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:4
+#LIVE_COUNT:6
 #UPCOMING_COUNT:0
-#PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:05:32 AM 17-12-2026
-#TELEGRAM:https://t.me/livesportsplay
-#OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:0
-#UPCOMING_COUNT:20
-#=================================
-#  Developed by: Monirul Islam
-#  Telegram: https://t.me/monirul_Islam_SM
-#  Telegram channel : https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-17 05:37:02 AM (BD Time)
-#  Live Channels Count: 32
-#=================================
 
 #===== Action & Live Action (1 channels) =====
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzYtkLQgvtLc630beUtIYUX8VCtQHWCqGAYrfFU7R0nQ&s=10" group-title="Action & Live Action",Power Rangers · BrowserPlay
