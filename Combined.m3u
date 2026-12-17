@@ -1,8 +1,11 @@
 #EXTM3U x-tvg-url="https://www.tsepg.cf/epg.xml.gz"
-#===== Fancode (11 channels) =====
+#===== Fancode (14 channels) =====
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Thursday, 17 December 2026 at 10:59:31 pm
+#DATE:- Thursday, 17 December 2026 at 11:24:38 pm
+
+#EXTINF:-1 tvg-id="4251264" tvg-name="West Indies Women Vs Pakistan Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/WI-vs-PAK_odi_fc-web.png" tvg-language="English" group-title="Fancode",ENG | West Indies Women Vs Pakistan Women
+https://in-mc-vod.fancode.com/mumbai/4251264_english_hls_1d8db238139892_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4251080" tvg-name="Dubai Capitals Vs Mi Emirates" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251076_53162_MIE_DC_FC-WEB.jpg" tvg-language="English" group-title="Fancode",ENG | Dubai Capitals Vs Mi Emirates
 https://in-mc-vod.fancode.com/mumbai/4251080_english_hls_6be27b12a758623_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
@@ -12,6 +15,12 @@ https://in-mc-vod.fancode.com/mumbai/4251108_english_hls_e8b32a9b0f13575_1ta-di_
 
 #EXTINF:-1 tvg-id="4250999" tvg-name="Al Hilal Sfc Vs Abha Club" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250999_53025_AHS_ABC_FC-App_1795077050798.png" tvg-language="English" group-title="Fancode",ENG | Al Hilal Sfc Vs Abha Club
 https://in-mc-vod.fancode.com/mumbai/4250999_english_hls_4c91c6aaaf21108_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4251504" tvg-name="Fc Andorra Vs Tenerife" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251504_53185_AND_TFE_FC-App.png" tvg-language="English" group-title="Fancode",ENG | Fc Andorra Vs Tenerife
+https://in-mc-vod.fancode.com/mumbai/4251504_english_hls_18ca770ad475561_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4251505" tvg-name="Cadiz Vs Sporting De Gijón" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251505_53185_CDZ_SPG_FC-App.png" tvg-language="English" group-title="Fancode",ENG | Cadiz Vs Sporting De Gijón
+https://in-mc-vod.fancode.com/mumbai/4251505_english_hls_8ebc1daff686398_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4251431" tvg-name="Spain Women Vs Belgium Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251431_53183_SPA-W_BEL-W_FC-App.jpg" tvg-language="English" group-title="Fancode",ENG | Spain Women Vs Belgium Women
 https://in-mc-vod.fancode.com/mumbai/4251431_english_hls_841b2a0c9273946_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
@@ -36,7 +45,7 @@ https://in-mc-vod.fancode.com/mumbai/4251431_english_hls_841b2a0c9273946_2ta-di_
 
 #===== Willow (3 channels) =====
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:11:32 PM 17-12-2026
+#LAST_UPDATE:12:02 AM 18-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:1
@@ -12569,8 +12578,8 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/c2utwbc7q9/out/v1
 #  Developed by: Monirul Islam
 #  Telegram: https://t.me/monirul_Islam_SM
 #  Telegram channel : https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-17 11:37:00 PM (BD Time)
-#  Live Channels Count: 29
+#  Last Updated: 2026-12-18 12:07:14 AM (BD Time)
+#  Live Channels Count: 30
 #=================================
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="AMAIRA Cricket", ILT20 vs ILT20 - WILLOW FHD
@@ -12663,7 +12672,7 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mp
 #KODIPROP:inputstream.adaptive.license_key=bc07a988d49941908240015df4bcf1ce:0e1aec6204677fe10f2aafaf92f43060
 https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd
 
-#===== AMAIRA Football (6 channels) =====
+#===== AMAIRA Football (7 channels) =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Hilal%20vs%20Abha.jpg" group-title="AMAIRA Football", Al-Hilal vs Abha - FOX DEPORTES FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
@@ -12686,6 +12695,9 @@ https://no_link.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/C%C3%A1diz%20vs%20Sporting.jpg" group-title="AMAIRA Football", Cádiz vs Sporting - Link 1
 https://no_link.m3u8
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Leiria%20vs%20Porto.jpg" group-title="AMAIRA Football", Leiria vs Porto - Link 1
+https://no_link.m3u8
+
 #===== AMAIRA Others (3 channels) =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="AMAIRA Others", GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -12701,21 +12713,21 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/
 http://193.47.62.59/hls/UUUU.m3u8
 
 #===== AMAIRA Prime Video Sports (2 channels) =====
-#EXTINF:-1 tvg-id="B0HQD59GW5" tvg-name="Delaware vs. Stony Brook" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.26a13174-cbc2-422e-8faa-ad80fb0fe50f/1/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="AMAIRA Prime Video Sports",Delaware vs. Stony Brook
+#EXTINF:-1 tvg-id="B0HQD59GW5" tvg-name="Unknown Match" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.26a13174-cbc2-422e-8faa-ad80fb0fe50f/1/CAROUSEL-BACKGROUND-8X3/en-US/3840x1440._UR3840,1440_SX2160_FMpng_.png" group-title="AMAIRA Prime Video Sports",Unknown Match
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc
-https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd
+https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd
 
 #EXTINF:-1 tvg-id="B0HKFMFNVB" tvg-name="International League T20 2026 - Eliminator - Mi Emirates vs Dubai Capitals" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.a2970d7e-3761-4d85-a947-6174ad35f075/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",International League T20 2026 - Eliminator - Mi Emirates vs Dubai Capitals
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f2ec30c810045b6b8246cc41c787049e:6a09a835e65f06799445568348785625
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1xuppflgwg/out/v1/7fa866082b6d4ac6bede59f82793adae/cenc.mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1xuppflgwg/out/v1/7fa866082b6d4ac6bede59f82793adae/cenc.mpd
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:11:32 PM 17-12-2026
+#LAST_UPDATE:12:02 AM 18-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:1
@@ -12792,7 +12804,7 @@ https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1xuppflgw
 #KODIPROP:inputstream.adaptive.license_key=5f8592f57a3b86c077dd498a454fa3aa:5d19be55c68ba09ed7549bdb115867e5
 https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprN8AiBhprI_miA2ZmYXN0bHkCeChmaWQ6MDFhMjg0ODctMjQwYS03MDVkLTkxNzQtZWM1YTdiZTk3MWIyGQE4oQWhAngzL3VyY3cyb2Q0NHIvb3V0L3YxLzgzOWU1ZWMwZGFlZjQ1Mjk4Y2QwNWRhNzgxZTNjOGQzWCDJT-J0Fkv5x52KtyWfL1uzL6hWN-pCzFbWUnXK1kvNFg/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/urcw2od44r/out/v1/839e5ec0daef45298cd05da781e3c8d3/75afdbcf-ecb7-48fa-8839-fc529815e1ca-cenc.mpd
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:11:32 PM 17-12-2026
+#LAST_UPDATE:12:02 AM 18-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:5
