@@ -1,14 +1,8 @@
 #EXTM3U x-tvg-url="https://www.tsepg.cf/epg.xml.gz"
-#===== Fancode (11 channels) =====
+#===== Fancode (9 channels) =====
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Thursday, 17 December 2026 at 5:24:34 pm
-
-#EXTINF:-1 tvg-id="4251128" tvg-name="England Vs South Africa" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png" tvg-language="English" group-title="Fancode",ENG | England Vs South Africa
-https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e647281_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4251270" tvg-name="Hobart Hurricanes Vs Brisbane Heat" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251270_53175_HUR_HEA_fc-app_1797403063949.jpg" tvg-language="English" group-title="Fancode",ENG | Hobart Hurricanes Vs Brisbane Heat
-https://in-mc-vod.fancode.com/mumbai/4251270_english_hls_fa2e9057d920690_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#DATE:- Thursday, 17 December 2026 at 6:00:11 pm
 
 #EXTINF:-1 tvg-id="4251107" tvg-name="Majees Titans Vs Ias Invincibles" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251107_53163_MAT_IAI_fc-App.jpg" tvg-language="English" group-title="Fancode",ENG | Majees Titans Vs Ias Invincibles
 https://in-mc-vod.fancode.com/mumbai/4251107_english_hls_db3c2a8a464125_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
@@ -36,35 +30,28 @@ https://in-mc-vod.fancode.com/mumbai/4251107_english_hls_db3c2a8a464125_1ta-di_h
 
 #===== SonyLIV (3 channels) =====
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796298317148168_ISL26_MumbaiCityFCvs_MBSG_landscape_thumb.jpg" group-title="SonyLIV", Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [ENG] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797551714~acl=/*~id=68594278250283771699040294689824~hmac=8df2797ba8339dbb4568f1a158411fc731a7c6c0eb3514b94c8d1ed38695bb21
+https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797554135~acl=/*~id=73635074840505131896695704229563~hmac=b9c9efd15fdd9ce22e352db56533e28a41b447c2b08f7f69df94a4f523b21d0c
 
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796298317148168_ISL26_MumbaiCityFCvs_MBSG_landscape_thumb.jpg" group-title="SonyLIV", Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [HIN] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797551714~acl=/*~id=68594278250283771699040294689824~hmac=8df2797ba8339dbb4568f1a158411fc731a7c6c0eb3514b94c8d1ed38695bb21
+https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797554135~acl=/*~id=73635074840505131896695704229563~hmac=b9c9efd15fdd9ce22e352db56533e28a41b447c2b08f7f69df94a4f523b21d0c
 
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796298317148168_ISL26_MumbaiCityFCvs_MBSG_landscape_thumb.jpg" group-title="SonyLIV", Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [BEN] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797551714~acl=/*~id=68594278250283771699040294689824~hmac=8df2797ba8339dbb4568f1a158411fc731a7c6c0eb3514b94c8d1ed38695bb21
+https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797554135~acl=/*~id=73635074840505131896695704229563~hmac=b9c9efd15fdd9ce22e352db56533e28a41b447c2b08f7f69df94a4f523b21d0c
 
-#===== Willow (5 channels) =====
+#===== Willow (4 channels) =====
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:05:32 PM 17-12-2026
+#LAST_UPDATE:06:32 PM 17-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:2
-#UPCOMING_COUNT:18
+#LIVE_COUNT:1
+#UPCOMING_COUNT:19
 
 #EXTINF:-1 tvg-id="B0HS5K661R" tvg-name="England tour of South Africa 2026-27 - 1st Test - South Africa vs England" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow",England tour of South Africa 2026-27 - 1st Test - South Africa vs England
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3536c872ece65a3a436ad8e9abb25c88:758b23919cd1d9f80a04bad83eb11abb
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ektakvor9a/out/v1/8bb9c5fe2111459da5bf20fdd332eaf0/cenc.mpd
-
-#EXTINF:-1 tvg-id="B0HRCB1WXZ" tvg-name="Big Bash League 2026-27 - 4th Match - Hobart Hurricanes vs Brisbane Heat" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7c22b39d-6cf9-4b4f-bedb-d65b7a4f32a5/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow",Big Bash League 2026-27 - 4th Match - Hobart Hurricanes vs Brisbane Heat
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=95f85943eea03f64b65d988d4f0e2db8:8937c65e0700dc0b69e9f10e066da092
-https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/otfoq5qi6h/out/v1/65aac5f64e3d47c88d36088655159dc6/cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/ektakvor9a/out/v1/8bb9c5fe2111459da5bf20fdd332eaf0/cenc.mpd
 
 #EXTINF:-1 tvg-id="B0HS5K661R" tvg-name="England tour of South Africa 2026-27 - 1st Test - South Africa vs England" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow",England tour of South Africa 2026-27 - 1st Test - South Africa vs England
 #KODIPROP:inputstream=inputstream.adaptive
@@ -2366,7 +2353,7 @@ https://jiotvpllive.cdn.jio.com/bpk-tv/VenusMovies_BTS/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="156" tvg-name="Star Gold HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_HD.png" group-title="Movies", Star Gold HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=39b5c756c18355d9978fe6c6311b4891:3aaa7efc64f9b81b91512d1af2c56e3c
+#KODIPROP:inputstream.adaptive.license_key=0a5c230226cb5c62ae7b016e498aae4a:3e43b2df9d296c5fde95a96487f8ccc7,2e6f7761b423580ea0b339b6b09c05be:c9d0380d6fea08c8f307b5521aee3620
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Gold_HD_MOB/WDVLive/index.mpd
@@ -2405,6 +2392,8 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/ColorsCineplexHD_MOB/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="482" tvg-name="Colors Cineplex" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Colors_Cineplex.png" group-title="Movies", Colors Cineplex
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=66cc4e8f1ff55e66a2935bba79d3e2ff:118c38d8a058971776e05ddb05efd918,78b5255abf9c52099dfa8ee842d6cea9:5ca73af07a2f195ccb29e9e777f1848f
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Colors_Cineplex_MOB/WDVLive/index.mpd
@@ -2567,7 +2556,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeAction_MOB/Fallback/index.m3u8?__hdnea
 #EXTINF:-1 tvg-id="1113" tvg-name="Star Gold Select HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_Select_HD.png" group-title="Movies", Star Gold Select HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8620bd6e911d5c6e88e3bcf4b4ad1f35:7a8178e013c9af468cc4e2171b6f9857
+#KODIPROP:inputstream.adaptive.license_key=b6ba452c2b63521d880e9805a23c1c7d:228d0f7fc9cadd2d43ebd44be3c37ad5,5f7f04623ed35e52a98021a3d0acca29:5630f414b3445169454b7ca0e69ce576
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Gold_Select_HD_MOB/WDVLive/index.mpd
@@ -2601,7 +2590,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeAnmolCinema_MOB/Fallback/index.m3u8?__
 #EXTINF:-1 tvg-id="1125" tvg-name="Star Gold" tvg-logo="https://img.media.jio.com/tvpimages/11/79/302083_1792368889710_l_medium.jpg" group-title="Movies", Star Gold
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3b45ade126d95a9583347d9ba4494584:9cb0d0b827037b2613a4d8bdfec61ad7,83ef4d96bd6f54aaa0c39431fc95a862:58a0703bd6725b788ddbd8baacc4a15e
+#KODIPROP:inputstream.adaptive.license_key=80222a5db02958b3bed6d3a441e27c44:bf6b4c16eb17f890621cc883c4be5070,23570609d25052b7b3c29947156580de:1f9f680b50c8280067cb90b9cc314a15
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Gold_MOB/WDVLive/index.mpd
@@ -2630,7 +2619,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeBanglaSonar_MOB/Fallback/index.m3u8?__
 #EXTINF:-1 tvg-id="1665" tvg-name="ETV Cinema HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ETV_Cinema_HD.png" group-title="Movies", ETV Cinema HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d218121389d551e88c530542430489d5:ec8b8509ce1bcdcc063900e7a2541be4
+#KODIPROP:inputstream.adaptive.license_key=bb7ed134bc0c5076b90ff2d6c2d2b035:b3fe8aefcc563fdd1970d57888da1946,1c867ad30d6c5b2d9a3951ca315e4452:2f89660cf294eefab266784e868718f3
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/ETV_Cinema_HD_MOB/WDVLive/index.mpd
@@ -2696,7 +2685,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Sun_Marathi_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="194405" tvg-name="KTV HD" tvg-logo="https://img.media.jio.com/tvpimages/7/85/304170_1777562240917_l_medium.jpg" group-title="Movies", KTV HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ba9bfe750a56514e9c63c456fad1e428:e0ca0ee9dbaac2942753d928b92824c5
+#KODIPROP:inputstream.adaptive.license_key=491d9b88ad315df3a4339cf376b37bcd:237d0bf5abc3d195171722f8ef658871,3fd1dc4e7d64504bb229a7d67af2965b:30ec44b15101845c3e9fdab911f805f8
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/KTV_HD_MOB/WDVLive/index.mpd
@@ -4593,7 +4582,7 @@ https://jiotvpllive.cdn.jio.com/bpk-tv/Udaya_Comedy_BTS/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="1132" tvg-name="Star Plus HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Plus_HD.png" group-title="Entertainment", Star Plus HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c6255706bca250079aeaf1fc4474d1b9:eab6217aac6f1feec103120e6218eb43
+#KODIPROP:inputstream.adaptive.license_key=6eca36c58dd35531b1d6c5ffc50b03ad:7f6078b12a80c59c9ad89cf22554add0,d3019424f0f95420ac3b7f93c2a612fb:c583e41c4e34302853384d0b8985911c
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Plus_HD_MOB/WDVLive/index.mpd
@@ -4601,7 +4590,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Plus_HD_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="144" tvg-name="Colors HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ColorsHD.png" group-title="Entertainment", Colors HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5360e12d4bb2519a9148d1089a55908d:7e8f500cef51595f3d43acafab1a8fb4
+#KODIPROP:inputstream.adaptive.license_key=763910da68485a6085b222192e2c6710:3d39681915394c2e05a9c05c78426c3c,4d51ad3a562d56688ce10ad699a7a023:ea4d5c4ff90587084f41c97716428ba2
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/ColorsHD_MOB/WDVLive/index.mpd
@@ -4685,7 +4674,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/DD_National_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="279" tvg-name="Colors Rishtey" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ColorsRishtey.png" group-title="Entertainment", Colors Rishtey
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=baf92e22e64d5de39d46ddb024cb589b:b19a35807713524b7698bf55cc47dee6
+#KODIPROP:inputstream.adaptive.license_key=d0dae36fc5895e4bbda421287063ce89:1b1acded38f1b4c37a130dd99414427a,3af1fc7b80445d7cb50c5960c5bec29a:6329444bc12ffea30f60d78e9558fc36
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/ColorsRishtey_MOB/WDVLive/index.mpd
@@ -4759,7 +4748,7 @@ https://live-dangal2.akamaized.net/liveabr/playlist.m3u8?__hdnea__=st=1797503347
 #EXTINF:-1 tvg-id="1136" tvg-name="Star Utsav Movies" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Utsav_Movies.png" group-title="Entertainment", Star Utsav Movies
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5c4f38f647fa590f9904947fd5d1afb9:80c7058468bfea90d7ba55f550792ec3
+#KODIPROP:inputstream.adaptive.license_key=2c88867a956c51428f3b73c630659573:940b003877ceea158941ad8847f4a417,54f155a7347256aa815f7920c3c35622:09cbabc3507a33062e456730d5f3304b
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Utsav_Movies_MOB/WDVLive/index.mpd
@@ -4791,7 +4780,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/DD_Gyandarshan_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="1393" tvg-name="Sony Wah" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyWAH.png" group-title="Entertainment", Sony Wah
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=336eb0b114415971a745af85368c8a7c:4dc9974ddfec2c6da275acd6d617661b
+#KODIPROP:inputstream.adaptive.license_key=1c40e785bb8c500ebbe8d1b5702c2c40:1bf54a41eed4d709b9f9c7bf700f597c,4900e973dd705f3481f1e9253ba9de43:11d07038669bbd88d54fb84a256122c4
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/WDVLive/index.mpd
@@ -4867,7 +4856,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeAnmol_MOB/Fallback/index.m3u8?__hdnea_
 #EXTINF:-1 tvg-id="931" tvg-name="Star Bharat HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Bharat_HD.png" group-title="Entertainment", Star Bharat HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ad6f73e2f7f15ed9b095576e43fe405f:38d5d669d5ee96f18dc890636753da3b
+#KODIPROP:inputstream.adaptive.license_key=0577e02ff73856d1b5f6e75304db167a:aab9f1150ca8fc1c172a1b6eb68eaeff,8c5934f602e75bdc95a48c4847317974:41ac9bbea6d6bb0d2b667753a813243d
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Bharat_HD_MOB/WDVLive/index.mpd
@@ -4927,7 +4916,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/channelvision_MOB/HLSPartner/index.m3u8?_
 #EXTINF:-1 tvg-id="1973" tvg-name="ETV HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ETV_HD.png" group-title="Entertainment", ETV HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=eae7e2d04af15461853659fcbed2fb15:7e8f330020e7b8869b6564cdafac3269
+#KODIPROP:inputstream.adaptive.license_key=dc4379bfcc065924a219c061893f531b:876d576e4f8b73b4db489018e5c118ac,909325500ae2523baa864cf782c9acf9:a5b58c2f10f56a3a6d21b005e2a8dff0
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/ETV_HD_MOB/WDVLive/index.mpd
@@ -4935,7 +4924,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/ETV_HD_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="2956" tvg-name="ETV Plus HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ETV_Plus_HD.png" group-title="Entertainment", ETV Plus HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=71ffbce6b73455e9a3ab31045a4decd4:f8c1a6a02515bd611cbe9f7128962605
+#KODIPROP:inputstream.adaptive.license_key=95dafe6aedec5208bb46fb12f363f58d:14ae929a5342c8bff61de6841afcb86a,c42a21ecdfce50f1b65862e0c7176cf0:7f8cc5dc08f4927e377e2843fabc4d8f
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/ETV_Plus_HD_MOB/WDVLive/index.mpd
@@ -4995,7 +4984,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/debjit_MOB/HLSPartner/index.m3u8?__hdnea_
 #EXTINF:-1 tvg-id="3563" tvg-name="Pure Pink" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/PurePink.png" group-title="Entertainment", Pure Pink
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b9f4ce154530522a9c3afc1cab66bb7f:56138e1a59fbab0439dadb2ec39171ab
+#KODIPROP:inputstream.adaptive.license_key=46e7feaa8f8b588384c13121b4ac3dd0:26f48f65f1da724debc8a2713c996969,af21d47a4bdb5bb7b92b0dfb56c03c8e:8a25f1020fed770459fb71cb9bf9075e
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/PurePink_MOB/WDVLive/index.mpd
@@ -5111,7 +5100,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Asianet_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="194391" tvg-name="Sun Life" tvg-logo="https://img.media.jio.com/tvpimages/6/73/304157_1777560163197_l_medium.jpg" group-title="Entertainment", Sun Life
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=03fff2c1ecea574b98da00b05c2a0be9:41670b42142fa8ba6bd3cf9fc2ae8cf5
+#KODIPROP:inputstream.adaptive.license_key=654cd503d3b25112963d593fe79b1066:b6092ad8236fc7017f1ea6c09531abb6,80aa9641931955819a5dd96cb885b660:139a706404cb48179fc1e95af1555fc8
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Sun_Life_MOB/WDVLive/index.mpd
@@ -5135,7 +5124,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Sun_Bangla_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="194403" tvg-name="Sun TV HD" tvg-logo="https://img.media.jio.com/tvpimages/89/89/304175_1791777857607_l_medium.jpg" group-title="Entertainment", Sun TV HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f415c124a07c595b97c43cc9a96ded30:59e6c93d4fe43353b34a71eb87185aaa
+#KODIPROP:inputstream.adaptive.license_key=6fe92648164953fcb55bacbe4852953f:44975b11fb8e79fae0711f97affeb61a,140a89ab1fce501191b276e262872ddd:b272a5206da8353965d99b7bc495f6da
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Sun_TV_HD_MOB/WDVLive/index.mpd
@@ -5802,7 +5791,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/MTV_HD_Plus_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="248" tvg-name="MTV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/MTV.png" group-title="Music", MTV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c84c1d16aec75d83922576012f677b02:cfb4f09bf78760c9caf7afcc2c74b6e7
+#KODIPROP:inputstream.adaptive.license_key=2ddd989d3e9e50e9a9a8086660415a0b:11d674f4947efbcfeb63aed03facb1f8,94bb7834506856f5a31bc936f0a94e90:603990887ab01542cae9496a9ea647ad
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/MTV_MOB/WDVLive/index.mpd
@@ -5963,7 +5952,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/7SMusic_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="194406" tvg-name="Sun Music HD" tvg-logo="https://img.media.jio.com/tvpimages/8/95/304173_1777562616156_l_medium.jpg" group-title="Music", Sun Music HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa0c0f2dd6ce50208b77e16976e38d90:7f83a8e5178b6562d81968886fc3fe8a
+#KODIPROP:inputstream.adaptive.license_key=3daa451a093e54668bb4cac89b169ff9:d1f0cb3c65a301cf93bb7ccafbc8ed54,137dbe1b9ea955068ebdcafc35edf6a5:dd292c7e4f57ba09b637b90ef5e3a981
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Sun_Music_HD_MOB/WDVLive/index.mpd
@@ -10204,7 +10193,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/IBC24_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="504" tvg-name="Zee News" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_News.png" group-title="News", Zee News
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=643816b8692553f7af08ed5dbe9585bb:e2136ac8b8b57f625140e586fc8224c8
+#KODIPROP:inputstream.adaptive.license_key=b04d0b4e698853a989c19f10373ee6b6:e7a6c40e5562690a373eb584e6360f18,35b4832e9ae055f39183eb522e5a9e6d:60e10ce14f2d20e2f2ace013b0739319
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Zee_News_MOB/WDVLive/index.mpd
@@ -10299,6 +10288,8 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/News18Rajasthan_MOB/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="572" tvg-name="Zee UP UK" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Living_Foodz.png" group-title="News", Zee UP UK
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4cf785fe4256516d9bc04d9b6f6254b0:6a289ef9d0b4702a386f10f531fab10c,733ce5d1bc475b32afd9b44136a8f4f8:d2bcb87c7228296f9a0acf5c39e06b69
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Living_Foodz_MOB/WDVLive/index.mpd
@@ -10322,7 +10313,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/News18PunjabHaryana_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="658" tvg-name="Zee MP Chattisgarh" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_News_MP_Chattisgarh.png" group-title="News", Zee MP Chattisgarh
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4e88fa78a10b5aaf889a77194e92f95d:74ca4352a37d652c618d4771f6cb16b7
+#KODIPROP:inputstream.adaptive.license_key=ad470c989ab154aaa79457cad64e608f:3a0af5ca31d3e09abd433493d43d991a,d21b9410a7b659039dbaeda8b893dee1:78e73d3cbed54f870dd3d93763c8bbd0
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Zee_News_MP_Chattisgarh_MOB/WDVLive/index.mpd
@@ -10330,7 +10321,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Zee_News_MP_Chattisgarh_MOB/WDVLive/index
 #EXTINF:-1 tvg-id="659" tvg-name="Zee Rajasthan" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Rajasthan.png" group-title="News", Zee Rajasthan
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8f93e68cfa7e533082c24ae11049b7e1:576e7aece30f1840937fa93a02cd0a1f
+#KODIPROP:inputstream.adaptive.license_key=d262f50c9e725ddf9dcff1e130d5dfb3:988c41589e881b7ace8eb569e2a85f31,1044f96d34235c0e9eab7807df673b22:faefb951da3d4a928af2770f09055b57
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Zee_Rajasthan_MOB/WDVLive/index.mpd
@@ -10561,6 +10552,8 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Swadesh_News_MOB/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1205" tvg-name="ABP Ganga" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ABP_Ganga.png" group-title="News", ABP Ganga
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a5857563c28f55349d9451cd02feb05b:27831ee8d6a1df95b29b73a37a7c5434,f3cb32c36de053a391df99614cb55e55:dbcf40eb81cc21c4ee3178ff0b92aac4
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/ABP_Ganga_MOB/WDVLive/index.mpd
@@ -10573,7 +10566,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/headlinestripura/HLSPartner/index.m3u8?__
 #EXTINF:-1 tvg-id="1251" tvg-name="TV9 Bharatvarsh" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/TV9_Bharatvarsh.png" group-title="News", TV9 Bharatvarsh
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1c1adc382e8552f7ac5a0315fce55420:b20449b89c8ca7bb48ac58eacb014129
+#KODIPROP:inputstream.adaptive.license_key=bc7f73130d1c5abdba849a2c0b4ad21c:088631ca2ad38db3074408eff3c8b996,82c4bc3cdb485a51844678135f280a28:208b22c21b623831629b560a022da756
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/TV9_Bharatvarsh_MOB/WDVLive/index.mpd
@@ -10605,7 +10598,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/ANBNews_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="1403" tvg-name="Republic Bharat" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Republic_Bharat.png" group-title="News", Republic Bharat
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b9b432747fc55b41963f4886558e547f:f796655ca877f1aab3ce27cfab1ac9de
+#KODIPROP:inputstream.adaptive.license_key=a2092eafda4a51139369e78a1663f76c:347d89201f8c72975e79faa015176fd7,91bb55fe402e59f2a57a33081ed322cc:6d13602b9d12bd53be29a8e859f56f8a
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Republic_Bharat_MOB/WDVLive/index.mpd
@@ -10863,7 +10856,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/ENB_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="1906" tvg-name="Times Now Navbharat" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Times_Now_Navbharat.png" group-title="News", Times Now Navbharat
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5c7aefea23465ce79facbb77ab5484db:9585dc9219fda0a8a561a5460b21e8f3
+#KODIPROP:inputstream.adaptive.license_key=dea8e629e4f55ad1a606d888c65ff1c8:e9d115df5763ef98eb4cbd97d9c49517,cb8b44d56844547da9fc38299e2fc9a1:8eb51feae806aa9d5fbae45d62456c15
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Times_Now_Navbharat_MOB/WDVLive/index.mpd
@@ -11290,7 +11283,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Vistaar_News_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3086" tvg-name="Naxatra News Hindi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Naxatra_News_Hindi.png" group-title="News", Naxatra News Hindi
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=530b7676257854718e3718c4f775cdb2:28d52890ba8be1900b3a96a90a343853
+#KODIPROP:inputstream.adaptive.license_key=b59b6f1c764254a3b0ed48fbefe99d38:f6ad5756e855e3fcf5ea121a1e218f73,4276dc1038e35aa3a31e8e9f8a4eedab:3ce3c2c783b597cd3b0f8373ad7e23e0
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Naxatra_News_Hindi_MOB/WDVLive/index.mpd
@@ -11504,7 +11497,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/IndiaSuperfast_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3241" tvg-name="Nation 27" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Nation27.png" group-title="News", Nation 27
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5279912b34ae552f8785750dba66560c:4a8c05aa415af6d852d8ac71efe76a75
+#KODIPROP:inputstream.adaptive.license_key=562ced7d59e75c6f858b5e0483df4ed1:c34371cab0b0ed52eae71c781f73304e,35d66127a39050f69968ef27a49c85b3:b607212775957b559354619957a02fb2
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Nation27_MOB/WDVLive/index.mpd
@@ -11530,7 +11523,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/onkarnews_MOB/HLSPartner/index.m3u8?__hdn
 #EXTINF:-1 tvg-id="3572" tvg-name="Focus Plus TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/FocusPlusTV.png" group-title="News", Focus Plus TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f38a3a8479045681b4fa128bbd9e8ce5:0c897b4869033a104b63ab3f558324bc
+#KODIPROP:inputstream.adaptive.license_key=0476b7d4bdca5aa1807f57e54ed0a009:4e782a8a5c2848288d5188251aceae0a,5355741a25e7572fb0af4fe0723c4346:ab876486d1541872e427adc1d873e58b
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/FocusPlusTV_MOB/WDVLive/index.mpd
@@ -11593,7 +11586,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/tv7national_MOB/HLSPartner/index.m3u8?__h
 #EXTINF:-1 tvg-id="3618" tvg-name="NDTV MPCG" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/NDTVMPCG.png" group-title="News", NDTV MPCG
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2f86c788b2e15aa6b50d8b59b9c2401e:17ddf02c6755587d59e4ff5fc1080c72
+#KODIPROP:inputstream.adaptive.license_key=93d3db8d1d79544eae5b7b7078323c5b:aca3d44522d476f8bee684d21c882137,fc8f353401b855cea3bf65decd960d79:8292bd1e7ab4af8315bc5659ee97ca6d
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/NDTVMPCG_MOB/WDVLive/index.mpd
@@ -11601,7 +11594,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/NDTVMPCG_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3619" tvg-name="NDTV Rajasthan" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/NDTVRajasthan1.png" group-title="News", NDTV Rajasthan
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=81dfc32e21c653c598c8d9447117f2a9:b13bbd5bb0c139dd03dae583724d8a61
+#KODIPROP:inputstream.adaptive.license_key=432e104348cb523bb929174844065ecc:2c7789d1cdfcd10c9c4ad462b0efac23,4382fca0881156a09f445d8127c17516:f2ce5c15b450f0765e46e64b490d6c5f
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/NDTVRajasthan_MOB/WDVLive/index.mpd
@@ -11609,7 +11602,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/NDTVRajasthan_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3630" tvg-name="ABP Nadu" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ABPNadu.png" group-title="News", ABP Nadu
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fd50df2004a55da2b2d5de4d1cd2e914:c43e1c876272c5179151579ebb677faf
+#KODIPROP:inputstream.adaptive.license_key=26577d04f5b354ee9a557019943d8db5:9a7d344fbcb8bb81fae6d6cd1cf8eff3,cec37315627b5e57829e49fcb4cfdc4a:3c239e831885213368c3159f577819ca
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/ABPNadu_MOB/WDVLive/index.mpd
@@ -11632,7 +11625,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/NE_News_MOB/Fallback/index.m3u8?__hdnea__
 #EXTINF:-1 tvg-id="194404" tvg-name="Sun News" tvg-logo="https://img.media.jio.com/tvpimages/33/44/304155_1777558421519_l_medium.jpg" group-title="News", Sun News
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e8b0b960d29658969d74da596e2787e1:9b4051847231c9e1fd717df5aa5e0eea
+#KODIPROP:inputstream.adaptive.license_key=3e0476e0c66d54cebe942cb6efae4536:db4c6d42c682b7a4bb910803a58f1ceb,6da4c05a50b65b14b5595aa7a594f100:2c512135fd7fe72e224faa4bfb652a1f
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Sun_News_MOB/WDVLive/index.mpd
@@ -11640,7 +11633,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Sun_News_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="61474" tvg-name="Focus Plus TV" tvg-logo="https://img.media.jio.com/tvpimages/55/17/304224_1784120612149_l_medium.jpg" group-title="News", Focus Plus TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f38a3a8479045681b4fa128bbd9e8ce5:0c897b4869033a104b63ab3f558324bc
+#KODIPROP:inputstream.adaptive.license_key=0476b7d4bdca5aa1807f57e54ed0a009:4e782a8a5c2848288d5188251aceae0a,5355741a25e7572fb0af4fe0723c4346:ab876486d1541872e427adc1d873e58b
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/FocusPlusTV_MOB/WDVLive/index.mpd
@@ -12079,7 +12072,7 @@ https://jiotvpllive.cdn.jio.com/bpk-tv/IcarusSports_BTS/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="875" tvg-name="Eurosport HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Dsports_HD.png" group-title="Sports", Eurosport HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b3bcfaeae129566f80a3afb2b533f917:6843545622aa27cab11368ffb3cae72a
+#KODIPROP:inputstream.adaptive.license_key=a68de9012b635e5791de209deaee6ce4:4d830a09a6f4417c2b555108ca664f01,6b9053cc4e6650a2a9a26d3c57ccea83:a005de9e53ea3f98cf9baed312bdb33e
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Dsports_HD_MOB/WDVLive/index.mpd
@@ -12119,7 +12112,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Lancs_TV_HD_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="162" tvg-name="Sony Ten 1 HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten_HD.png" group-title="Sports", Sony Ten 1 HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3525c924e54154b39533d86b1c7a428a:8548b566fc6608a7d3bd601ee5f3d889
+#KODIPROP:inputstream.adaptive.license_key=3f596d06c3e65dfc81f91607db050c32:f45dc8ce43cb651f3904799b3285724c,a2ea5e3df59c5d708c301c2de31cfbf5:86b0955332cfae8d6b1bd4c795e00ad5
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Ten_HD_MOB/WDVLive/index.mpd
@@ -12127,7 +12120,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Ten_HD_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="514" tvg-name="Sony Ten 1" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten_1.png" group-title="Sports", Sony Ten 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3394be91407c5fe99d784d2f2d6d4a12:58665e1df41f9f22ed73c56384bb3f51
+#KODIPROP:inputstream.adaptive.license_key=70256f9177905aa6bd905082620f44d2:88a381698d68a7ef25030f033ae34108,dc11fd9fba3b57a29f948066a45b5021:4f42341c504333febfe63872e1349f4d
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Ten_1_MOB/WDVLive/index.mpd
@@ -12135,7 +12128,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Ten_1_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="891" tvg-name="Sony Ten 2 HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten2_HD.png" group-title="Sports", Sony Ten 2 HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=91fce77f2f8056f084ed961c7ebe86ed:8214bd5eb6c21444e8ea644824affd79
+#KODIPROP:inputstream.adaptive.license_key=f4661ec8f567503a8fd9d090976d887c:c7d8c8c6b0e78452fb817b44131bbbdb,8f173474099659d4b552a0eab5998526:7c7e47e82085788760d26225358ff732
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Ten2_HD_MOB/WDVLive/index.mpd
@@ -12143,7 +12136,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Ten2_HD_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="523" tvg-name="Sony Ten 2" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten_2.png" group-title="Sports", Sony Ten 2
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=671ce7c8ccc95e0a95cba0d12831d12e:175d284c9647b6feb379e7c1650a4f82
+#KODIPROP:inputstream.adaptive.license_key=6e6f2e8423bc5cac8ff0dd044d895069:ef42d261cedce671a656f97643867d3b,69d0e3a487845df1b80595cc3ff7c177:9e3c1b9e2c68bd177a5786dc7de6315a
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Ten_2_MOB/WDVLive/index.mpd
@@ -12151,7 +12144,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Ten_2_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="892" tvg-name="Sony Ten 3 HD Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten3_HD.png" group-title="Sports", Sony Ten 3 HD Hindi
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=111e6908b965566e97139efddf7ef459:c87903abbc052e1f21e51ebd928d9cb1
+#KODIPROP:inputstream.adaptive.license_key=f15eef89edfa5607bb0655b6e455a337:8fa2af4c11e5f4dc909dd3708115e065,d999dd893d1c50dfb85f6714fd102e87:b8d4d5e69ae4f56891e4ddb757ef91cf
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Ten3_HD_MOB/WDVLive/index.mpd
@@ -12159,7 +12152,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Ten3_HD_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="524" tvg-name="Sony Ten 3 Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten_3.png" group-title="Sports", Sony Ten 3 Hindi
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=68318f7c97c55ba6ab8d0398a88fed3e:d312fb3325b4eb9462b4a0d2b6794adf
+#KODIPROP:inputstream.adaptive.license_key=866ab9b1666951f0b38e3a17da3c6321:df2b8e45d0cb7ae20fdbaf880c7d432e,6b72299baa185c6182b723ea8dfb0a24:b050aca8673682ea8e78f4591f0d6272
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Ten_3_MOB/WDVLive/index.mpd
@@ -12167,7 +12160,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Ten_3_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="155" tvg-name="Sony Ten 5 HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Six_HD.png" group-title="Sports", Sony Ten 5 HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8cb7b40cefe053ea91895e3194bb9912:467cf6d740b7212fcfc648644fb79943
+#KODIPROP:inputstream.adaptive.license_key=d78c96de6b235b929d1652b7bbf72d71:b9256b6ba50f2f83d3d388cf278a5cca,d9b405c1d56755b596e03635bb52a145:9d69f5af7c8707b4564a936e73f5159d
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Six_HD_MOB/WDVLive/index.mpd
@@ -12175,7 +12168,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Six_HD_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="525" tvg-name="Sony Ten 5" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Six_SD.png" group-title="Sports", Sony Ten 5
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d2d8709de11d5955b60c57d3c955733e:7655200b24bf82808fb8addf2f02847b
+#KODIPROP:inputstream.adaptive.license_key=ef73f21dd2cf55bfac8e192a27e21ae5:00874c8c2ebb0d94ac1f315d28604968,6ad9110494f250b1b9965dc09d09fd3c:51c6b1d620ce6b0ff14319d11e623280
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Sony_Six_SD_MOB/WDVLive/index.mpd
@@ -12255,7 +12248,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Ten_4_Telugu_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="162" tvg-name="Sony LIV Sports 1" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyLIV_Sports_1.png" group-title="Sports", Sony LIV Sports 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4e4c5dba5bfe5a7c9338bc086eb80379:b8e8932f440084e1d2b705fa52eef94b
+#KODIPROP:inputstream.adaptive.license_key=be4867b7865a5a6497d1b4fd49b33228:23ec293e6fa70ceac1b77899b52992d6
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/SonyLIV_Sports_1_MOB/WDVLive/index.mpd
@@ -12406,7 +12399,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/SonySportsTen5HDSTB_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3553" tvg-name="Padel Time TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/PadeltimeTV.png" group-title="Sports", Padel Time TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=dd905d06bd8b5bf88efb63ac0446d34d:db6c98a312df3704643f1e081566c732
+#KODIPROP:inputstream.adaptive.license_key=322a03f5492a5242a966e7afed09259c:c4ec3336ff5caf14c3d473aa01938218,a2a5dbea416a523e91a0603c24d4c193:4c2fa664e91da6e8dfe4b4643584e354
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/PadeltimeTV_MOB/WDVLive/index.mpd
@@ -12422,7 +12415,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/SonyTen4Kan_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3601" tvg-name="Icarus Sports" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/IcarusSports.png" group-title="Sports", Icarus Sports
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=817e28c7f03456f1ae7383f244853b2b:7c03f916ec20cfd68f0a6a5735c6aaca
+#KODIPROP:inputstream.adaptive.license_key=e38cc70408ff563f8690eecab6d8c6d3:98aaa0271f8a5f2289c3563ebec88654,491f79f4372a5e71a682a41ceacadc10:1bb59563460aee51b5cf551dd88d75b2
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/IcarusSports_MOB/WDVLive/index.mpd
@@ -12576,26 +12569,19 @@ https://live20.bozztv.com/giatvplayout7/giatv-209902/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIHYx5JQbJK6JalkTrEKm8UlLfLnVjLYBtt2-UIS7pKQ&s=10" group-title="24/7 Channels",24/7 Oggy and the Cockroaches · BrowserPlay
 https://live20.bozztv.com/giatvplayout7/giatv-210728/index.m3u8
 
-#===== AMAIRA Cricket (23 channels) =====
+#===== AMAIRA Cricket (11 channels) =====
 #EXTINF:-1 tvg-id="B0HS5K661R" tvg-name="England tour of South Africa 2026-27 - 1st Test - South Africa vs England" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="AMAIRA Cricket",England tour of South Africa 2026-27 - 1st Test - South Africa vs England
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3536c872ece65a3a436ad8e9abb25c88:758b23919cd1d9f80a04bad83eb11abb
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ektakvor9a/out/v1/8bb9c5fe2111459da5bf20fdd332eaf0/cenc.mpd
-
-#EXTINF:-1 tvg-id="B0HRCB1WXZ" tvg-name="Big Bash League 2026-27 - 4th Match - Hobart Hurricanes vs Brisbane Heat" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7c22b39d-6cf9-4b4f-bedb-d65b7a4f32a5/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="AMAIRA Cricket",Big Bash League 2026-27 - 4th Match - Hobart Hurricanes vs Brisbane Heat
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=95f85943eea03f64b65d988d4f0e2db8:8937c65e0700dc0b69e9f10e066da092
-https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/otfoq5qi6h/out/v1/65aac5f64e3d47c88d36088655159dc6/cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/ektakvor9a/out/v1/8bb9c5fe2111459da5bf20fdd332eaf0/cenc.mpd
 #=================================
 #  Developed by: Monirul Islam
 #  Telegram: https://t.me/monirul_Islam_SM
 #  Telegram channel : https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-17 05:36:41 PM (BD Time)
-#  Live Channels Count: 27
+#  Last Updated: 2026-12-17 06:37:12 PM (BD Time)
+#  Live Channels Count: 16
 #=================================
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/HUR%20vs%20HEA.jpg" group-title="AMAIRA Cricket", HUR vs HEA - WILLOW FHD
@@ -12622,30 +12608,6 @@ https://live.msnetworks.net/ptv-sports/master.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/HUR%20vs%20HEA.jpg" group-title="AMAIRA Cricket", HUR vs HEA - SD SERVER
 http://193.47.62.44/hls/KKKK.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA%20vs%20ENG.jpg" group-title="AMAIRA Cricket", SA vs ENG - WILLOW FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7b374b1e00ad0c1c18751a5579346068:effba77a422c3797ea7100f9de347f69
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ujy7ekln62/out/v1/7677b48dd546466ebfd1a2bfaa378580/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA%20vs%20ENG.jpg" group-title="AMAIRA Cricket", SA vs ENG - WILLOW ALT
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7b374b1e00ad0c1c18751a5579346068:effba77a422c3797ea7100f9de347f69
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ujy7ekln62/out/v1/7677b48dd546466ebfd1a2bfaa378580/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA%20vs%20ENG.jpg" group-title="AMAIRA Cricket", SA vs ENG - FANCODE FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA%20vs%20ENG.jpg" group-title="AMAIRA Cricket", SA vs ENG - SKY CRICKET FHD
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA%20vs%20ENG.jpg" group-title="AMAIRA Cricket", SA vs ENG - TAPMAD FHD
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA%20vs%20ENG.jpg" group-title="AMAIRA Cricket", SA vs ENG - SD SERVER
-http://193.47.62.44/hls/KKKKA.m3u8
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20England.jpg" group-title="AMAIRA Cricket", South Africa Vs England - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7b374b1e00ad0c1c18751a5579346068:effba77a422c3797ea7100f9de347f69
@@ -12661,25 +12623,6 @@ https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=ui
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20England.jpg" group-title="AMAIRA Cricket", South Africa Vs England - TAPMAD - AQ
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Hobart%20Hurricanes%20Vs%20Brisbane%20Heat.jpg" group-title="AMAIRA Cricket", Hobart Hurricanes Vs Brisbane Heat - WILLOW - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1557ef3b63bb4421711ece0549bc8d3d:c5a1780df7b3d726a7eb8f73cf8661d2
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wqip4rym4v/out/v1/88334fa7bae842069e79ee60572e3fde/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Hobart%20Hurricanes%20Vs%20Brisbane%20Heat.jpg" group-title="AMAIRA Cricket", Hobart Hurricanes Vs Brisbane Heat - WILLOW - ALT
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1557ef3b63bb4421711ece0549bc8d3d:c5a1780df7b3d726a7eb8f73cf8661d2
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/wqip4rym4v/out/v1/88334fa7bae842069e79ee60572e3fde/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Hobart%20Hurricanes%20Vs%20Brisbane%20Heat.jpg" group-title="AMAIRA Cricket", Hobart Hurricanes Vs Brisbane Heat - TEN SPORTS HD
-https://live.msnetworks.net/ten-sports/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Hobart%20Hurricanes%20Vs%20Brisbane%20Heat.jpg" group-title="AMAIRA Cricket", Hobart Hurricanes Vs Brisbane Heat - PTV SPORTS HD
-https://live.msnetworks.net/ptv-sports/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Hobart%20Hurricanes%20Vs%20Brisbane%20Heat.jpg" group-title="AMAIRA Cricket", Hobart Hurricanes Vs Brisbane Heat - TAPMAD - AQ
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 
 #===== AMAIRA Football (3 channels) =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="AMAIRA Football", ISL vs ISL - SonyLiv (ENG)
@@ -12705,26 +12648,19 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="AMAIRA Others", GOLF EVENTOS vs GOLF EVENTOS - SD SERVER
 http://193.47.62.59/hls/UUUU.m3u8
 
-#===== AMAIRA Prime Video Sports (2 channels) =====
+#===== AMAIRA Prime Video Sports (1 channels) =====
 #EXTINF:-1 tvg-id="B0HS5K661R" tvg-name="England tour of South Africa 2026-27 - 1st Test - South Africa vs England" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",England tour of South Africa 2026-27 - 1st Test - South Africa vs England
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3536c872ece65a3a436ad8e9abb25c88:758b23919cd1d9f80a04bad83eb11abb
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ektakvor9a/out/v1/8bb9c5fe2111459da5bf20fdd332eaf0/cenc.mpd
-
-#EXTINF:-1 tvg-id="B0HRCB1WXZ" tvg-name="Big Bash League 2026-27 - 4th Match - Hobart Hurricanes vs Brisbane Heat" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.7c22b39d-6cf9-4b4f-bedb-d65b7a4f32a5/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",Big Bash League 2026-27 - 4th Match - Hobart Hurricanes vs Brisbane Heat
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=95f85943eea03f64b65d988d4f0e2db8:8937c65e0700dc0b69e9f10e066da092
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sybvjr2bv3/out/v1/db4bbfb98e4345788cb4ec16e9a8f84a/cenc.mpd
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:05:32 PM 17-12-2026
+#LAST_UPDATE:06:32 PM 17-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:2
-#UPCOMING_COUNT:18
+#LIVE_COUNT:1
+#UPCOMING_COUNT:19
 
 #===== AMAIRA primevideo (13 channels) =====
 #EXTINF:-1 tvg-name="World Squash Team Championships, Quarter Final" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.39ffbaa3-859a-4b82-b44b-7817547530b6/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",World Squash Team Championships, Quarter Final
@@ -12818,10 +12754,10 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3y
 #KODIPROP:inputstream.adaptive.license_key=25b957428b76a2ad2bc5f9c88a41c4d0:96b58bd4cb84a6fa4b750a5837012c8e
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:05:32 PM 17-12-2026
+#LAST_UPDATE:06:32 PM 17-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:3
+#LIVE_COUNT:2
 #UPCOMING_COUNT:0
 
 #===== Action & Live Action (1 channels) =====
@@ -12990,7 +12926,7 @@ https://livestream7.sunnxt.com/bf76ee92dd01473bb2eb57d137294484/SunBanglaB_IN_in
 #EXTINF:-1 tvg-id="317" tvg-name="Star Jalsha HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Jalsha_HD.png" group-title="Bengali", Star Jalsha HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4b35e987730e55528cf07a0ef12b10e1:3fcc6d95fc399ff2814024d337cfa116
+#KODIPROP:inputstream.adaptive.license_key=f35da90716c25039be2b7d83a944db9a:9f1ba18d1f4bc0aba1e0112f34790fb4,26a8d25dcec95257b6bd6023d6c93939:db29afe102744ba30c75bdaa683be8e6
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Jalsha_HD_MOB/WDVLive/index.mpd
@@ -12998,7 +12934,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Jalsha_HD_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="457" tvg-name="Jalsha Movies HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Jalsa_Movies_HD.png" group-title="Bengali", Jalsha Movies HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=95df1fecc9b851b1868ee07e04e928a8:53959039734c3c074c8e57106fcf1d2e
+#KODIPROP:inputstream.adaptive.license_key=3c7b734905805e889b637a03faba5ec1:3c129934cf6240bf9e567a087b294d41,3cdaa8fab3f55194876735be4e801dbd:9c8f1237c563cf3f00a910e098100422
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Jalsa_Movies_HD_MOB/WDVLive/index.mpd
@@ -13014,7 +12950,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Jalsha_Movies_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="756" tvg-name="Colors Bangla HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Colors_Bengali_HD.png" group-title="Bengali", Colors Bangla HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e524d8392b6c555ca016b11970ad0f07:3f7a22edfe47052727f70701a472b689
+#KODIPROP:inputstream.adaptive.license_key=fd5a2100cf195683acd10fe2af75cd18:00dffc5a113b70add8a38ad40b320a47,9d170b3a940e522b8badb135a25715ab:bd1003f714d8fa7e164a12d30bc45617
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Colors_Bengali_HD_MOB/WDVLive/index.mpd
@@ -13030,7 +12966,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Colors_Bangla_SD_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3428" tvg-name="Discovery HD Bengali" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/DiscoveryHDBen.png" group-title="Bengali", Discovery HD Bengali
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e087cb31acbe5dd2addd931daeb9fd89:3f906f237a3df1934697a5b8d90b47bc
+#KODIPROP:inputstream.adaptive.license_key=7a8a3701407a5d0a81bbe8d8290cdf69:4cbf5b2ded00aeebdf35a4e6bf86f089,f2a07401a5a459aba21e4e62e785a670:ee5d22e4845452b8147fead7190cc82b
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/DiscoveryHDBen_MOB/WDVLive/index.mpd
@@ -13046,7 +12982,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Discovery_Channel_Ben_MOB/WDVLive/index.m
 #EXTINF:-1 tvg-id="464" tvg-name="Zee 24 Ghanta" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/24_Ghanta_TV.png" group-title="Bengali", Zee 24 Ghanta
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d395f7decfe956f3b78a33f629b39a34:9a774e4d71fdbed14373e9a809504ccd
+#KODIPROP:inputstream.adaptive.license_key=54fa84cf9d1e535ab73968db11d968d6:d296c585eb808dd2830b00d331d0f5d8,dae3dc44df4e5ccfb4bd36a1b483c793:82660ae1ac772b220174976942a8c52a
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/24_Ghanta_TV_MOB/WDVLive/index.mpd
@@ -13078,7 +13014,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/DD_Bangla_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="697" tvg-name="Sony aath" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyAATH.png" group-title="Bengali", Sony aath
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ea3ad98932fd5df5ab26e5e845e4b941:86b6dd76818b8fa7a0bbd0f6113d65b0
+#KODIPROP:inputstream.adaptive.license_key=55068b23cd875e96b729b13fd88e6a5f:96c7ff4d24302811dca108a91da3dbfa,0609116520a8545293d83cc0ff03b755:076605fd2791f1fc081a315028c454f0
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/SonyAATH_MOB/WDVLive/index.mpd
@@ -13094,7 +13030,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Aakaash_bangla_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="717" tvg-name="News18 Bangla" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/News18Bangla.png" group-title="Bengali", News18 Bangla
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=596cf8674abe57379d3e997c48143397:cd5a906adeb08dd7726b5722ecf234fe
+#KODIPROP:inputstream.adaptive.license_key=57c7ca40ff1251378dce6f4347575e7f:6bde9f4e70d5655d5e02c78d9f033595,8ccb62d48c515eaa902a585c730168cd:0a7f68517d389b7732bcad4c820941ce
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/News18Bangla_MOB/WDVLive/index.mpd
@@ -13208,7 +13144,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/24hourstv/HLSPartner/index.m3u8?__hdnea__
 #EXTINF:-1 tvg-id="1735" tvg-name="TV9 Bangla" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/TV9_Bangla.png" group-title="Bengali", TV9 Bangla
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=71a175d6c9a05f12b7011d29c30019c8:ac4c31871651b14b3dcfdb770b2f779b
+#KODIPROP:inputstream.adaptive.license_key=c33dccf30805547f80ff25c813c4670a:5c52422fc65fbc117db77a0f73cdd743,065da0bac56b5204aee7fc7e28817583:81626f04be9f8cf4cc57462ba40fb01e
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/TV9_Bangla_MOB/WDVLive/index.mpd
@@ -13396,7 +13332,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeBanglaHD_MOB/Fallback/index.m3u8?__hdn
 #EXTINF:-1 tvg-id="661" tvg-name="Zee Bihar Jharkhand" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Purvaiya.png" group-title="Bhojpuri", Zee Bihar Jharkhand
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9d09ea59dacb5ed7b3398d0dedbd150b:a31a72c840d59a0aee3f64655904ae10
+#KODIPROP:inputstream.adaptive.license_key=3f67e7549129547c98133e77c4cda27b:f4a014faf26c0b8e661a339079cb2f22,5683abea3fff5c33ad98e1e721c9ce80:7f16477116dea8aabd8250f2ff26983f
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Zee_Purvaiya_MOB/WDVLive/index.mpd
@@ -13493,7 +13429,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeBiskope_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3584" tvg-name="News Capital Market" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/NewsCapitalMarket.png" group-title="Business", News Capital Market
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=71b2f1f7ceed5d4ab62273dbdc16e3ac:2d42ff5481ea336970c75f938b2e1473
+#KODIPROP:inputstream.adaptive.license_key=8eade46f571551e29775b23af73cbdea:8f7572fe873c9300f472601a17fc7452,0d48c4654818575c8ac266b104febfb5:b55e6054e66ae443402912a94369d26a
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/NewsCapitalMarket_MOB/WDVLive/index.mpd
@@ -13501,7 +13437,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/NewsCapitalMarket_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3625" tvg-name="R Business" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/RBusiness.png" group-title="Business", R Business
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=325d58d7425754028fe8c71233d6488f:985fc4adfb772a8998d55f307555bdcd
+#KODIPROP:inputstream.adaptive.license_key=b1730c3bb4df5c5cb86cdb0b886835f9:729e65bbd9ec226052084abcdaca28aa,ab92e2a2d9de5e80bc7ba0e41b209616:838f3a6c7311f92a213f4287436682d3
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/RBusiness_MOB/WDVLive/index.mpd
@@ -13647,7 +13583,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/NDTV_Profit_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="657" tvg-name="Zee Business" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Business.png" group-title="Business News", Zee Business
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=054899782c3c5cac8ef7cb015c556afd:da8e35771cdfee9a428a47bbc8ff6451
+#KODIPROP:inputstream.adaptive.license_key=3ca06adbad2756fa9eacbaff1a1ca5e0:afdc5420e1fa179400b31c63aedb5122,fd81d5fe3bf85ab58f4ca12c25213c71:1d3242db8ae6ee8eed04c1ecaa2920ad
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Zee_Business_MOB/WDVLive/index.mpd
@@ -13659,6 +13595,8 @@ https://nw18live.cdn.jio.com/bpk-tv/CNBC_Bazaar_NW18_MOB/output01/index.m3u8?__h
 
 #EXTINF:-1 tvg-id="1907" tvg-name="ET Now Swadesh" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ET_Now_Swadesh.png" group-title="Business News", ET Now Swadesh
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f688c2fe3ef95ea0a6545853f9b0952b:46486e2a3b3b0536a1071163baa8f006,d2bd94cf0f0c5d9f96a81d67ae9b86ea:f7bbee9435b15f7c5d75ccd743c4ac52
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/ET_Now_Swadesh_MOB/WDVLive/index.mpd
@@ -15549,7 +15487,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/vedantras_MOB/HLSPartner/index.m3u8?__hdn
 #EXTINF:-1 tvg-id="3564" tvg-name="Rashtram" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Rashtram.png" group-title="Devotional", Rashtram
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e119c478fd8f55a1bd12d5492ecbb92e:990d1c54188650c6f70a1911708a40f4
+#KODIPROP:inputstream.adaptive.license_key=43e9fecd09a758e9b825e305cccea108:47c7c6f105f39a0c707902af3f6547d0,d50306528b5050e199a95e4e4e6c8d8c:01643ac23568d153bc219f700478a8e5
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Rashtram_MOB/WDVLive/index.mpd
@@ -15557,7 +15495,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Rashtram_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3566" tvg-name="Knock Bhakti" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/KnockBhakti.png" group-title="Devotional", Knock Bhakti
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6a8368288ed650ad90a8d2d6b5d61191:2e8d8ec91ecc660d0d636a64ede26d3d
+#KODIPROP:inputstream.adaptive.license_key=618f99ecc5d95d45b0cda5d038df5784:3b07bf948125d8ce166b9f14b4905a40,b9e24df9b35655f99c9da33a59cd2f0d:3abb3288d10cae41fae0d6e8d6f11f42
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/KnockBhakti_MOB/WDVLive/index.mpd
@@ -16380,7 +16318,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/TLCEnglish_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="762" tvg-name="Sony Pix HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyPIX.png" group-title="English", Sony Pix HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1ff1fe6b2519562ca3a28602592cd547:d43132eca3cefc4e29ca8fe548a0638b
+#KODIPROP:inputstream.adaptive.license_key=df9d2308fbdf58de951c0f911416eadd:a30b6dc4b6963312a660e1a37c28450b,7d3d96a2a2d254d1afbdefaad68bc674:6c03914efa674451bb5e9ec055ab0808
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/SonyPIX_MOB/WDVLive/index.mpd
@@ -16412,7 +16350,7 @@ https://times-ott-live.akamaized.net/mnxhd_wv_drm/index.mpd
 #EXTINF:-1 tvg-id="1079" tvg-name="Cartoon Network HD+ English" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/CNHDEnglish.png" group-title="English", Cartoon Network HD+ English
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c9c415719be55a75b6533d2b4eed6269:23a7fab44583dfa0ff91c57324448b63
+#KODIPROP:inputstream.adaptive.license_key=b587771b4caf50afbeba1cfd10edc543:e3fd43f976ac486c794e6bd7e6ac2cd0,bef68da961f450f38d91e71807cce864:c03a23565c654815fb0c65b4a9fecf3c
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/CNHDEnglish_MOB/WDVLive/index.mpd
@@ -16420,7 +16358,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/CNHDEnglish_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="1104" tvg-name="Star Movies HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Movies_HD.png" group-title="English", Star Movies HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5fb29e5825b4554090de8d60674e4bd1:4234d56f45d2dc89f80e6d4d30b765be
+#KODIPROP:inputstream.adaptive.license_key=83229abaef54560886c7b70253c9c9af:913bdce37608d999fa08cc7f79441e14,c6a01ed5a51f5b4dabf7eec3d68aafaa:547cb6e9612d110e51a79dc110a2ffc2
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/StarMoviesHD_MOB/WDVLive/index.mpd
@@ -16428,7 +16366,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/StarMoviesHD_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="1110" tvg-name="Star Movies Select HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Movies_Select_HD.png" group-title="English", Star Movies Select HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ee96dad500c4537390df63f0f2c8de60:f6bee36ddb86f9c24def2a4a8df19e8e
+#KODIPROP:inputstream.adaptive.license_key=e4ba6c30aca05e0f8b5400d9c7728422:5f56e0d222ec137223e800a3a336b2f1,c927c4e79d2e51368aa7af56be3337b0:85ded24c71ee140c7f181461de5b6c2a
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Movies_Select_HD_MOB/WDVLive/index.mpd
@@ -16610,7 +16548,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/evidya_10_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="412" tvg-name="Wion" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Wion.png" group-title="English", Wion
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=26812cad4906538183f20eb46507ef50:8db3a3e598078d516ec23a7ce016f83e
+#KODIPROP:inputstream.adaptive.license_key=5a927cff2f4f57f0b587bf747f2408fc:9b130e039bcac66ce773c271e445b9d0,bce5754d1b335b55a10974d761d6657f:58f505ae9c4d953b8d8d57bde5b816f2
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Wion_MOB/WDVLive/index.mpd
@@ -16674,7 +16612,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/dw_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="544" tvg-name="Nick Junior" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Nick_Junior.png" group-title="English", Nick Junior
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=05cfc30814e85bf583d62ca83b816d56:7a82110ea07a874a019c1402ac0d5339
+#KODIPROP:inputstream.adaptive.license_key=13ff677a12e952c5bf2f9a9ea5d158e0:ce52b0aa0450d0dd62419a5165ce4607,557a47ab68d157b38b946337b93ee8c5:4f170f1ce954edb51f366979581b51a8
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Nick_Junior_MOB/WDVLive/index.mpd
@@ -16722,7 +16660,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Euro_News_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="858" tvg-name="Republic TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Republic_TV.png" group-title="English", Republic TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f874ee20763653f0988c0279e7d6b185:57c95f753c61402927761b10a6025f42
+#KODIPROP:inputstream.adaptive.license_key=9f745b3d930450349481535ae74fe8d2:09b8c1ea4422069949dd776e7bd7a3a5,1fc882403db35de4bcd6dad19ad6f41a:7bf7ef02a4bf5a7e93b3a5843cd66f1e
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Republic_TV_MOB/WDVLive/index.mpd
@@ -16730,7 +16668,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Republic_TV_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="876" tvg-name="Times Now World" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Times_Now_HD.png" group-title="English", Times Now World
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=52052ddade78595fa7aa099f23e68c50:d8041451c3d87390b3355b6d8791ec30
+#KODIPROP:inputstream.adaptive.license_key=f08eb7eff97c5cb58d0a113f8a472d4b:bf0d103dc8cbd789b97fe2095af6e4b8,a6e055b5cea95c23924046131e3e14d3:c566e6a04155a9ab0fa0984f1271edc4
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Times_Now_HD_MOB/WDVLive/index.mpd
@@ -16978,7 +16916,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/India_Science_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="1471" tvg-name="History TV18" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/History_TV18_SD.png" group-title="English", History TV18
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fc8bda6bd61954d69d7d07a31d1af972:0555191ba0e5e4a58f13ef9fec2adcb1
+#KODIPROP:inputstream.adaptive.license_key=6fc7afc0d2d1507e852ff53dc28be5ce:e054b8888adc2d0e44cc17c7bd94f50a,8f443c6547785956b1c38101a41708e7:462993d860539bd6205aeea4028535c2
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/History_TV18_SD_MOB/WDVLive/index.mpd
@@ -17080,7 +17018,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Firstpost_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="2327" tvg-name="Lionsgate Play" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Lionsgate_Play.png" group-title="English", Lionsgate Play
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e102510d93855b6099797d7663926563:636665fc62b93f67db5266665615ea55
+#KODIPROP:inputstream.adaptive.license_key=da48aa22f1f8594482f780c346a92e20:d0c3f9134aeaed7d1d0412816d77d9d4,7c6b9c2dcf6354eea7f2514e096f8729:f281c637a226b6c3fac6886d8b1d81c1
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Lionsgate_Play_MOB/WDVLive/index.mpd
@@ -17136,7 +17074,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Taiwan_Plus_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3085" tvg-name="SACH BEDHADAK" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sach_Bedhadak.png" group-title="English", SACH BEDHADAK
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d4d4e70ce0d15c9b86fdeb675fa6b2c1:36135bd39038cbbf096778b8e6cdaf06
+#KODIPROP:inputstream.adaptive.license_key=bdf89e2e66ba5b8f84ecd00f427d1f8c:e57d22f7217025c168b8110d297b19aa
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Sach_Bedhadak_MOB/WDVLive/index.mpd
@@ -17872,7 +17810,7 @@ https://aka-live1050.delivery.roku.com/4c394a43-2ae4-493b-acce-7dd7700495ef/t2-o
 #EXTINF:-1 tvg-id="196" tvg-name="Colors Gujarati" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ColorsGujarati.png" group-title="Gujarati", Colors Gujarati
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f9e4ab5df6f959b1aa467724d09d73ef:33cf9c6300a52b4ce4cafb6946860537
+#KODIPROP:inputstream.adaptive.license_key=5953c4b65e7e582fa3340be917a5e570:b0c034cc98c28c385cc47c4c6a6657df,63d924496170570caecfd47863186649:62008fff5839d0c991da1c57abb85ccf
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/ColorsGujarati_MOB/WDVLive/index.mpd
@@ -17943,6 +17881,8 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Sandesh_News_MOB/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="929" tvg-name="Zee 24 Kalak" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_24_Kalak.png" group-title="Gujarati", Zee 24 Kalak
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=79a743e7328258d784e1d025d44ddd05:f6d1caaf11d9d2a63c8c0e2f770f0faf,ec8436db119751f28d2e66e1ccc95e3f:df755ba8104d10b4053945aaa7b59cdb
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Zee_24_Kalak_MOB/WDVLive/index.mpd
@@ -18533,7 +18473,7 @@ https://jiotvpllive.cdn.jio.com/bpk-tv/DiscoveryScienceHin_BTS/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="146" tvg-name="History TV18 HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/History_HD.png" group-title="Infotainment", History TV18 HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e5105a616fb95ce48dbde4fe9d7960ad:272d2bcff8430174fdd5aaf6f93abb6b
+#KODIPROP:inputstream.adaptive.license_key=6fadbe8600f95235be2b63cf10199457:4293f79b2d2b422577b67dd1d43f21bb,be6dba02043453aca231d1f6591bc55c:660ceb2724bf3e90dded46a57c26ffb2
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/History_HD_MOB/WDVLive/index.mpd
@@ -18589,7 +18529,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/SonyBBCEarthHin_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="852" tvg-name="Sony BBC Earth HD English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyBBCEarthEng.png" group-title="Infotainment", Sony BBC Earth HD English
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1552919e6aab593486923334022a0adc:5365d8f2afcfbfeccfbff08db7f671fe
+#KODIPROP:inputstream.adaptive.license_key=3b885be2c9305b30ba8603b04b3da15d:474d1f2716f64be88d867a7aaea28954,4488e96f0d835522ba56b9cbcdbd8441:b0978a36464127fb2c0ced43b914b660
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/SonyBBCEarthEng_MOB/WDVLive/index.mpd
@@ -18619,7 +18559,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/National_Geographic_HD_MOB/WDVLive/index.
 #EXTINF:-1 tvg-id="3182" tvg-name="Animal Planet HD Telugu" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/AnimalPlanetHDTel.png" group-title="Infotainment", Animal Planet HD Telugu
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=514b531ea70a590bbb14d4875d61fde9:f3e57f244cbfe59a2f20980a377752a8
+#KODIPROP:inputstream.adaptive.license_key=bdd04a793c57560f9340aa960021c1ad:01eb57e8c1fb6bda834b49ba7dc725ae,4410c07403b655a3b51be6334069fd1e:2aca61177d54f8e29132bbd58f365cb1
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/AnimalPlanetHDTel_MOB/WDVLive/index.mpd
@@ -18627,7 +18567,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/AnimalPlanetHDTel_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3183" tvg-name="Animal Planet Telugu" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/AnimalPlanetTel.png" group-title="Infotainment", Animal Planet Telugu
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b565da9392a55ca3bd0a30bbc1f31579:babe82adb3bd5abcef04d21b7d982b07
+#KODIPROP:inputstream.adaptive.license_key=1933880ba3d3525694a307d16276c504:9d39880f550300a17e814f480fcc1c9d,1541d39aaf005274b5ed2323c924e0e9:56629e139f38f20408754092169e52e9
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/AnimalPlanetTel_MOB/WDVLive/index.mpd
@@ -18635,7 +18575,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/AnimalPlanetTel_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3432" tvg-name="Discovery HD Kannada" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/DiscoveryHDKan.png" group-title="Infotainment", Discovery HD Kannada
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69fd13d540b352fbbc28992effebfcff:7f0b1973b86719f56e18d9704a5a707b
+#KODIPROP:inputstream.adaptive.license_key=6fb84bd4be1053b18e886741445d1c3e:58387e63473d0994ab7ee5182a52c40a,0cf0abbcb7ea5c49a18c7c83b1a3d950:6e259bb0eaba6a533e0c9b3214df38c9
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/DiscoveryHDKan_MOB/WDVLive/index.mpd
@@ -18643,7 +18583,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/DiscoveryHDKan_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3434" tvg-name="Investigation Discovery HD Hindi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/IDHDHindi.png" group-title="Infotainment", Investigation Discovery HD Hindi
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ec115aad2fcd5a76a2714c05120878d1:4baf022094dfd9dd90b44f5157f88e7a
+#KODIPROP:inputstream.adaptive.license_key=3acafd96fad15abf9ef54786df08ec8e:77dcf768161027037e9ca9becc5fecc8,ad61cdd60af55141a4e60362f5870242:adf3045cbe5dbc8949264b55937ed275
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/IDHDHindi_MOB/WDVLive/index.mpd
@@ -18659,7 +18599,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/IDHindi_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3435" tvg-name="Investigation Discovery HD English" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/IDHDEnglish.png" group-title="Infotainment", Investigation Discovery HD English
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5555bb6e75ad57dba4725a22dc693f84:3a99fd02b7c677cfafcda9018372b6ae
+#KODIPROP:inputstream.adaptive.license_key=2936993c801e52418f04e06994f9818b:398317e335da68c31aa688bec5f7fae9,c1e43fe8bca95233a6fb6576e9aa600e:3670f90f2be8e9351d435de8fe947a52
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/IDHDEnglish_MOB/WDVLive/index.mpd
@@ -18667,7 +18607,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/IDHDEnglish_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3452" tvg-name="Investigation Discovery English" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/IDEnglish.png" group-title="Infotainment", Investigation Discovery English
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4b962057a46e5a0a9ba877a71b3e4bc8:3d7327305c44a64dee1bf6f9a3618bf8
+#KODIPROP:inputstream.adaptive.license_key=002e7c776e6b595caeef9034106e4889:db44b4ce1fc361205129757582985734,46394c1b24175f10be38882a95b7e5b8:9da861d04905d835fa1b44e795964aa1
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/IDEnglish_MOB/WDVLive/index.mpd
@@ -18675,7 +18615,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/IDEnglish_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3444" tvg-name="Discovery HD Hindi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/DiscoveryHDHin.png" group-title="Infotainment", Discovery HD Hindi
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cec7a51dedca5c10b6de7502d7bf0322:808231afe4b919a46e0fed39c8d95f63
+#KODIPROP:inputstream.adaptive.license_key=f2a5176d0cdb579c83436e09cee6d7f6:fe4cc00e6f0ec665ae4c015f7c78919f,e90141b23d7a57f0a5bca9748c21cc51:aea8816ca1d44a75a1347833221e3dd1
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/DiscoveryHDHin_MOB/WDVLive/index.mpd
@@ -18691,7 +18631,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Discovery_Channel_Hindi_MOB/WDVLive/index
 #EXTINF:-1 tvg-id="3451" tvg-name="Animal Planet HD Hindi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/AnimalPlanetHDHin.png" group-title="Infotainment", Animal Planet HD Hindi
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6920695b57925f3a94588dfee72e8b1c:9b5192a1a4b5b408291ba2fe104d6ac8
+#KODIPROP:inputstream.adaptive.license_key=0145d45a59ae5076bfa13f506332b5fd:5b23b34f2c5388b0df33a14c30b6b3ff,1ba412e58585503484fcd679a9a09393:7313572d1487f236858b82d6b01483a6
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/AnimalPlanetHDHin_MOB/WDVLive/index.mpd
@@ -18752,7 +18692,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Inwild/HLSPartner/index.m3u8?__hdnea__=st
 #EXTINF:-1 tvg-id="3425" tvg-name="Discovery Malayalam" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/DiscoveryMal.png" group-title="Infotainment", Discovery Malayalam
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=dbf8178ba166517a9b07fc861defc24e:e20c04d3cc7288088ff4044bbcdf851a
+#KODIPROP:inputstream.adaptive.license_key=7c683f2c7097534c8942da8e26209ad3:493e8ffce4eb08cc343e235fa44892ae,7261baa6cc645f9e84cc70fd014b2cde:dcc92b75fe3e0b8de9f69400171575d0
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/DiscoveryMal_MOB/WDVLive/index.mpd
@@ -18760,7 +18700,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/DiscoveryMal_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3453" tvg-name="Discovery Science Hindi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/DiscoveryScienceHin.png" group-title="Infotainment", Discovery Science Hindi
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=924722baa49257b6b5fa7aa3712fd38b:353925fb35909b91d7a84cd80bedeb8d
+#KODIPROP:inputstream.adaptive.license_key=7fad355d79f35a1987da0f9147e80929:c27478378e14facd894320965f4eba23,b20b4c114c4254beaed8cbfb218f1db2:57abe1d43809e3e578d10fb5ba4910b7
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/DiscoveryScienceHin_MOB/WDVLive/index.mpd
@@ -18832,7 +18772,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/NewLiveTV_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="370" tvg-name="Star Suvarna HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Suvarna_HD.png" group-title="Kannada", Star Suvarna HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=06e62512072d5c2e97011b257bb07a53:ab485023ecc56687ad10862c6006d0da
+#KODIPROP:inputstream.adaptive.license_key=e0d582626d9555ef831d742b100794dd:c4c7bbf842b543e17a9ad6483eef96a7,51be318f66c75a02a764dce57da90143:1295fe8fe0cbed4f6ad495e2509f7f47
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Suvarna_HD_MOB/WDVLive/index.mpd
@@ -18848,7 +18788,7 @@ https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeekannada/default/manifest.mpd
 #EXTINF:-1 tvg-id="757" tvg-name="Colors Kannada HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Colors_Kannada_HD.png" group-title="Kannada", Colors Kannada HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5e63b6c6d14f5f8ea37596b8328d4147:37fc834beaadeb1d3d4e30a2a1b0a1ec
+#KODIPROP:inputstream.adaptive.license_key=57ab184e970e516e89657b33e96e6b23:5e47c7f2e1598283ca40f1ccb1550cb0,b93b98b7b4f15f1ea012d895791ae092:a3751caa557f7682dc2e2be6f3142aff
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Colors_Kannada_HD_MOB/WDVLive/index.mpd
@@ -18864,7 +18804,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Colors_Kannada_SD_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="901" tvg-name="Sun Udaya HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Udaya_HD.png" group-title="Kannada", Sun Udaya HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5963c7fcc1ce54938540061b917fbbe2:8510d16d9d340e1cc0bf5ebf6fa547a4
+#KODIPROP:inputstream.adaptive.license_key=3e9098ed984e519f944825bb1cff7256:abd78ef99f917f8ab08c3b98fdae740e,71ca6a2df873548ca7cad9f20d99c872:1170747543ec2678be5f6b526a16842d
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Udaya_HD_MOB/WDVLive/index.mpd
@@ -18872,7 +18812,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Udaya_HD_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3455" tvg-name="Cartoon Network HD+ Kannada" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/CNHDKannada.png" group-title="Kannada", Cartoon Network HD+ Kannada
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9d99d684d1485d019828ca494723117b:33a01d79039364955571b5d6af7fcd77
+#KODIPROP:inputstream.adaptive.license_key=d21cb468e1f5596bba598742415a2783:045e2145e256e6531f79f5f45b4e64f9,6ae786435a98503ebb407768fa029a96:f93ba661d661c3c7d36e8de8134e080f
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/CNHDKannada_MOB/WDVLive/index.mpd
@@ -18880,7 +18820,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/CNHDKannada_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3035" tvg-name="Cartoon Network Kannada" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/CNKannada.png" group-title="Kannada", Cartoon Network Kannada
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d200c88f81485387b1144f6d9bca2b1b:21c83c49d9daf184a7d769d488c9258d
+#KODIPROP:inputstream.adaptive.license_key=e736e899922a5b08a22a1d3da4b796fc:ea41846619141def803dd8bad2cc64d0,e95c9934ddd758fdbf32dbb9bdfe0831:0ea27d268d691e201e8a8d2648da585b
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/CNKannada_MOB/WDVLive/index.mpd
@@ -18888,7 +18828,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/CNKannada_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="555" tvg-name="Chintu TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Chintu_TV.png" group-title="Kannada", Chintu TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a46e79ba85825859bd81b6d6f1e451b8:816ace41b743231f2eb3fd550a4696cf
+#KODIPROP:inputstream.adaptive.license_key=edb6837eccc15739ba4ece7f8fdfb513:4e3650f722b5ce9585025af26dbdc10a,85c549cafd10545fbce586511a69d2cb:97b30f05a38b8841d897d9fd45008d85
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Chintu_TV_MOB/WDVLive/index.mpd
@@ -18928,7 +18868,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/News18Kannada_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="678" tvg-name="Sun Udaya Movies" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Udaya_Movies.png" group-title="Kannada", Sun Udaya Movies
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e2bcf67277a54bfadc2f021a3b6f816:390ac32b44931c6eb64c81e6615f9711
+#KODIPROP:inputstream.adaptive.license_key=088729abb70d5cd89fe43642b89a701a:82c19defef91ab819eb1dd592f34013f,5a1e706437b15ed78a3cd0dc710928bb:5c3ff49e3f7078b3f14804393b7378c4
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Udaya_Movies_MOB/WDVLive/index.mpd
@@ -18944,7 +18884,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/DD9_chandana_kannada_MOB/WDVLive/index.mp
 #EXTINF:-1 tvg-id="733" tvg-name="Sun Udaya Comedy" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Udaya_Comedy.png" group-title="Kannada", Sun Udaya Comedy
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3fad8a9054e3594591e0d66b1fdf63b5:5937bb76b8e4ca9ccc15832644a816b2
+#KODIPROP:inputstream.adaptive.license_key=c10eee0411d850afa62bac96aa588360:db09a1fa386c318fe93d5ae71e26ef12,8ebdff771f9e5b44b7ff7e3f78bf6e69:7d83ee20b93ac4a9e56ba99151707c55
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Udaya_Comedy_MOB/WDVLive/index.mpd
@@ -18960,7 +18900,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Raj_Music_Kannada_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="744" tvg-name="Sun Udaya Music" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Udaya_Music.png" group-title="Kannada", Sun Udaya Music
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=60b098f49c995f8ab01f093833ffa7ea:21fa4199211c7f0f682d8ef6c2198683
+#KODIPROP:inputstream.adaptive.license_key=855d816454ec5df8b9f2bb96b7de13dc:7638b5abb8bd7ef1e4ef2496b3b05b34,36f8a30c613857388c966ae3de73972f:d9c71457e1ba84e94e79bd18d4893728
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Udaya_Music_MOB/WDVLive/index.mpd
@@ -18984,7 +18924,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Public_TV_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="785" tvg-name="Colors Super" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ColorsSuper.png" group-title="Kannada", Colors Super
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b97b1f6cd79d57fe9f22985836c54ff4:a0a4a61162e973471e59e05c9ebab1ca
+#KODIPROP:inputstream.adaptive.license_key=f417fe2ae5f756229a5df19357fc0c94:e4f61708ae566b3a4b3503c3349c44cc,417441280eb351658cc36a9552c66f34:7a42c6e33155ec93e779f7e5b7dd58fb
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/ColorsSuper_MOB/WDVLive/index.mpd
@@ -19000,7 +18940,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Sri_Sankara_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="923" tvg-name="R.Kannada" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/R.Kannada.png" group-title="Kannada", R.Kannada
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3cb4593541ba53eeb1e2b1145358f578:dbf934c47bbdf25f62535eadc948dde6
+#KODIPROP:inputstream.adaptive.license_key=fb3551bfeb8b563582c15f3ed26e89cd:6b3ed15ead52e3421153ac62db67336f,625849e9c7df5bb1930d0e700a4f66f0:209adef6fb1beccd1d40535dc1cb459d
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/R_Kannada_MOB/WDVLive/index.mpd
@@ -19048,7 +18988,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Nick_Kan_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="1256" tvg-name="Aastha Kannada" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Aastha_Kannada.png" group-title="Kannada", Aastha Kannada
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=40c248c208ea5e2a95c5d8faaf35e965:11c86bb145ab98bf405a91272d6abb70
+#KODIPROP:inputstream.adaptive.license_key=55ec66b4d14b57359c065ab08501db36:436ae911db3470097b2338f2d4268d87,d8572a0a28b35eb98b2413c9981a5b9d:16dd669dda78eba622f878e101560758
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Aastha_Kannada_MOB/WDVLive/index.mpd
@@ -19138,7 +19078,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/SonyYAYKan_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3429" tvg-name="Discovery Kannada" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/DiscoveryKan.png" group-title="Kannada", Discovery Kannada
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d094fa9ea705504491d8111366d91cff:5ffd2266e9ca4cd4af743ed40ba93b6a
+#KODIPROP:inputstream.adaptive.license_key=2040eeb2541758ef9e438e3792507805:fd086d0b2af9e11ffbefc03f9153567e,56fbcd68915f5da5ba4749194cb2569e:b549d2aa4a5db7550fbd1f47ab9a7b57
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/DiscoveryKan_MOB/WDVLive/index.mpd
@@ -19146,7 +19086,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/DiscoveryKan_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3433" tvg-name="Discovery Kids Kannada" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/DiscoveryKidsKan.png" group-title="Kannada", Discovery Kids Kannada
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=80643642f9e7554aae811e60720b2067:836c66a8f24c842bf24bbfd09b10a4bd
+#KODIPROP:inputstream.adaptive.license_key=ae17fc21d7c05ba38ad6e74d6ccb5fae:e6336713f76d7b545a8c3b57f99136e7,2512cb7ffe485cd5be2d5e720c118e11:9adef3dc2910e319cafe18a8baf39e8b
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/DiscoveryKidsKan_MOB/WDVLive/index.mpd
@@ -19467,7 +19407,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Nick_HD_Plus_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="545" tvg-name="Nick Hindi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Nick_Hindi.png" group-title="Kids", Nick Hindi
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c2adcfad63a35590b854ad5f2a0196da:c33d877834cab56aefcee23b05430b2e
+#KODIPROP:inputstream.adaptive.license_key=6f1f266dae36592bba93e61d154ded02:0f1a6d6870a445c19fccbc1b63ab331c,cbd20713bfea54caaeae1e15bb1b3238:3dd1cbb03b661ce1f3bc40ba1b913b0c
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Nick_Hindi_MOB/WDVLive/index.mpd
@@ -19483,7 +19423,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Disney_International_HD_MOB/WDVLive/index
 #EXTINF:-1 tvg-id="3436" tvg-name="Cartoon Network HD+ Hindi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/CNHDHindi.png" group-title="Kids", Cartoon Network HD+ Hindi
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6d03062a210e5ca5bebe18295a7ed53f:2d5145403548d142cbe2a5f1e25b0d1f
+#KODIPROP:inputstream.adaptive.license_key=bc5e8923d9ee5c2f92271219658231b8:6754e10eb12d37ffbf238e0762b7b894,6c14c39eef875aa99162ce387edbffb5:844b102e129a296124b5f7faf9f5442f
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/CNHDHindi_MOB/WDVLive/index.mpd
@@ -19491,7 +19431,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/CNHDHindi_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="816" tvg-name="Cartoon Network Hindi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/CNHindi.png" group-title="Kids", Cartoon Network Hindi
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=dfdcfe466f865e51ac6b9345a03478fc:4cfddb414841586f0f992f2810ec2931
+#KODIPROP:inputstream.adaptive.license_key=c3cbb508741d5140afaff7e204e814ce:42d919e5276dc45c9d954931c0ff6968,0872076cdf085c4393b59cd7de2cd7e1:04211791996fa614bbd3ae877c8d1b4d
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/CNHindi_MOB/WDVLive/index.mpd
@@ -19499,7 +19439,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/CNHindi_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3457" tvg-name="Cartoon Network HD+ Marathi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/CNHDMarathi.png" group-title="Kids", Cartoon Network HD+ Marathi
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=386b078cd77b5c56adfc9f8b696330a3:7021cd1e2a105993f02efb099dd24f02
+#KODIPROP:inputstream.adaptive.license_key=70db7814a13e5312b93366c42761d402:b5c91417b618fdc1c203c4803cdf1e42,deb3a4f13ae45e93a6d6ea52ecf88fe4:67857dde63ba150dcfbb9f036f52c260
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/CNHDMarathi_MOB/WDVLive/index.mpd
@@ -19507,7 +19447,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/CNHDMarathi_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3454" tvg-name="Cartoon Network Marathi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/CNMarathi.png" group-title="Kids", Cartoon Network Marathi
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ec7ff2e3ec915b4a801fc652aff238f5:1915dce4eac57b1e0cb2fa3cadce76ab
+#KODIPROP:inputstream.adaptive.license_key=b93c0d85581353ecb342f8a28a1628a0:07c68bb50b21730bf766fd5158f14930,7295a333529a59d1959e8b0c355f9e44:f629fed882ce9cc50c95c970013d42f8
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/CNMarathi_MOB/WDVLive/index.mpd
@@ -19515,7 +19455,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/CNMarathi_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="548" tvg-name="Nickelodeon Jr." tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Nickelodeon_Jr.png" group-title="Kids", Nickelodeon Jr.
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=aa04d2fbafc55891b207f51d7ecca936:5fd9741321499a18954304ef9c57ab8a
+#KODIPROP:inputstream.adaptive.license_key=ffb9cef8b15e50dba1b019297835c59a:90380ec0a56002faf6a050bfc25f395c,cc74fc300307500aba31d04e2538107b:c15f8307069aa0052f4a7e0603f9167b
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Nick_Jr_Hin_MOB/WDVLive/index.mpd
@@ -19531,7 +19471,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/DiscoveryKidsHin_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="559" tvg-name="Pogo Hindi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Pogo_Hindi.png" group-title="Kids", Pogo Hindi
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d19984624fc15209b3cb5cf3bf99232f:baca6aa9494ed43cf02975eda742eeab
+#KODIPROP:inputstream.adaptive.license_key=fb14748d679d5adb90fcb5d0fab959c0:edd59250e31ea92d4be1c490592d3477,70bdca6b86aa59feb38f90e75b9fab9a:360f1bafe25189347e7ea353c5471677
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Pogo_Hindi_MOB/WDVLive/index.mpd
@@ -19539,7 +19479,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Pogo_Hindi_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="815" tvg-name="Sonic Hindi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/sonic_Hindi.png" group-title="Kids", Sonic Hindi
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=14af5805a98f52bdb1001f47ee99a211:fd7eb438ff90f8412832e230dd8db804
+#KODIPROP:inputstream.adaptive.license_key=c47fb5bfd5ac59a3bca79555499c1305:ffc91a552e8938dd5950c597f7938551,63c25608aa98598892aa406c1c944b40:4bb4360d2262d579c3be3e27fba433ce
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/sonic_Hindi_MOB/WDVLive/index.mpd
@@ -19632,7 +19572,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Kochu_TV_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="194346" tvg-name="Kushi TV" tvg-logo="https://img.media.jio.com/tvpimages/25/92/304152_1777553512578_l_medium.jpg" group-title="Kids", Kushi TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=36762890a11b5ed9bc633626b7b8fca1:2b7b31848c9047e232543b883bc59a1a
+#KODIPROP:inputstream.adaptive.license_key=24b530f95500593ba4fcaa28630ce495:7e4c12ccbe3d52bf60fb55ed9687db43,5816bd4b2d645f798383cf37b5bdf9b1:4c1d17df14cf8914b0f21950a5703391
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Kushi_TV_MOB/WDVLive/index.mpd
@@ -19640,7 +19580,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Kushi_TV_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="194347" tvg-name="Chintu TV" tvg-logo="https://img.media.jio.com/tvpimages/42/81/304153_1777557671695_l_medium.jpg" group-title="Kids", Chintu TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a46e79ba85825859bd81b6d6f1e451b8:816ace41b743231f2eb3fd550a4696cf
+#KODIPROP:inputstream.adaptive.license_key=edb6837eccc15739ba4ece7f8fdfb513:4e3650f722b5ce9585025af26dbdc10a,85c549cafd10545fbce586511a69d2cb:97b30f05a38b8841d897d9fd45008d85
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Chintu_TV_MOB/WDVLive/index.mpd
@@ -19892,7 +19832,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Travel_XP_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3458" tvg-name="TLC HD Hindi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/TLCHDHindi.png" group-title="Lifestyle", TLC HD Hindi
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=54f83d4d6b445837b6fb8526a3af4420:cdbd04c39f730f0092431c3ffb15bea2
+#KODIPROP:inputstream.adaptive.license_key=f3cdfb7c6be350eda183c2d906231c4c:291c0836aa1d5705fcc5389364fd3fbe,9a6b3521b1f55983910a798ead9eeaec:154bb589765b6ea3d5be591446a5d2bd
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/TLCHDHindi_MOB/WDVLive/index.mpd
@@ -19916,7 +19856,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Food_Food_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="1955" tvg-name="Foodxp" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Food_XP.png" group-title="Lifestyle", Foodxp
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=45d56f9cf3be5ce28ab83983ca534af2:8323cffa74d904bdf1dfe19899d10c2d
+#KODIPROP:inputstream.adaptive.license_key=aa06a4a50f7251849fd87ff73998039f:033fa0af582481248ed81858dfc1dbd3,cc28567eed925024bc61ce053025e7e6:7f5451424b28150f66fee8db2be3c135
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Food_XP_MOB/WDVLive/index.mpd
@@ -19950,7 +19890,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeZestHD_MOB/Fallback/index.m3u8?__hdnea
 #EXTINF:-1 tvg-id="443" tvg-name="Asianet HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Asianet_HD.png" group-title="Malayalam", Asianet HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ce59e82f061f57c5a423d3342ae4cb7d:5218a59b8da17a2b2e4b217802f716f0
+#KODIPROP:inputstream.adaptive.license_key=d5788779f1c151ac95e91354362312cd:5c24f590046c383b67922ef6741ba93f,da1f963673cb595a9517ac6567e103d1:968bb4b187f6f006ac7ab04a42d30255
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Asianet_HD_MOB/WDVLive/index.mpd
@@ -19958,7 +19898,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Asianet_HD_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="459" tvg-name="Asianet Movies HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Asianet_Movies_HD.png" group-title="Malayalam", Asianet Movies HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=24618205971e53fa871bdf9c7b56bffb:751c4311a428fccbd4dda0a74991eb67
+#KODIPROP:inputstream.adaptive.license_key=3fd9e798dd0c56d793d386a4e2e4ab81:79330f26da166a91847ff715b06e341f,2db67b24e71b54f79ff70e122c3805f5:a505b14137450130a361b86887958bb2
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Asianet_Movies_HD_MOB/WDVLive/index.mpd
@@ -19982,7 +19922,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Mazhavil_Manorama_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="900" tvg-name="Sun Surya HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Surya_HD.png" group-title="Malayalam", Sun Surya HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b7d2d1228b275e219c9cdb282038d4c3:d75d95afc4a181803d2188456a052477
+#KODIPROP:inputstream.adaptive.license_key=ccf7b11c69f95d87b8934635a0ccc6fc:89e60cf27f8fd25b688127c48d8a1f98,41f6e08f70a05d39854a77dc87550752:7549d81bac635bef4ad8bd36eb1dc322
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Surya_HD_MOB/WDVLive/index.mpd
@@ -19990,7 +19930,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Surya_HD_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3431" tvg-name="Discovery HD Malayalam" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/DiscoveryHDMal.png" group-title="Malayalam", Discovery HD Malayalam
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=563d5f246b0153cd9ed53d762772d760:a2348c8aa4ae3816684573caefc6a9a6
+#KODIPROP:inputstream.adaptive.license_key=584308eb335551858354a7c03b460d7e:505b1492954f7711101fdc5a6dda6ec3,6acfc9573ab55119ae1d55c2a63f3eac:f8e1fcde134fab02b8149decc9ff8c1d
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/DiscoveryHDMal_MOB/WDVLive/index.mpd
@@ -19998,7 +19938,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/DiscoveryHDMal_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3456" tvg-name="Cartoon Network HD+ Malayalam" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/CNHDMalayalam.png" group-title="Malayalam", Cartoon Network HD+ Malayalam
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5fd3f72fce025c14baa7be29e6fac996:ce23a4907a071c4296b4f89e5c7bfc22
+#KODIPROP:inputstream.adaptive.license_key=93bd79e39ca8558da3aa3318e14a5ec8:0307a3a12d42826558b92b10bf0b7349,cd2e1e14e55e5296b8f7c22abe51fbcd:4f0df19f687deead824cdd06eba5656e
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/CNHDMalayalam_MOB/WDVLive/index.mpd
@@ -20006,7 +19946,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/CNHDMalayalam_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3036" tvg-name="Cartoon Network Malayalam" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/CNMalayalam.png" group-title="Malayalam", Cartoon Network Malayalam
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=faf1b18fefa952a99d480a49d110a2e6:43e4c243e0871671af55de0d9c5718b7
+#KODIPROP:inputstream.adaptive.license_key=3534f16b79d25537b0ea3b7cfbf2f87d:8178e71d3b7430ea1b49ae40f266bece,1992c0f4817c5790b4ed5aebe6b217ff:f0bbcf00f668ecdbdb19cf74edf58e78
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/CNMalayalam_MOB/WDVLive/index.mpd
@@ -20134,7 +20074,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Raj_Music_Malayalam_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="747" tvg-name="Sun Surya Music" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Surya_Music.png" group-title="Malayalam", Sun Surya Music
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6dec22d787845c828b7e7b08c4036cf6:b46904ae1a6fcae716b8e8cdf78de849
+#KODIPROP:inputstream.adaptive.license_key=8a967596e9cf528c87621c349598d56c:b2a66870355a0718fe2542a12be48db5,1b180e7dbde05e85affa03ccd6472a5f:97bf21f89c4e49f6fb879770528b2212
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Surya_Music_MOB/WDVLive/index.mpd
@@ -20190,7 +20130,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Propex_TV_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="965" tvg-name="News18 Kerala" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/News18Kerala.png" group-title="Malayalam", News18 Kerala
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a724253336305cee90cecc756ddbf48e:7dc286618e448a14f997552be73c350b
+#KODIPROP:inputstream.adaptive.license_key=4e53f284173e5746a1f9dea4afbaea09:dc734521f51a3ab4d6a9a1daef78d234,cdc06b92126d5275b354fb28446adebc:c429a24cc05ee789c250e8bc39840612
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/News18Kerala_MOB/WDVLive/index.mpd
@@ -20318,7 +20258,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/SonyYAYMal_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3448" tvg-name="Discovery Kids Malayalam" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/DiscoveryKidsMal.png" group-title="Malayalam", Discovery Kids Malayalam
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3eecf4ad3e5b54c48dbdb3b0c2311bbb:f1e1ee32ab4ec461b8a709b3e8575798
+#KODIPROP:inputstream.adaptive.license_key=33e89ff5ae1253d08544571efe210bab:5aee37b3938bb697cd81497e94a5cbed,2b0a2a070a2c5a51b2236d6f35e329df:5186a2a01e7ee377427021ec374422f7
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/DiscoveryKidsMal_MOB/WDVLive/index.mpd
@@ -20353,7 +20293,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Pravah_Picture_HD_MOB/WDVLive/index.
 #EXTINF:-1 tvg-id="755" tvg-name="Colors Marathi HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Colors_Marathi_HD.png" group-title="Marathi", Colors Marathi HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=10f25f26738a531a82501d1edb967ad2:6a8ba1c4a88563b359f95f2f69afa74e
+#KODIPROP:inputstream.adaptive.license_key=b42c5a6925755150a7de2dd60df03288:d4bd1658c3dc65d3599853d935af3bbb,543f5decdf7f58af99e5f86fa903a23e:610411029c0326228b30f5c2fd0a3e30
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Colors_Marathi_HD_MOB/WDVLive/index.mpd
@@ -20374,7 +20314,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/9xjhakaas/HLSPartner/index.m3u8?__hdnea__
 #EXTINF:-1 tvg-id="442" tvg-name="Zee 24 Taas" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_24_Taas.png" group-title="Marathi", Zee 24 Taas
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d7333200484559e8953e830aa6ed10cf:2bd07c70bff76713485e28e2ba22eb4e
+#KODIPROP:inputstream.adaptive.license_key=21fbfbb209d65644807741ca7b263594:9123d642ea917224f93ac9478af8e6d7,7538d06c33255c8e98af44a8783b0c0a:cc769838ac90499dcbba882e886922e5
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Zee_24_Taas_MOB/WDVLive/index.mpd
@@ -20438,7 +20378,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Sangeet_Marathi_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="1146" tvg-name="Sony Marathi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyMarathi.png" group-title="Marathi", Sony Marathi
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=70ce79e941ac5b308f3fd8fc171fa3f7:f20bf73b9339106ce55484c1d9822cfd
+#KODIPROP:inputstream.adaptive.license_key=902efc6a6ffc5fcaa2dd980f6b1b0ee2:156ea10a98235daeb6bf41ce079e6142,5af68d83452c569fbcf975e2cdfb52cf:e6b3c7dbf9408204df07e1e90864c8cb
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/SonyMarathi_MOB/WDVLive/index.mpd
@@ -20512,6 +20452,8 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Pogo_Mar_MOB/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="3095" tvg-name="NDTV Marathi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/NDTV_Marathi.png" group-title="Marathi", NDTV Marathi
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3c97bc11ee605fea8a2e05e74e112621:342f4d61018d01ba9307fae217c9a493,7e190836622b5badb561360d9b83f3ef:d264d4bafe0eeb869920aaed9240d2d0
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/NDTV_Marathi_MOB/WDVLive/index.mpd
@@ -20537,7 +20479,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeTalkies_MOB/Fallback/index.m3u8?__hdne
 #EXTINF:-1 tvg-id="336" tvg-name="Star Pravah HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Pravah_HD.png" group-title="Marathi", Star Pravah HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fb288091038b58b8839d202640bfe46f:99bad05f52b77e9c2460545f631140dd
+#KODIPROP:inputstream.adaptive.license_key=a2564e5b60c2569188f3cf34610d9561:de87a1d64fb98f358890eecc0c4252b0,ccc1af4064ab50c6965d48d8f3fa83f7:24701d467741ad19fa07eeff6fbb39ad
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Pravah_HD_MOB/WDVLive/index.mpd
@@ -21319,7 +21261,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/mh1_Shraddha_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="654" tvg-name="Zee Punjab Haryana HP" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Punjabi_HP_Haryana.png" group-title="Punjabi", Zee Punjab Haryana HP
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7166752825a85898bed98433331ad7c4:f4351047954c4c4cb660493a297c5505
+#KODIPROP:inputstream.adaptive.license_key=4c341ba715c3516cbf0613738c3de6ef:a48fa15592c8867fa6d8a5b3f1cabcd1,49374b1f62a855258b46b70b49d55e1a:4cd10001653e1e968490f13cf46719df
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Zee_Punjabi_HP_Haryana_MOB/WDVLive/index.mpd
@@ -21451,6 +21393,8 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/VR_360_MOB/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1291" tvg-name="ABP Sanjha" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ABP_Sanjha.png" group-title="Punjabi", ABP Sanjha
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=eaece035c806595989cba9ffaeefa413:cbd3831e52c2309ad61c370d1d568532,2d9c0314e52b5a328f46e39915d94b6a:cea218de938166269247cb4d5270b552
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/ABP_Sanjha_MOB/WDVLive/index.mpd
@@ -21515,6 +21459,8 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/globalpunjab/HLSPartner/index.m3u8?__hdne
 
 #EXTINF:-1 tvg-id="2224" tvg-name="India News Punjab" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/India_News_Punjab.png" group-title="Punjabi", India News Punjab
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8cb0381b78195e23b928cedbddcc90de:4bcd4184e2bddbb271bb9671cc944b0c,fdce33313c435fbbab4d9c82709bf622:cdb31bd03775d1d8a6c439d3367b64be
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/India_News_Punjab_MOB/WDVLive/index.mpd
@@ -21731,7 +21677,7 @@ https://livestream.sunnxt.com/6505e922bf164423ad122f404747356a/SuryaComedyB_IN_i
 #EXTINF:-1 tvg-id="368" tvg-name="Star Vijay HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Vijay_HD.png" group-title="Tamil", Star Vijay HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=25dd000e5523540cbd82ae7957fef7d7:f1d145d84b648242ef0b3ad2cac7eeb8
+#KODIPROP:inputstream.adaptive.license_key=0d63ba76eee25aeaa60c37ded07741c1:3be67d5e76e2e92b51b54d648f9b30bc,ddb506f93e9e5f4eb1bc97c9b24a0123:cb671b194b964a0a8a8adabaf3f040b7
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Vijay_HD_MOB/WDVLive/index.mpd
@@ -21747,7 +21693,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Jaya_TV_HD_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="429" tvg-name="Colors Tamil HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ColorsTamilHD.png" group-title="Tamil", Colors Tamil HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=baef1ec2689b57478d44a4138c0deeb7:e264b8d2dd6661ca6ca8540bffc44638
+#KODIPROP:inputstream.adaptive.license_key=ece83406f0435c7da6af5bb712ecbf45:18e0ce5ae63e012e9df10c233de0b07e,a9a0ec53835b549f96b08b3dea92d680:061bd574b876b25e27f75fbb95371a8d
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/ColorsTamilHD_MOB/WDVLive/index.mpd
@@ -21763,7 +21709,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Colors_Tamil_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="579" tvg-name="History TV18 HD Tamil" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/History_18_Tamil.png" group-title="Tamil", History TV18 HD Tamil
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0f9371552c9b5d4ea83b97b455285d97:d8751df166bb3b7f5b995268f4a77f67
+#KODIPROP:inputstream.adaptive.license_key=c27e528464465036add3eafdb5f5aa89:8e34dbd30cbad7063bccadb0b7907a99,080518a5e69d55a497079221f7cd31ca:34076131eac6f7bcd93d352dc26890bf
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/History_18_Tamil_MOB/WDVLive/index.mpd
@@ -21787,7 +21733,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/SonyBBCEarthTam_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="894" tvg-name="KTV HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/KTV_HD.png" group-title="Tamil", KTV HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ba9bfe750a56514e9c63c456fad1e428:e0ca0ee9dbaac2942753d928b92824c5
+#KODIPROP:inputstream.adaptive.license_key=491d9b88ad315df3a4339cf376b37bcd:237d0bf5abc3d195171722f8ef658871,3fd1dc4e7d64504bb229a7d67af2965b:30ec44b15101845c3e9fdab911f805f8
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/KTV_HD_MOB/WDVLive/index.mpd
@@ -21795,7 +21741,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/KTV_HD_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="895" tvg-name="Sun Music HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sun_Music_HD.png" group-title="Tamil", Sun Music HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa0c0f2dd6ce50208b77e16976e38d90:7f83a8e5178b6562d81968886fc3fe8a
+#KODIPROP:inputstream.adaptive.license_key=3daa451a093e54668bb4cac89b169ff9:d1f0cb3c65a301cf93bb7ccafbc8ed54,137dbe1b9ea955068ebdcafc35edf6a5:dd292c7e4f57ba09b637b90ef5e3a981
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Sun_Music_HD_MOB/WDVLive/index.mpd
@@ -21803,7 +21749,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Sun_Music_HD_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="896" tvg-name="Sun TV HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sun_TV_HD.png" group-title="Tamil", Sun TV HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f415c124a07c595b97c43cc9a96ded30:59e6c93d4fe43353b34a71eb87185aaa
+#KODIPROP:inputstream.adaptive.license_key=6fe92648164953fcb55bacbe4852953f:44975b11fb8e79fae0711f97affeb61a,140a89ab1fce501191b276e262872ddd:b272a5206da8353965d99b7bc495f6da
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Sun_TV_HD_MOB/WDVLive/index.mpd
@@ -21811,7 +21757,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Sun_TV_HD_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="1081" tvg-name="Cartoon Network HD+ Tamil" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/CNHDTamil.png" group-title="Tamil", Cartoon Network HD+ Tamil
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=83997e19da7f5b15a53c150730a91f31:605f420d088427d95b55275eb174b734
+#KODIPROP:inputstream.adaptive.license_key=e53cddb30dc45eab9a887d01c9c38cb9:1dd9fd16082aec567a4c751d0ba9ea76,1e004d4c2c665f0489db8793fa5de17e:b6d2671ccd1baa3ae92f29a35d332db7
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/CNHDTamil_MOB/WDVLive/index.mpd
@@ -21819,7 +21765,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/CNHDTamil_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="817" tvg-name="Cartoon Network Tamil" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/CNTamil.png" group-title="Tamil", Cartoon Network Tamil
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=553fc9bdb0115b24b23d04be203d1b9d:a220f0a32aaee1e6989ef8e6a6728fe1
+#KODIPROP:inputstream.adaptive.license_key=eeab60cdf7695939a44972a628624e88:4fca7829ae98d6ec314afc00af04c6e9,b1024e2f929f581da80e06fc4f4eb7f1:1b948b92bc335dd21ce040a070b34c3d
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/CNTamil_MOB/WDVLive/index.mpd
@@ -21827,7 +21773,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/CNTamil_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="1219" tvg-name="Animal Planet HD Tamil" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/AnimalPlanetHDTam.png" group-title="Tamil", Animal Planet HD Tamil
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=95d44d9a97a45af5bef4bb4034a5c777:1fb42ac605e429f3b5a061d377a491f4
+#KODIPROP:inputstream.adaptive.license_key=4d9e47f967665014b47d4b4b3f93cd4d:7bae7143c113fd061b488ed2b5a0629b,fd7a4f5edc2a50459184f398bcb14cd6:15a2a4b54cce0306e50fe14be62ddc79
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/AnimalPlanetHDTam_MOB/WDVLive/index.mpd
@@ -21835,7 +21781,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/AnimalPlanetHDTam_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3450" tvg-name="Animal Planet Tamil" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/AnimalPlanetTam.png" group-title="Tamil", Animal Planet Tamil
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=062bcd3dcd5a58fa9786324d4953f990:c888f2447dec7e13d91256fae731eb97
+#KODIPROP:inputstream.adaptive.license_key=1e478c5e4aea5b19a301d5f3079be667:3d9be94e7e2e307725cb5f3de1207626,3afa0d44abfe5fa784a32b4700a497ba:8c1da95ac8158b72bb6ec18903ae2e0d
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/AnimalPlanetTam_MOB/WDVLive/index.mpd
@@ -21859,7 +21805,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Vijay_Super_HD_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3445" tvg-name="Discovery HD Tamil" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/DiscoveryHDTam.png" group-title="Tamil", Discovery HD Tamil
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=04e509459aa95cf5888dd0f640406169:15125b0bfde0ecdae3fea895c19c7278
+#KODIPROP:inputstream.adaptive.license_key=afbc440241f358c5ba9b9e5b5d03586d:b216ed24b03b1614db4c140d0237900e,205f2bf99584511d88d8bb773bc1d016:f48e37386de17365fc067163377699c8
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/DiscoveryHDTam_MOB/WDVLive/index.mpd
@@ -21867,7 +21813,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/DiscoveryHDTam_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3430" tvg-name="Discovery Tamil" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/DiscoveryTam.png" group-title="Tamil", Discovery Tamil
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fdcbd5e45bab572087707837e3d1a332:2b2edfd52f3907df40da2d0b7e12892f
+#KODIPROP:inputstream.adaptive.license_key=455e62f859da5f6f9c670a881c202d6a:7d32c418fb28c48887fd89cfcb389b69,f62c7d44509b5e88bf90f047f9025d4e:f677d8ee27b54bbbe24d017741c5ed94
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/DiscoveryTam_MOB/WDVLive/index.mpd
@@ -21875,7 +21821,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/DiscoveryTam_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="290" tvg-name="sonic Tamil" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/sonic_Tamil.png" group-title="Tamil", sonic Tamil
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a62d4ca4ef095564bede0fe525956634:5e34a5126bfe29c18947046513f18cce
+#KODIPROP:inputstream.adaptive.license_key=cfd95c897f0756ab8873f727a4e0e792:047873ad29a0c85379ab77a076034c55,8934060cdabf562b8a4295810f46ae72:7f6d5d5b866b65b285356a744b7e8b0c
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/sonic_Tamil_MOB/WDVLive/index.mpd
@@ -21883,7 +21829,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/sonic_Tamil_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="417" tvg-name="J Movies" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/J_Movies.png" group-title="Tamil", J Movies
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=531467efbbf156d793766adfe62d6a26:3e4eef5502a6da48b91894c33310ea93
+#KODIPROP:inputstream.adaptive.license_key=1682db68972a538684ae9872e3ac3b06:528eff9866d03adb59ac143246e4f8c1,dd9b04a6c4db55448f1b71fe9e069511:b91d3bb976253f4593a4f664b9eea667
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/J_Movies_MOB/WDVLive/index.mpd
@@ -21899,7 +21845,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Jaya_Plus_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="420" tvg-name="Jaya Max" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Jaya_Max.png" group-title="Tamil", Jaya Max
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5a6b703b87a75a728a8079ff3c5aa991:21295df12a0e76c1c15389b19cb85f21
+#KODIPROP:inputstream.adaptive.license_key=9a75721a0ea456f48ba5bf4011ac3476:ec3d9af2456fd5f0f38ffc3ce823c8d8,7eb97a8f8c4253dc943c0641fd6ae5c9:738bf3701ea1301ac5fe4d1c1cd2cd61
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Jaya_Max_MOB/WDVLive/index.mpd
@@ -21907,7 +21853,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Jaya_Max_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="542" tvg-name="Pogo Tamil" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Pogo_Tamil.png" group-title="Tamil", Pogo Tamil
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ace8ad8aaff258edb8743bea9825d2d2:89bbc643fba2d72470ee30668ec749c9
+#KODIPROP:inputstream.adaptive.license_key=6b91a44644a95df38d963d77d0351f45:d7fbc872cdc94dcc48ef73b365472e07,06f299785bb55adbab003fe7a0addd04:a2f5c98101350776214133d7039ac15a
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Pogo_Tam_MOB/WDVLive/index.mpd
@@ -21915,7 +21861,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Pogo_Tam_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="546" tvg-name="Nick Tamil" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Nick_Tamil.png" group-title="Tamil", Nick Tamil
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7abfb289bb2f5747be84407b70dbd689:c5745d4c06cb52aff050298db0f7d9d9
+#KODIPROP:inputstream.adaptive.license_key=e6786419387d5aa0a0357292c768aa07:70c9ed0aad8053dbcd40c4f0c1471732,3454b32a76d45400a137b830ee31fbbf:f005d497ac237696a2dbfc861d4dcbe5
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Nick_Tam_MOB/WDVLive/index.mpd
@@ -21987,7 +21933,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/News7_Tamil_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="676" tvg-name="Sun News" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sun_News.png" group-title="Tamil", Sun News
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e8b0b960d29658969d74da596e2787e1:9b4051847231c9e1fd717df5aa5e0eea
+#KODIPROP:inputstream.adaptive.license_key=3e0476e0c66d54cebe942cb6efae4536:db4c6d42c682b7a4bb910803a58f1ceb,6da4c05a50b65b14b5595aa7a594f100:2c512135fd7fe72e224faa4bfb652a1f
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Sun_News_MOB/WDVLive/index.mpd
@@ -22003,7 +21949,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Puthiya_Thalimurai_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="682" tvg-name="Sun Life" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sun_Life.png" group-title="Tamil", Sun Life
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=03fff2c1ecea574b98da00b05c2a0be9:41670b42142fa8ba6bd3cf9fc2ae8cf5
+#KODIPROP:inputstream.adaptive.license_key=654cd503d3b25112963d593fe79b1066:b6092ad8236fc7017f1ea6c09531abb6,80aa9641931955819a5dd96cb885b660:139a706404cb48179fc1e95af1555fc8
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Sun_Life_MOB/WDVLive/index.mpd
@@ -22027,7 +21973,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Polimer_TV_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="707" tvg-name="Raj TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Raj_TV.png" group-title="Tamil", Raj TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1f0a57e1b999520d99fc92b43630e722:fa59423030d70507ec1cac2cfac2050d
+#KODIPROP:inputstream.adaptive.license_key=c5e61767d3975fd681b791b68ebc535c:9e0eb0eab5b56e5adc50715a2011021b,958cb1f562ef512e8b3d7f77d59b9df3:737c68538dcff40872ab580e3da57172
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Raj_TV_MOB/WDVLive/index.mpd
@@ -22067,7 +22013,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Vasanth_TV_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="748" tvg-name="Raj Musix" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Raj_Musix.png" group-title="Tamil", Raj Musix
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d5968d25bb125bd6a8a1afe4b45d8711:ecb4f2a37bb7511baf2a3a93cdef375e
+#KODIPROP:inputstream.adaptive.license_key=aad6fbb69270594eaa0c4b30b3e46214:4e34a2b27cbb95a4cb0aa9d20f865106,556f1fd60a1e5efea8a5d8860ae5c454:196878df631f1491db6e65b8192fc866
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Raj_Musix_MOB/WDVLive/index.mpd
@@ -22099,7 +22045,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Tunes_6_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="814" tvg-name="Travelxp Tamil" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Travel_XP_Tamil.png" group-title="Tamil", Travelxp Tamil
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cf6ced63e3985712bfac07d09f21f2d6:703e7ab711207c756355edf6c38d96cc
+#KODIPROP:inputstream.adaptive.license_key=a408634a04345c7cbc1b76ff1a4acba0:558c71d6213c40b1c72743661d66e441,f8c14a85a70b51ada7c49027ae9c6967:2cae95b6b6bbcaa2c411792c2d58e5b2
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Travel_XP_Tamil_MOB/WDVLive/index.mpd
@@ -22195,7 +22141,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Kalaignar_Seithigal__MOB/WDVLive/index.mp
 #EXTINF:-1 tvg-id="1255" tvg-name="Aastha Gujarati" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Aastha_Tamil.png" group-title="Tamil", Aastha Gujarati
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5d0d24f040ba574aa443e38ca0938a34:dfd0c9b75e3f1e033c0373baff0f33b6
+#KODIPROP:inputstream.adaptive.license_key=1ec64411dee053a28c60392c1e1f9fa2:8bd22b6d5a883a240c2f3c84d39f5cbb,7b65f84921445185b2232a9fd12da204:9571e8347e014d253ce2047d76fa9476
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Aastha_Tamil_MOB/WDVLive/index.mpd
@@ -22379,7 +22325,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeThiraiHD_MOB/Fallback/index.m3u8?__hdn
 #EXTINF:-1 tvg-id="577" tvg-name="History TV18 HD Telugu" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/History_18_Telugu.png" group-title="Telugu", History TV18 HD Telugu
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0d0ccc0ee7e8560b93b3d3e639ea32b0:7beacbf5552dc159e5373fba32e2e5ea
+#KODIPROP:inputstream.adaptive.license_key=c3ec77f0804052b3ad38b11fb3500a77:340b7d8763066fcbc93f6c2676baa88d,409687c7d41751f09848e336c8f718a4:9e892634359bd3e590ee5e7f7fd392e0
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/History_18_Telugu_MOB/WDVLive/index.mpd
@@ -22387,7 +22333,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/History_18_Telugu_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="760" tvg-name="Star Maa Movies HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Maa_Movies_HD.png" group-title="Telugu", Star Maa Movies HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a78f7295d78453c69f9849d40095be2d:a9d4d809e74edc7625c4fe7ffc9e4647
+#KODIPROP:inputstream.adaptive.license_key=73768e1fbd3f582e85b6b7619d37389e:073ffe472926f403277f492cdba400e8,d004f60e8aad5bf28a0aec9a593a7495:362aff4c18a377e7f06451b225212c21
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Maa_Movies_HD_MOB/WDVLive/index.mpd
@@ -22403,7 +22349,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/SonyBBCEarthTel_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="897" tvg-name="Sun Gemini HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Gemini_TV_HD.png" group-title="Telugu", Sun Gemini HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0d0317b57c045842a700483a46f1212e:cd9f07a43e89b32bf3af1bfc7e6c84b2
+#KODIPROP:inputstream.adaptive.license_key=099a9885e3075c5ab1eecf707de34fc6:142c249ba44707726517df5b427321e9,56ae81146f6f50fc9783d229f284cb5b:13e8bf34e68da925fa59b2aebaa4c499
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Gemini_TV_HD_MOB/WDVLive/index.mpd
@@ -22411,7 +22357,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Gemini_TV_HD_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="898" tvg-name="Sun Gemini Music HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Gemini_Music_HD.png" group-title="Telugu", Sun Gemini Music HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=548c049108f95c3b81ea4befee5a3aae:5d3e71b422b7cc2f782c87f600e5a5b4
+#KODIPROP:inputstream.adaptive.license_key=ac1ac540c5375db0a339bdea050b4328:dbd8c5acad95192a2687c8532955603c,9e2f889ab32b549b8a37d6c1338db2e1:2dc760f3c4b605f11f615f8eac9cbd0a
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Gemini_Music_HD_MOB/WDVLive/index.mpd
@@ -22419,7 +22365,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Gemini_Music_HD_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="899" tvg-name="Sun Gemini Movies HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Gemini_Movies_HD.png" group-title="Telugu", Sun Gemini Movies HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e166773b30c55dd38872ca4d62104729:b9bc45e3b1e9fa91ad36243588f80c9e
+#KODIPROP:inputstream.adaptive.license_key=f92c7bc8c68d50ab80786c81e797758a:379e2fbe88b05b1a5058a3cd9cf87084,ffab3de718815330997e5d4a2d928069:af82d4ff6ee815330bab0ae484a6425c
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Gemini_Movies_HD_MOB/WDVLive/index.mpd
@@ -22427,7 +22373,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Gemini_Movies_HD_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="1080" tvg-name="Cartoon Network HD+ Telugu" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/CNHDTelugu.png" group-title="Telugu", Cartoon Network HD+ Telugu
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=dfc915acb96f52e780f1d10e641a68ed:55f3cc761f9590761ee2b829be86cd45
+#KODIPROP:inputstream.adaptive.license_key=10b2afaf04d75b19a4b9235515a46923:12d04f69d1146720070a6f27d8eeef58,3cfcdb97b827513c8f8885c73a75a256:2fc8b60eef36371051bede67be7f6ec7
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/CNHDTelugu_MOB/WDVLive/index.mpd
@@ -22443,7 +22389,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/CNTelugu_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="1112" tvg-name="Star Maa HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Maa_HD.png" group-title="Telugu", Star Maa HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c94a85da7e44563f8f3a687b5bef641c:445450834250887830adbde7c75caa2b
+#KODIPROP:inputstream.adaptive.license_key=b9e221e6cdf65b40be538e554a35945a:fd9ec709cde87463f925515ae05d3e69,0523351a3f6b5cb9b894b119cb00fb71:171ba6202479130c4fdca99283c3dbba
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Maa_HD_MOB/WDVLive/index.mpd
@@ -22451,7 +22397,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Maa_HD_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3446" tvg-name="Discovery HD Telugu" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/DiscoveryHDTel.png" group-title="Telugu", Discovery HD Telugu
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e27ae3a6764e5040b8ae942ef65b5543:651c362c87414d40a5400e5bd4cc3970
+#KODIPROP:inputstream.adaptive.license_key=c88efb255dcd5064804184b9e349d5cb:9e9a49e4926b275f544211e715236332,d136d64486fa5e738d862d43d126d1a7:91012e30ee2a3271ce362043c4695fcb
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/DiscoveryHDTel_MOB/WDVLive/index.mpd
@@ -22467,7 +22413,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Discovery_Channel_Tel_MOB/WDVLive/index.m
 #EXTINF:-1 tvg-id="543" tvg-name="Nick Telugu" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Nick_Telugu.png" group-title="Telugu", Nick Telugu
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=df95eed20e955879a75aba7a834213ba:7b52568720e54c7b28d998415298d50f
+#KODIPROP:inputstream.adaptive.license_key=3bf0f32dc7ee5b1a893a1cfc10678561:148e873e60fef4de4bf499a5cd4df2c8,fba73ffbeab1592988f0e99eadf40859:dc891f1f108bee4a2a0091d73706c449
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Nick_Tel_MOB/WDVLive/index.mpd
@@ -22475,7 +22421,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Nick_Tel_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="558" tvg-name="Kushi TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Kushi_TV.png" group-title="Telugu", Kushi TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=36762890a11b5ed9bc633626b7b8fca1:2b7b31848c9047e232543b883bc59a1a
+#KODIPROP:inputstream.adaptive.license_key=24b530f95500593ba4fcaa28630ce495:7e4c12ccbe3d52bf60fb55ed9687db43,5816bd4b2d645f798383cf37b5bdf9b1:4c1d17df14cf8914b0f21950a5703391
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Kushi_TV_MOB/WDVLive/index.mpd
@@ -22499,7 +22445,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Subhavartha_TV_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="618" tvg-name="TV9 Telugu News" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/TV9_Telugu_News.png" group-title="Telugu", TV9 Telugu News
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=526b422853c0528ba3ffc22f2705af27:bb4f477e75150db68b7184669687de7d
+#KODIPROP:inputstream.adaptive.license_key=2d2e6f443b7853fbb95f13b066bf055a:b92e66bad432658ba20e27179959b5b3,2a1e5f92d62b5726be765c7062cd369c:441be05a8d2c60f09ad401ae973c19dc
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/TV9_Telugu_News_MOB/WDVLive/index.mpd
@@ -22531,7 +22477,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Raj_News_Telugu_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="665" tvg-name="HM TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/HM_TV.png" group-title="Telugu", HM TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b6ac492216025c98ac66a3df571f0f9e:6c6eafa2712412d5e82bb63456d934f0,6fb4c4e5015e5ae4935945e8550c59cb:fe2d00ae4b0d700e87232aec5996026e
+#KODIPROP:inputstream.adaptive.license_key=6fb4c4e5015e5ae4935945e8550c59cb:fe2d00ae4b0d700e87232aec5996026e
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/HM_TV_MOB/WDVLive/index.mpd
@@ -22571,7 +22517,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/6_TV_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="684" tvg-name="Sun Gemini Life" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Gemini_Life.png" group-title="Telugu", Sun Gemini Life
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=89887cc3539757c4802bb3f4b1bed42f:9d02cba14dd041059c40bf3070d7f32e
+#KODIPROP:inputstream.adaptive.license_key=3cf941ac40575cec97de93fd1d6e1264:467e88588757e6cc6e1049e10d66ac1b,2be3d3b8991d58488990233e28a343fa:091b8b473f0ad070cfee3ac205629d4e
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Gemini_Life_MOB/WDVLive/index.mpd
@@ -22587,7 +22533,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/DD_Saptagiri_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="729" tvg-name="Sun Gemini Comedy" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Gemini_Comedy.png" group-title="Telugu", Sun Gemini Comedy
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a39a9699a2e354ce9312d2933d8bf83c:4bc2a11372933c408bc27b11d832d836
+#KODIPROP:inputstream.adaptive.license_key=9bd32b986b0251eba9ccbd9bdec6cc61:f3a2d86eade342cec0f5e326681267c0,c5534622746356ac835074d564324729:de4744a42ed20227cb859ad4a1fee7d1
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Gemini_Comedy_MOB/WDVLive/index.mpd
@@ -22715,7 +22661,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Calvary_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="1129" tvg-name="Star Maa Music" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Maa_Music.png" group-title="Telugu", Star Maa Music
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d66e0a9cac2853119c87b37d5dd7d25d:4449938d983c27cc7e154ba51260aa24
+#KODIPROP:inputstream.adaptive.license_key=cf051d13ad005f50b9782530249fc1c2:21c84d20ca67ce8f6d294c23afa2d301,baff7d21c6bf5dfabba46d56e9021e42:0e5d730abf82753b8c31932f132be992
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Maa_Music_MOB/WDVLive/index.mpd
@@ -22731,7 +22677,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Sonic_Telugu_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="1254" tvg-name="Aastha Telugu" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Aastha_Telugu.png" group-title="Telugu", Aastha Telugu
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5d2a4af8cbcd54d390f8207481716fb5:dd17f31ffe7c3a710b6909fb959388ab
+#KODIPROP:inputstream.adaptive.license_key=dfec92bfb8065b7f8a6ec3ba1b4a429c:3b92dd0473c63d7acd24cb6187bcf4c7,4b25ac8eef025c12a0ebd0a8a951eef6:81028d7f49cd787542acc970f755503a
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Aastha_Telugu_MOB/WDVLive/index.mpd
@@ -22843,7 +22789,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Telugu_Naaptol_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3447" tvg-name="Discovery Kids Telugu" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/DiscoveryKidsTel.png" group-title="Telugu", Discovery Kids Telugu
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=38bded57666354cc923aa6cb1a297843:969e6ee46248a3b6fe704e528f20953d
+#KODIPROP:inputstream.adaptive.license_key=5eb089bc8e175fa994a03a5fbdb6e30e:655eefa0a2dbd8b492ad5f26ccab98c4,7eaf6f312ca85c80a0c13bcd6f3ccc47:4f616350731998939aded7ac75defb70
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/DiscoveryKidsTel_MOB/WDVLive/index.mpd
@@ -23287,7 +23233,7 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/VillageTV_MOB/WDVLive/index.mpd
 #EXTINF:-1 tvg-id="3502" tvg-name="Kadak" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Kadak.png" group-title="Unknown", Kadak
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b780fccc76765f499ed761f7b7de9677:114a7d95c0d3fd66bdb7acbb445abedc
+#KODIPROP:inputstream.adaptive.license_key=c0ad7855c651547e80b692e5c419884c:e7c62b98c5d11f31ea8d97806ba44009,14696b26d8f7562a81549189c942d473:8c9c29ab269fae55c02b91ad3501f32c
 #EXTVLCOPT:http-user-agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7
 #EXTHTTP:{"cookie":"__hdnea__=st=1797503347~exp=1797524947~acl=/*~hmac=89d1ae27a0dc8baa0a82e8a2df867789c41dc60f99f8a9a64e3db94984dfbefd"}
 https://jiotvmblive.cdn.jio.com/bpk-tv/Kadak_MOB/WDVLive/index.mpd
