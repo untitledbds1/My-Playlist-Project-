@@ -13,16 +13,16 @@ PLAYLISTS = [
     {"name": "VZY",         "icon": "🎬", "url": "https://premiumplugx.me/vzy/playlist.php"},
     {"name": "ZEE",         "icon": "📺", "url": ""},
     {"name": "SONY",        "icon": "📺", "url": "https://raw.githubusercontent.com/sportlive18/Sonyliv-Playlist-Autoupdate/refs/heads/main/sony.m3u"},
-    {"name": "SUN",         "icon": "☀️", "url": "https://vk-playlist.pages.dev/sun.m3u"},
     {"name": "Jio Hotstar", "icon": "⭐", "url": "https://cricsaga-tstar.pages.dev/tstar.m3u"},
     {"name": "PrimexSliv",  "icon": "📺", "url": "https://raw.githubusercontent.com/srhady/sonyliv_X_prime/refs/heads/main/live.m3u"},
     {"name": "LiveEvents",  "icon": "🏏", "url": "https://kliv.in/live-events"}, 
-    {"name": "JIOTV++",     "icon": "📡", "url": "https://lodalahsun.com/"},
+    {"name": "JIOTV++",     "icon": "📡", "url": "https://plugxaura.app/stb/playlist.php"},
     {"name": "SONY1",       "icon": "📺", "url": "https://sonydismthjgdtarsadfsghdjf.higuifytdrseaw.workers.dev/m3u"},
     {"name": "JIO-TV",      "icon": "📡", "url": "https://jiobkl.ytzinadabaad.workers.dev/"},
     {"name": "KIDS",         "icon": "📺", "url": "https://pastefy.app/W1p1VecD/raw"},
     {"name": "WowKidz",     "icon": "📡", "url": "https://raw.githubusercontent.com/untitledbds1/My-Playlist-Project-/refs/heads/main/wowkidz.m3u"},
     {"name": "LiveEvents2", "icon": "📺", "url": "https://df6d.short.gy/ccxcvm.m3u"},
+    {"name": "SUN",         "icon": "☀️", "url": "https://vk-playlist.pages.dev/sun.m3u"},
 ]
 
 OUTPUT_FILE = "Combined.m3u"
