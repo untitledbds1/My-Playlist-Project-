@@ -1,8 +1,8 @@
 #EXTM3U x-tvg-url="https://www.tsepg.cf/epg.xml.gz"
-#===== Fancode (13 channels) =====
+#===== Fancode (14 channels) =====
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Saturday, 19 December 2026 at 7:39:33 pm
+#DATE:- Saturday, 19 December 2026 at 8:14:36 pm
 
 #EXTINF:-1 tvg-id="4251654" tvg-name="Vedanta Royal Vs Roorkee Striker" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251654_53191_VER_ROS_FC-App.png" tvg-language="English" group-title="Fancode",ENG | Vedanta Royal Vs Roorkee Striker
 https://in-mc-vod.fancode.com/mumbai/4251654_english_hls_42c244b22a84370_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
@@ -12,6 +12,9 @@ https://in-mc-vod.fancode.com/mumbai/4250029_english_hls_c2203e71e350779_1ta-di_
 
 #EXTINF:-1 tvg-id="4247728" tvg-name="Sevilla Fc Vs Racing Club De Santander" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247728_53004_SEV_RAC_FC-App.png" tvg-language="English" group-title="Fancode",ENG | Sevilla Fc Vs Racing Club De Santander
 https://in-mc-vod.fancode.com/mumbai/4247728_english_hls_a41787ea94497_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4247735" tvg-name="Valencia Cf Vs Rcd Espanyol" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247735_53004_VAL_ESL_FC-App.png" tvg-language="English" group-title="Fancode",ENG | Valencia Cf Vs Rcd Espanyol
+https://in-mc-vod.fancode.com/mumbai/4247735_english_hls_901eab0e3c36139_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="4250783" tvg-name="Aston Villa Women Vs London City Lionesses" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250783_53038_AST-W_LCL_fc-app.jpg" tvg-language="English" group-title="Fancode",ENG | Aston Villa Women Vs London City Lionesses
 https://in-mc-vod.fancode.com/mumbai/4250783_english_hls_d829847eec70996_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
@@ -42,7 +45,7 @@ https://in-mc-vod.fancode.com/mumbai/4251362_english_hls_97f3c1e61199863_2ta-di_
 
 #===== Willow (7 channels) =====
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:08:02 PM 19-12-2026
+#LAST_UPDATE:08:32 PM 19-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:3
@@ -53,21 +56,21 @@ https://in-mc-vod.fancode.com/mumbai/4251362_english_hls_97f3c1e61199863_2ta-di_
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=764f0b6d1ca4f33451b5643147ab7dac:a0306cb521bdc21cf420326b8b005985
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/essdrccgsp/out/v1/ec34f31e848043da9b5ab4c48cbdf89f/cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/essdrccgsp/out/v1/ec34f31e848043da9b5ab4c48cbdf89f/cenc.mpd
 
 #EXTINF:-1 tvg-id="B0HS7F4Y96" tvg-name="India vs. Sri Lanka" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c4649146-7991-4b79-b3b7-51f1c80a6f6e/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow",India vs. Sri Lanka
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd
 
 #EXTINF:-1 tvg-id="B0HTFPQCKZ" tvg-name="South Africa Women vs. India Women" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c6c60ef9-14ca-4bb3-9223-a5f15ced22ac/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow",South Africa Women vs. India Women
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d68aeff39fdd85e8db1278a79fa76a8d:1f3835bf503d430c68fa98bf02f846b0
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wglhcorvok/out/v1/692f569cdefa495d943a103afeaaf6b9/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/wglhcorvok/out/v1/692f569cdefa495d943a103afeaaf6b9/cenc.mpd
 
 #EXTINF:-1 tvg-id="B0HS5K661R" tvg-name="England tour of South Africa 2026-27 - 1st Test - South Africa vs England" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/7/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow",England tour of South Africa 2026-27 - 1st Test - South Africa vs England
 #KODIPROP:inputstream=inputstream.adaptive
@@ -9706,27 +9709,27 @@ https://live20.bozztv.com/giatvplayout7/giatv-210728/index.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=764f0b6d1ca4f33451b5643147ab7dac:a0306cb521bdc21cf420326b8b005985
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/essdrccgsp/out/v1/ec34f31e848043da9b5ab4c48cbdf89f/cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/essdrccgsp/out/v1/ec34f31e848043da9b5ab4c48cbdf89f/cenc.mpd
 
 #EXTINF:-1 tvg-id="B0HS7F4Y96" tvg-name="India vs. Sri Lanka" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c4649146-7991-4b79-b3b7-51f1c80a6f6e/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="AMAIRA Cricket",India vs. Sri Lanka
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd
 
 #EXTINF:-1 tvg-id="B0HTFPQCKZ" tvg-name="South Africa Women vs. India Women" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c6c60ef9-14ca-4bb3-9223-a5f15ced22ac/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="AMAIRA Cricket",South Africa Women vs. India Women
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d68aeff39fdd85e8db1278a79fa76a8d:1f3835bf503d430c68fa98bf02f846b0
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wglhcorvok/out/v1/692f569cdefa495d943a103afeaaf6b9/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/wglhcorvok/out/v1/692f569cdefa495d943a103afeaaf6b9/cenc.mpd
 #=================================
 #  Developed by: Monirul Islam
 #  Telegram: https://t.me/monirul_Islam_SM
 #  Telegram channel : https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-19 08:07:06 PM (BD Time)
-#  Live Channels Count: 123
+#  Last Updated: 2026-12-19 08:37:02 PM (BD Time)
+#  Live Channels Count: 125
 #=================================
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg" group-title="AMAIRA Cricket", IND vs SL - WILLOW FHD
@@ -9916,7 +9919,7 @@ https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clie
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20Vs%20India%20Women.jpg" group-title="AMAIRA Cricket", South Africa Women Vs India Women - HOTSTAR - IN
 https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd
 
-#===== AMAIRA Football (75 channels) =====
+#===== AMAIRA Football (77 channels) =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20London%20City.jpg" group-title="AMAIRA Football", Aston Villa vs London City - PARAMOUNT+ FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3088b98eaebb53279264b334f207e90d:92cf88d7b1faabae7824cccfc25b3e99
@@ -9928,13 +9931,21 @@ https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20London%20City.jpg" group-title="AMAIRA Football", Aston Villa vs London City - SD SERVER
 http://193.47.62.44/hls/GTTT.m3u8
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Augsburg%20vs%20Paderborn.jpg" group-title="AMAIRA Football", Augsburg vs Paderborn - DAZN SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=26995032dc518c9534a44c8971aec678:2015bd5aed76031873527604723f1539
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fz0ggr31fm/out/v1/8d8a55a7719d457ea593bc8367e19195/cenc.mpd
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Augsburg%20vs%20Paderborn.jpg" group-title="AMAIRA Football", Augsburg vs Paderborn - SKY BUNDESLIGA FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrejffyflm/out/v1/ad9a8d717bfc45d095f23a92925d7b1f/cenc.mpd
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Augsburg%20vs%20Paderborn.jpg" group-title="AMAIRA Football", Augsburg vs Paderborn - BUNDESLIGA HD
+https://chatgpt.hereisman.net/playlist/62914/load-playlist-multi
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Augsburg%20vs%20Paderborn.jpg" group-title="AMAIRA Football", Augsburg vs Paderborn - SD SERVER
-h
+http://193.47.62.59/hls/LEEEQQQA.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Ba%C5%9Fak%C5%9Fehir%20vs%20Erzurumspor.jpg" group-title="AMAIRA Football", Başakşehir vs Erzurumspor - SD SERVER
 http://193.47.62.59/hls/FMMMAAAQQQ.m3u8
@@ -9957,8 +9968,8 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Birmingham%20vs%20West%20Ham.jpg" group-title="AMAIRA Football", Birmingham vs West Ham - SD SERVER
 http://193.47.62.59/hls/NNNN.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bournemouth%20vs%20Coventry.jpg" group-title="AMAIRA Football", Bournemouth vs Coventry - Link 1
-https://no_link.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bournemouth%20vs%20Coventry.jpg" group-title="AMAIRA Football", Bournemouth vs Coventry - SD SERVER
+http://193.47.62.50/hls/Q5555.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Brentford%20vs%20Newcastle.jpg" group-title="AMAIRA Football", Brentford vs Newcastle - FUBO SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -9995,8 +10006,16 @@ http://193.47.62.59/hls/NNNNA.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Burnley%20vs%20Stoke.jpg" group-title="AMAIRA Football", Burnley vs Stoke - Link 1
 https://no_link.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Derby%20vs%20Lincoln.jpg" group-title="AMAIRA Football", Derby vs Lincoln - Link 1
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Ceuta%20vs%20Eibar.jpg" group-title="AMAIRA Football", Ceuta vs Eibar - Link 1
 https://no_link.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Derby%20vs%20Lincoln.jpg" group-title="AMAIRA Football", Derby vs Lincoln - SD SERVER
+http://193.47.62.55/hls/BKKKAAAA.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Elversberg%20vs%20HSV.jpg" group-title="AMAIRA Football", Elversberg vs HSV - DAZN SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4e4a6348a983c911d7184f1e71316e60:2c73e50407f40d7e609bf6b55c9b7d74
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wxjeam5dbi/out/v1/bab059d1fd5e453bb8e2ba840df64c1b/cenc.mpd
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Elversberg%20vs%20HSV.jpg" group-title="AMAIRA Football", Elversberg vs HSV - SKY BUNDESLIGA FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -10004,18 +10023,26 @@ https://no_link.m3u8
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oi4rnidcwc/out/v1/0e3c984eb7284664919152f18e7915b1/cenc.mpd
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Elversberg%20vs%20HSV.jpg" group-title="AMAIRA Football", Elversberg vs HSV - SD SERVER
-h
+http://193.47.62.59/hls/LEEEQQQAAA.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Karlsruhe%20vs%20Dresden.jpg" group-title="AMAIRA Football", Karlsruhe vs Dresden - SKY BUNDESLIGA FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pq38ujseug/out/v1/84544ed7c3b04cf08fe395708cfcedc6/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Karlsruhe%20vs%20Dresden.jpg" group-title="AMAIRA Football", Karlsruhe vs Dresden - SD SERVER
-http://193.47.62.41/hls/J555AAA.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Leeds%20vs%20Fulham.jpg" group-title="AMAIRA Football", Leeds vs Fulham - Link 1
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Excelsior%20vs%20AZ.jpg" group-title="AMAIRA Football", Excelsior vs AZ - Link 1
 https://no_link.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Leeds%20vs%20Fulham.jpg" group-title="AMAIRA Football", Leeds vs Fulham - SKY MIX DE FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Leeds%20vs%20Fulham.jpg" group-title="AMAIRA Football", Leeds vs Fulham - SKY MIX DE HD
+https://bl.rutube.ru/livestream/a8983f2de47db830f6a6977cb71a13df/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Leeds%20vs%20Fulham.jpg" group-title="AMAIRA Football", Leeds vs Fulham - SD SERVER
+http://193.47.62.44/hls/Q5555A.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Leverkusen%20vs%20Frankfurt.jpg" group-title="AMAIRA Football", Leverkusen vs Frankfurt - DAZN SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=24f600f83db2e7d3d13bc2bfb15e6237:4c0489113fa0725b56482a83c600e9c5
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0faazbynrr/out/v1/2eab3d82ee7345a4bddc8bd84e938c03/cenc.mpd
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Leverkusen%20vs%20Frankfurt.jpg" group-title="AMAIRA Football", Leverkusen vs Frankfurt - SKY BUNDESLIGA FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -10023,22 +10050,32 @@ https://no_link.m3u8
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/voytp3p31f/out/v1/0865f52bcc8243f48d25d5f1e7b5fd37/cenc.mpd
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Leverkusen%20vs%20Frankfurt.jpg" group-title="AMAIRA Football", Leverkusen vs Frankfurt - SD SERVER
-u
+http://193.47.62.59/hls/LEEEQQQAA.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Mainz%2005%20vs%20K%C3%B6ln.jpg" group-title="AMAIRA Football", Mainz 05 vs Köln - Link 1
-https://no_link.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Mainz%2005%20vs%20K%C3%B6ln.jpg" group-title="AMAIRA Football", Mainz 05 vs Köln - DAZN SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0efba3b021f95981931181d31e9d67e9:b29fcb86197e503605143ab8d495e1f5
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uxyzviuyeo/out/v1/eb76af6e8df14ae69e0cc5998cfecafb/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Man%20City%20vs%20Hull.jpg" group-title="AMAIRA Football", Man City vs Hull - Link 1
-https://no_link.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Mainz%2005%20vs%20K%C3%B6ln.jpg" group-title="AMAIRA Football", Mainz 05 vs Köln - SKY BUNDESLIGA FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ubiowncrej/out/v1/def874d66d3b4dfa99c354ee7d0855c0/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Middlesbrough%20vs%20Portsmouth.jpg" group-title="AMAIRA Football", Middlesbrough vs Portsmouth - Link 1
-https://no_link.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Mainz%2005%20vs%20K%C3%B6ln.jpg" group-title="AMAIRA Football", Mainz 05 vs Köln - SD SERVER
+http://193.47.62.59/hls/LEEEQQQAAAQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Man%20City%20vs%20Hull.jpg" group-title="AMAIRA Football", Man City vs Hull - SD SERVER
+http://193.47.62.50/hls/Q5555AA.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Middlesbrough%20vs%20Portsmouth.jpg" group-title="AMAIRA Football", Middlesbrough vs Portsmouth - SD SERVER
+http://193.47.62.41/hls/POPOPOAAAQQ.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Millwall%20vs%20Charlton.jpg" group-title="AMAIRA Football", Millwall vs Charlton - SD SERVER
 http://193.47.62.59/hls/NNNNAA.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Norwich%20vs%20Wolve.jpg" group-title="AMAIRA Football", Norwich vs Wolve - Link 1
-https://no_link.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Norwich%20vs%20Wolve.jpg" group-title="AMAIRA Football", Norwich vs Wolve - SD SERVER
+http://193.47.62.44/hls/BFFFAAAQQ.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sabadell%20vs%20Las%20Palma.jpg" group-title="AMAIRA Football", Sabadell vs Las Palma - Laliga Hipermotion
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -10115,16 +10152,8 @@ https://chatgpt.hereisman.net/playlist/62911/load-playlist-multi
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sevilla%20vs%20Racing%20Club.jpg" group-title="AMAIRA Football", Sevilla vs Racing Club - SD SERVER
 http://193.47.62.59/hls/FMMMAA.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Southampton%20vs%20Blackburn.jpg" group-title="AMAIRA Football", Southampton vs Blackburn - Link 1
-https://no_link.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/St.%20Pauli%20vs%20Hertha.jpg" group-title="AMAIRA Football", St. Pauli vs Hertha - SKY BUNDESLIGA FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oi4rnidcwc/out/v1/0e3c984eb7284664919152f18e7915b1/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/St.%20Pauli%20vs%20Hertha.jpg" group-title="AMAIRA Football", St. Pauli vs Hertha - SD SERVER
-http://193.47.62.41/hls/J555AAAA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Southampton%20vs%20Blackburn.jpg" group-title="AMAIRA Football", Southampton vs Blackburn - SD SERVER
+http://193.47.62.50/hls/IVVVAaaaa.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Swansea%20vs%20Preston.jpg" group-title="AMAIRA Football", Swansea vs Preston - PARAMOUNT+ FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -10134,34 +10163,14 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kayyhpamdg/
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Swansea%20vs%20Preston.jpg" group-title="AMAIRA Football", Swansea vs Preston - SD SERVER
 http://193.47.62.59/hls/NNNNAAA.m3u8
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Valencia%20vs%20Espanyol.jpg" group-title="AMAIRA Football", Valencia vs Espanyol - Link 1
+https://no_link.m3u8
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Watford%20vs%20Bolton.jpg" group-title="AMAIRA Football", Watford vs Bolton - SD SERVER
 http://193.47.62.59/hls/NNNNAAAA.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Wolfsburg%20vs%20Bielefeld.jpg" group-title="AMAIRA Football", Wolfsburg vs Bielefeld - SKY BUNDESLIGA FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=eb5d2d0b9a495fd6d6e3564017b4114c:e6c14d3d9c6b4f3933991cb90324f1da
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5khejitbfa/out/v1/cd1b46757d9741bfbf3edbc84a179f39/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Wolfsburg%20vs%20Bielefeld.jpg" group-title="AMAIRA Football", Wolfsburg vs Bielefeld - SD SERVER
-http://193.47.62.41/hls/J555AAAAA.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Wrexham%20vs%20QPR.jpg" group-title="AMAIRA Football", Wrexham vs QPR - Link 1
-https://no_link.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/FC%20St.%20Pauli%20Vs%20Hertha%20BSC.jpg" group-title="AMAIRA Football", FC St. Pauli Vs Hertha BSC - SKY BUNDESLIGA - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oi4rnidcwc/out/v1/0e3c984eb7284664919152f18e7915b1/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Karlsruher%20SC%20Vs%20SG%20Dynamo%20Dresden.jpg" group-title="AMAIRA Football", Karlsruher SC Vs SG Dynamo Dresden - SKY BUNDESLIGA - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pq38ujseug/out/v1/84544ed7c3b04cf08fe395708cfcedc6/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/VfL%20Wolfsburg%20Vs%20Arminia%20Bielefeld.jpg" group-title="AMAIRA Football", VfL Wolfsburg Vs Arminia Bielefeld - SKY BUNDESLIGA - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=eb5d2d0b9a495fd6d6e3564017b4114c:e6c14d3d9c6b4f3933991cb90324f1da
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5khejitbfa/out/v1/cd1b46757d9741bfbf3edbc84a179f39/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Wrexham%20vs%20QPR.jpg" group-title="AMAIRA Football", Wrexham vs QPR - SD SERVER
+http://193.47.62.55/hls/BKKKAAAAQ.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Birmingham%20City%20Vs%20West%20Ham%20United.jpg" group-title="AMAIRA Football", Birmingham City Vs West Ham United - DAZN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -10227,174 +10236,168 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1
 https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
 
 #===== AMAIRA ISPL 2026/27: Ahmedabad Lions vs Srinagar Ke Veer @rtxcric (4 channels) =====
-#EXTINF:-1 tvg-id="9603592029" tvg-name="Ahmedabad Lions vs Srinagar Ke Veer @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/4073/1797592104073-h" group-title="AMAIRA ISPL 2026/27: Ahmedabad Lions vs Srinagar Ke Veer @rtxcric", HINDI FHD 6Mbps 24H
+#EXTINF:-1 tvg-id="3438346687" tvg-name="Ahmedabad Lions vs Srinagar Ke Veer @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/4073/1797592104073-h" group-title="AMAIRA ISPL 2026/27: Ahmedabad Lions vs Srinagar Ke Veer @rtxcric", HINDI FHD 6Mbps 24H
 #HS-CID:1540089410
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live14p.hotstar.com/hls/live/2123156/inallow-ispl-2026/hin/1540089410/15mindvrm0102d3938de3134b2d92ad7b99e62f1f7e19december2026/master_ap.m3u8?a=ns&hdnea=exp=1797774880~acl=%2fhls%2flive%2f2123156%2finallow-ispl-2026%2fhin%2f1540089410%2f15mindvrm0102d3938de3134b2d92ad7b99e62f1f7e19december2026%2fmaster_ap*~data=ip%3d1iDO1zu8S5nPk8ByrTC4Xp-userid%3dYTJYfoTqJ5izF2Oi8vFYp7kC4KzNtZAMHku8DIFvtGyH-did%3dD5Uy08N1KiiM1LWpRH32inUHe2HwNtKeygaiQOkst9Lg-cc%3din-bl%3djhs-sp%3dHotstarBundle-ctype%3dsport_live-de%3d7-pl%3dandroidtv-ap%3d26.12.13.3-ut%3dpaid-ttl%3d86400-type%3dfree-~hmac=d3670dcf4df2c1b2ccc609e020375e7f6506983441932de479d777afcad2a268
+https://live14p.hotstar.com/hls/live/2123156/inallow-ispl-2026/hin/1540089410/15mindvrm0102d3938de3134b2d92ad7b99e62f1f7e19december2026/master_ap.m3u8?a=ns&hdnea=exp=1797776253~acl=/hls/live/2123156/inallow-ispl-2026/hin/1540089410/15mindvrm0102d3938de3134b2d92ad7b99e62f1f7e19december2026/master_ap*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=1AsKXkkVD8ptDDEBBIclbpehTNYtD7SokaSqrqdOA1OJ-did=dEx0wLK89rIikgyFdURMrWddWgSG8CHYdewoldTrU2J9-cc=in-bl=jhs-sp=HotstarBundle-ctype=sport_live-de=6-pl=androidtv-ap=26.04.08.9-ut=paid-ttl=86400-type=free-~hmac=ef4ccb6cf0a8595da48a82abe4bc764c0fbd04f8e0c9701bb61435ca70e07481
 
-#EXTINF:-1 tvg-id="5615717661" tvg-name="Ahmedabad Lions vs Srinagar Ke Veer @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/4073/1797592104073-h" group-title="AMAIRA ISPL 2026/27: Ahmedabad Lions vs Srinagar Ke Veer @rtxcric", TAMIL FHD 6Mbps 24H
+#EXTINF:-1 tvg-id="4075424922" tvg-name="Ahmedabad Lions vs Srinagar Ke Veer @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/4073/1797592104073-h" group-title="AMAIRA ISPL 2026/27: Ahmedabad Lions vs Srinagar Ke Veer @rtxcric", TAMIL FHD 6Mbps 24H
 #HS-CID:1540089410
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live14p.hotstar.com/hls/live/2123138/inallow-ispl-2026/tam/1540089410/15mindvrm0102d3938de3134b2d92ad7b99e62f1f7e19december2026/master_ap.m3u8?a=ns&hdnea=exp=1797774880~acl=%2fhls%2flive%2f2123138%2finallow-ispl-2026%2ftam%2f1540089410%2f15mindvrm0102d3938de3134b2d92ad7b99e62f1f7e19december2026%2fmaster_ap*~data=ip%3d1iDO1zu8S5nPk8ByrTC4Xp-userid%3dYTJYfoTqJ5izF2Oi8vFYp7kC4KzNtZAMHku8DIFvtGyH-did%3dD5Uy08N1KiiM1LWpRH32inUHe2HwNtKeygaiQOkst9Lg-cc%3din-bl%3djhs-sp%3dHotstarBundle-ctype%3dsport_live-de%3d7-pl%3dandroidtv-ap%3d25.09.22.8-ut%3dpaid-ttl%3d86400-type%3dfree-~hmac=fd5809609f104afd82e98c9bd09505ca6324106c63579ab43f7948ad3a1d4cc1
+https://live14p.hotstar.com/hls/live/2123138/inallow-ispl-2026/tam/1540089410/15mindvrm0102d3938de3134b2d92ad7b99e62f1f7e19december2026/master_ap.m3u8?a=ns&hdnea=exp=1797776253~acl=/hls/live/2123138/inallow-ispl-2026/tam/1540089410/15mindvrm0102d3938de3134b2d92ad7b99e62f1f7e19december2026/master_ap*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=1AsKXkkVD8ptDDEBBIclbpehTNYtD7SokaSqrqdOA1OJ-did=dEx0wLK89rIikgyFdURMrWddWgSG8CHYdewoldTrU2J9-cc=in-bl=jhs-sp=HotstarBundle-ctype=sport_live-de=6-pl=androidtv-ap=26.07.16.9-ut=paid-ttl=86400-type=free-~hmac=42e050ebe729e83c4c67a72fc07f66be0733fbbe86806347cdd7aeb3fa3ed926
 
-#EXTINF:-1 tvg-id="3611982113" tvg-name="Ahmedabad Lions vs Srinagar Ke Veer @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/4073/1797592104073-h" group-title="AMAIRA ISPL 2026/27: Ahmedabad Lions vs Srinagar Ke Veer @rtxcric", MARATHI FHD 6Mbps 24H
+#EXTINF:-1 tvg-id="1773938866" tvg-name="Ahmedabad Lions vs Srinagar Ke Veer @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/4073/1797592104073-h" group-title="AMAIRA ISPL 2026/27: Ahmedabad Lions vs Srinagar Ke Veer @rtxcric", MARATHI FHD 6Mbps 24H
 #HS-CID:1540089410
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live15p.hotstar.com/hls/live/2123216/inallow-ispl-2026/mar/1540089410/15mindvrm0102d3938de3134b2d92ad7b99e62f1f7e19december2026/master_ap.m3u8?a=ns&hdnea=exp=1797774880~acl=%2fhls%2flive%2f2123216%2finallow-ispl-2026%2fmar%2f1540089410%2f15mindvrm0102d3938de3134b2d92ad7b99e62f1f7e19december2026%2fmaster_ap*~data=ip%3d1iDO1zu8S5nPk8ByrTC4Xp-userid%3dYTJYfoTqJ5izF2Oi8vFYp7kC4KzNtZAMHku8DIFvtGyH-did%3dD5Uy08N1KiiM1LWpRH32inUHe2HwNtKeygaiQOkst9Lg-cc%3din-bl%3djhs-sp%3dHotstarBundle-ctype%3dsport_live-de%3d7-pl%3dandroidtv-ap%3d26.08.11.6-ut%3dpaid-ttl%3d86400-type%3dfree-~hmac=ffa9976e7aee976959d29af440f8b22704a0870b3ac5751a0b3e0831faa08174
+https://live15p.hotstar.com/hls/live/2123216/inallow-ispl-2026/mar/1540089410/15mindvrm0102d3938de3134b2d92ad7b99e62f1f7e19december2026/master_ap.m3u8?a=ns&hdnea=exp=1797776253~acl=/hls/live/2123216/inallow-ispl-2026/mar/1540089410/15mindvrm0102d3938de3134b2d92ad7b99e62f1f7e19december2026/master_ap*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=1AsKXkkVD8ptDDEBBIclbpehTNYtD7SokaSqrqdOA1OJ-did=dEx0wLK89rIikgyFdURMrWddWgSG8CHYdewoldTrU2J9-cc=in-bl=jhs-sp=HotstarBundle-ctype=sport_live-de=6-pl=androidtv-ap=25.10.07.0-ut=paid-ttl=86400-type=free-~hmac=becad73fc9b1ccccddb3f59967e2c9e1533e2f2c8615d24134849e002d913be3
 
-#EXTINF:-1 tvg-id="8251042926" tvg-name="Ahmedabad Lions vs Srinagar Ke Veer @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/4073/1797592104073-h" group-title="AMAIRA ISPL 2026/27: Ahmedabad Lions vs Srinagar Ke Veer @rtxcric", BHOJPURI FHD 6Mbps 24H
+#EXTINF:-1 tvg-id="4429231657" tvg-name="Ahmedabad Lions vs Srinagar Ke Veer @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/4073/1797592104073-h" group-title="AMAIRA ISPL 2026/27: Ahmedabad Lions vs Srinagar Ke Veer @rtxcric", BHOJPURI FHD 6Mbps 24H
 #HS-CID:1540089410
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live13p.hotstar.com/hls/live/2123084/inallow-ispl-2026/bho/1540089410/15mindvrm0102d3938de3134b2d92ad7b99e62f1f7e19december2026/master_ap.m3u8?a=ns&hdnea=exp=1797774880~acl=%2fhls%2flive%2f2123084%2finallow-ispl-2026%2fbho%2f1540089410%2f15mindvrm0102d3938de3134b2d92ad7b99e62f1f7e19december2026%2fmaster_ap*~data=ip%3d1iDO1zu8S5nPk8ByrTC4Xp-userid%3dYTJYfoTqJ5izF2Oi8vFYp7kC4KzNtZAMHku8DIFvtGyH-did%3dD5Uy08N1KiiM1LWpRH32inUHe2HwNtKeygaiQOkst9Lg-cc%3din-bl%3djhs-sp%3dHotstarBundle-ctype%3dsport_live-de%3d7-pl%3dandroidtv-ap%3d25.12.12.7-ut%3dpaid-ttl%3d86400-type%3dfree-~hmac=fca4e32f0a300ee689d83b02162db8603e3d17128ba0cf861b005da6472e55a1
+https://live13p.hotstar.com/hls/live/2123084/inallow-ispl-2026/bho/1540089410/15mindvrm0102d3938de3134b2d92ad7b99e62f1f7e19december2026/master_ap.m3u8?a=ns&hdnea=exp=1797776254~acl=/hls/live/2123084/inallow-ispl-2026/bho/1540089410/15mindvrm0102d3938de3134b2d92ad7b99e62f1f7e19december2026/master_ap*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=1AsKXkkVD8ptDDEBBIclbpehTNYtD7SokaSqrqdOA1OJ-did=dEx0wLK89rIikgyFdURMrWddWgSG8CHYdewoldTrU2J9-cc=in-bl=jhs-sp=HotstarBundle-ctype=sport_live-de=6-pl=androidtv-ap=26.01.21.4-ut=paid-ttl=86400-type=free-~hmac=0f81b0547715134a697741e17dc7e9f0b19f6c30557f3beb89acde65fb662478
 
-#===== AMAIRA India vs Sri Lanka: 3rd ODI @rtxcric (12 channels) =====
-#EXTINF:-1 tvg-id="6108327717" tvg-name="India vs Sri Lanka: 3rd ODI @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2480/1797592282480-h" group-title="AMAIRA India vs Sri Lanka: 3rd ODI @rtxcric", ENGLISH 4K SDR EXP
+#===== AMAIRA ISPL 2026/27: Falcon Risers Hyderabad vs Majhi Mumbai @rtxcric (4 channels) =====
+#EXTINF:-1 tvg-id="9251962832" tvg-name="Falcon Risers Hyderabad vs Majhi Mumbai @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/110/1797592640110-h" group-title="AMAIRA ISPL 2026/27: Falcon Risers Hyderabad vs Majhi Mumbai @rtxcric", HINDI FHD 6Mbps 24H
+#HS-CID:1540089413
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
+https://live15p.hotstar.com/hls/live/2123198/inallow-ispl-2026/hin/1540089413/15mindvrm02a24344822db6461c88424a56ecea218119december2026/master_ap.m3u8?a=ns&hdnea=exp=1797776278~acl=/hls/live/2123198/inallow-ispl-2026/hin/1540089413/15mindvrm02a24344822db6461c88424a56ecea218119december2026/master_ap*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=jHN8snkvA6ZMiG0tSgGkHyFMk84G4EeKqsxfVnBQHLFX-did=1P9Rw3eu9N18IUixP9m2rGgZfGiVxtxwTw5fe1JNQt54-cc=in-bl=jhs-sp=HotstarBundle-ctype=sport_live-de=6-pl=androidtv-ap=26.12.27.2-ut=paid-ttl=86400-type=free-~hmac=0c20afc061fbdf4d72f864162f203fd1c7bd006ea6e7027760d2ebd635b4d396
+
+#EXTINF:-1 tvg-id="470921881" tvg-name="Falcon Risers Hyderabad vs Majhi Mumbai @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/110/1797592640110-h" group-title="AMAIRA ISPL 2026/27: Falcon Risers Hyderabad vs Majhi Mumbai @rtxcric", TAMIL FHD 6Mbps 24H
+#HS-CID:1540089413
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
+https://live13p.hotstar.com/hls/live/2123042/inallow-ispl-2026/tam/1540089413/15mindvrm02a24344822db6461c88424a56ecea218119december2026/master_ap.m3u8?a=ns&hdnea=exp=1797776278~acl=/hls/live/2123042/inallow-ispl-2026/tam/1540089413/15mindvrm02a24344822db6461c88424a56ecea218119december2026/master_ap*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=jHN8snkvA6ZMiG0tSgGkHyFMk84G4EeKqsxfVnBQHLFX-did=1P9Rw3eu9N18IUixP9m2rGgZfGiVxtxwTw5fe1JNQt54-cc=in-bl=jhs-sp=HotstarBundle-ctype=sport_live-de=6-pl=androidtv-ap=25.09.15.0-ut=paid-ttl=86400-type=free-~hmac=f852c7125aa24f39f44921ccca7105f647d9b8768b1fc256ee9a9cb39b6f9e62
+
+#EXTINF:-1 tvg-id="1271297701" tvg-name="Falcon Risers Hyderabad vs Majhi Mumbai @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/110/1797592640110-h" group-title="AMAIRA ISPL 2026/27: Falcon Risers Hyderabad vs Majhi Mumbai @rtxcric", MARATHI FHD 6Mbps 24H
+#HS-CID:1540089413
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
+https://live13p.hotstar.com/hls/live/2123066/inallow-ispl-2026/mar/1540089413/15mindvrm02a24344822db6461c88424a56ecea218119december2026/master_ap.m3u8?a=ns&hdnea=exp=1797776277~acl=/hls/live/2123066/inallow-ispl-2026/mar/1540089413/15mindvrm02a24344822db6461c88424a56ecea218119december2026/master_ap*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=jHN8snkvA6ZMiG0tSgGkHyFMk84G4EeKqsxfVnBQHLFX-did=1P9Rw3eu9N18IUixP9m2rGgZfGiVxtxwTw5fe1JNQt54-cc=in-bl=jhs-sp=HotstarBundle-ctype=sport_live-de=6-pl=androidtv-ap=26.05.21.3-ut=paid-ttl=86400-type=free-~hmac=4e2ca320dcbebc88c943c1e04f59144973408a5ba9b59cc656210ffdecc5acd4
+
+#EXTINF:-1 tvg-id="8493934119" tvg-name="Falcon Risers Hyderabad vs Majhi Mumbai @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/110/1797592640110-h" group-title="AMAIRA ISPL 2026/27: Falcon Risers Hyderabad vs Majhi Mumbai @rtxcric", BHOJPURI FHD 6Mbps 24H
+#HS-CID:1540089413
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
+https://live15p.hotstar.com/hls/live/2123184/inallow-ispl-2026/bho/1540089413/15mindvrm02a24344822db6461c88424a56ecea218119december2026/master_ap.m3u8?a=ns&hdnea=exp=1797776278~acl=/hls/live/2123184/inallow-ispl-2026/bho/1540089413/15mindvrm02a24344822db6461c88424a56ecea218119december2026/master_ap*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=jHN8snkvA6ZMiG0tSgGkHyFMk84G4EeKqsxfVnBQHLFX-did=1P9Rw3eu9N18IUixP9m2rGgZfGiVxtxwTw5fe1JNQt54-cc=in-bl=jhs-sp=HotstarBundle-ctype=sport_live-de=6-pl=androidtv-ap=24.05.21.1-ut=paid-ttl=86400-type=free-~hmac=779cf52a38448e952bf93e70ded84f009ac8929340d79a69a9060c288e843372
+
+#===== AMAIRA India vs Sri Lanka: 3rd ODI @rtxcric (8 channels) =====
+#EXTINF:-1 tvg-id="7081047330" tvg-name="India vs Sri Lanka: 3rd ODI @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2480/1797592282480-h" group-title="AMAIRA India vs Sri Lanka: 3rd ODI @rtxcric", ENGLISH 4K 30M
 #HS-CID:1540089743
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live11p.hotstar.com/cmaf/live/2024345/inallow-indvssl-2026/eng/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a.m3u8?a=ns&hdnea=exp=1797688360~acl=%2fcmaf%2flive%2f2024345%2finallow-indvssl-2026%2feng%2f1540089743%2f15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026%2fmaster_a%2a~data=ip%3d1iDO1zu8S5nPk8ByrTC4Xp-userid%3de0HpfQhxL30MocSKSUPKk9mZpUFIlZcghUdBjgYWC36J-did%3du0VucvRy0M6RZ6TGjl2XqXy8GxuOCmTIFOcnKMOcnWsS-cc%3din-bl%3djhs-sp%3dHotstarPremiumSmp-ctype%3dsport_live-de%3d5-pl%3dandroidtv-ap%3d26.12.07.0-ut%3dpaid-ttl%3d1800-type%3dpaid-~hmac=f5c3f734b438545d0020fd7d1271aab4165f24b3a44873304dfd6aefabcd049a
+https://live11p.hotstar.com/cmaf/live/2024345/inallow-indvssl-2026/eng/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a_stereo.m3u8?a=ns&hdnea=exp=1797693300~acl=/cmaf/live/2024345/inallow-indvssl-2026/eng/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=e0HpfQhxL30MocSKSUPKk9mZpUFIlZcghUdBjgYWC36J-did=u0VucvRy0M6RZ6TGjl2XqXy8GxuOCmTIFOcnKMOcnWsS-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=25.08.13.6-ut=paid-ttl=1800-type=paid-raf=1797692100-~hmac=683ea2997d5056a91607d7ebfddddbea12ed2b8cbfac50d25b4879105fec52fd
 
-#EXTINF:-1 tvg-id="8137091011" tvg-name="India vs Sri Lanka: 3rd ODI @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2480/1797592282480-h" group-title="AMAIRA India vs Sri Lanka: 3rd ODI @rtxcric", ENGLISH 4K HDR EXP
+#EXTINF:-1 tvg-id="5274879518" tvg-name="India vs Sri Lanka: 3rd ODI @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2480/1797592282480-h" group-title="AMAIRA India vs Sri Lanka: 3rd ODI @rtxcric", HINDI FHD 30M
 #HS-CID:1540089743
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live11p.hotstar.com/cmaf/live/2108386/inallow-indvssl-2026/eng/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089743&language=english&layer=master&media_codec=codec%3Dh265%3Adr%3Dhdr10&playback_host=live11p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728161&hdnea=exp=1797688358~acl=%2fcmaf%2flive%2f2108386%2finallow-indvssl-2026%2feng%2f1540089743%2f15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026%2fmaster_a%2a~data=ip%3d1iDO1zu8S5nPk8ByrTC4Xp-userid%3de0HpfQhxL30MocSKSUPKk9mZpUFIlZcghUdBjgYWC36J-did%3du0VucvRy0M6RZ6TGjl2XqXy8GxuOCmTIFOcnKMOcnWsS-cc%3din-bl%3djhs-sp%3dHotstarPremiumSmp-ctype%3dsport_live-de%3d5-pl%3dandroidtv-ap%3d26.12.07.0-ut%3dpaid-ttl%3d1800-type%3dpaid-~hmac=962574d9959dbea23bac79d52747ec4d69ac4f754cb2903ef61e8f141670ed76
+https://live12p.hotstar.com/cmaf/live/2024713/inallow-indvssl-2026/hin/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_ap_stereo.m3u8?a=ns&hdnea=exp=1797693300~acl=/cmaf/live/2024713/inallow-indvssl-2026/hin/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_ap*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=H4UM0gLJL8xV2Rc2SGN4u7SGSHOzVyMZlgxHFJy7nDr5-did=yaVwF70TNEvFkgVHdlACi2gKoz1iwi3hkUlkHQVoBS5S-cc=in-bl=jhs-sp=HotstarSuper-ctype=sport_live-de=3-pl=androidtv-ap=26.10.21.5-ut=paid-ttl=1800-type=paid-raf=1797692100-~hmac=d99fb149463fa37d7a50094517dd8f8050173fe4f01fe33e068a8f56db3ca946
 
-#EXTINF:-1 tvg-id="7808091858" tvg-name="India vs Sri Lanka: 3rd ODI @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2480/1797592282480-h" group-title="AMAIRA India vs Sri Lanka: 3rd ODI @rtxcric", ENGLISH 4K DV EXP
+#EXTINF:-1 tvg-id="8231550153" tvg-name="India vs Sri Lanka: 3rd ODI @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2480/1797592282480-h" group-title="AMAIRA India vs Sri Lanka: 3rd ODI @rtxcric", TAMIL 4K 30M
 #HS-CID:1540089743
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live11p.hotstar.com/cmaf/live/2024344/inallow-indvssl-2026/eng/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a.m3u8?a=ns&hdnea=exp=1797688354~acl=%2fcmaf%2flive%2f2024344%2finallow-indvssl-2026%2feng%2f1540089743%2f15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026%2fmaster_a%2a~data=ip%3d1iDO1zu8S5nPk8ByrTC4Xp-userid%3de0HpfQhxL30MocSKSUPKk9mZpUFIlZcghUdBjgYWC36J-did%3du0VucvRy0M6RZ6TGjl2XqXy8GxuOCmTIFOcnKMOcnWsS-cc%3din-bl%3djhs-sp%3dHotstarPremiumSmp-ctype%3dsport_live-de%3d5-pl%3dandroidtv-ap%3d26.12.07.0-ut%3dpaid-ttl%3d1800-type%3dpaid-~hmac=bbb6807dd17253e58e38493cbd172a520ca90c0e046cde6b54fd83231c8cbb40
+https://live13p.hotstar.com/cmaf/live/2024712/inallow-indvssl-2026/tam/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a.m3u8?a=ns&hdnea=exp=1797693300~acl=/cmaf/live/2024712/inallow-indvssl-2026/tam/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=e0HpfQhxL30MocSKSUPKk9mZpUFIlZcghUdBjgYWC36J-did=u0VucvRy0M6RZ6TGjl2XqXy8GxuOCmTIFOcnKMOcnWsS-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.01.05.8-ut=paid-ttl=1800-type=paid-raf=1797692100-~hmac=a995509fcf8437186a684d98a00c05b6f23dcc346dc80182d8cfc9f6d2e24d58
 
-#EXTINF:-1 tvg-id="7907581" tvg-name="India vs Sri Lanka: 3rd ODI @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2480/1797592282480-h" group-title="AMAIRA India vs Sri Lanka: 3rd ODI @rtxcric", HINDI 4K SDR EXP
+#EXTINF:-1 tvg-id="8066864886" tvg-name="India vs Sri Lanka: 3rd ODI @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2480/1797592282480-h" group-title="AMAIRA India vs Sri Lanka: 3rd ODI @rtxcric", TELUGU 4K SDR [liveXXp] 30M
 #HS-CID:1540089743
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live12p.hotstar.com/cmaf/live/2108404/inallow-indvssl-2026/hin/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089743&language=hindi&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live12p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728161&hdnea=exp=1797688354~acl=%2fcmaf%2flive%2f2108404%2finallow-indvssl-2026%2fhin%2f1540089743%2f15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026%2fmaster_a%2a~data=ip%3d1iDO1zu8S5nPk8ByrTC4Xp-userid%3de0HpfQhxL30MocSKSUPKk9mZpUFIlZcghUdBjgYWC36J-did%3du0VucvRy0M6RZ6TGjl2XqXy8GxuOCmTIFOcnKMOcnWsS-cc%3din-bl%3djhs-sp%3dHotstarPremiumSmp-ctype%3dsport_live-de%3d5-pl%3dandroidtv-ap%3d26.12.07.0-ut%3dpaid-ttl%3d1800-type%3dpaid-~hmac=5312fa27a08c27666656da764c046b53f8acc4420f040ab6647d8400102b3954
+https://live14p.hotstar.com/cmaf/live/2024716/inallow-indvssl-2026/tel/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089743&language=telugu&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live14p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728161&hdnea=exp=1797693300~acl=/cmaf/live/2024716/inallow-indvssl-2026/tel/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=29wZejPSC9k9lo5H6AY9gkg92ZSI9Vy8HH06ab6I1C3T-did=Cm1kJGhRYHmeHipJK4OZvrluCnoA0RvZ4P8tkIkkcGGl-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=6-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1797692100-~hmac=cd482ed2a1847bd36daea2f142a80b5e3bc4829e193a243936efd51217bbb309
 
-#EXTINF:-1 tvg-id="7151675937" tvg-name="India vs Sri Lanka: 3rd ODI @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2480/1797592282480-h" group-title="AMAIRA India vs Sri Lanka: 3rd ODI @rtxcric", HINDI 4K HDR EXP
+#EXTINF:-1 tvg-id="8505337915" tvg-name="India vs Sri Lanka: 3rd ODI @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2480/1797592282480-h" group-title="AMAIRA India vs Sri Lanka: 3rd ODI @rtxcric", KANNADA 4K SDR [liveXXp] 30M
 #HS-CID:1540089743
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live12p.hotstar.com/cmaf/live/2024711/inallow-indvssl-2026/hin/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a.m3u8?a=ns&hdnea=exp=1797688364~acl=%2fcmaf%2flive%2f2024711%2finallow-indvssl-2026%2fhin%2f1540089743%2f15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026%2fmaster_a%2a~data=ip%3d1iDO1zu8S5nPk8ByrTC4Xp-userid%3de0HpfQhxL30MocSKSUPKk9mZpUFIlZcghUdBjgYWC36J-did%3du0VucvRy0M6RZ6TGjl2XqXy8GxuOCmTIFOcnKMOcnWsS-cc%3din-bl%3djhs-sp%3dHotstarPremiumSmp-ctype%3dsport_live-de%3d5-pl%3dandroidtv-ap%3d26.12.07.0-ut%3dpaid-ttl%3d1800-type%3dpaid-~hmac=f8f8ec66a4377316e441ac7fa5800b6594b2bec5115048dbeba0da051147df18
+https://live15p.hotstar.com/cmaf/live/2024718/inallow-indvssl-2026/kan/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089743&language=kannada&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live15p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728161&hdnea=exp=1797693300~acl=/cmaf/live/2024718/inallow-indvssl-2026/kan/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=29wZejPSC9k9lo5H6AY9gkg92ZSI9Vy8HH06ab6I1C3T-did=Cm1kJGhRYHmeHipJK4OZvrluCnoA0RvZ4P8tkIkkcGGl-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=6-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1797692100-~hmac=09202833b053e7d1310a1ffa925e14fdafeab3cf24bcca854bfd6709381682c2
 
-#EXTINF:-1 tvg-id="8052425666" tvg-name="India vs Sri Lanka: 3rd ODI @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2480/1797592282480-h" group-title="AMAIRA India vs Sri Lanka: 3rd ODI @rtxcric", HINDI 4K DV EXP
+#EXTINF:-1 tvg-id="6107997242" tvg-name="India vs Sri Lanka: 3rd ODI @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2480/1797592282480-h" group-title="AMAIRA India vs Sri Lanka: 3rd ODI @rtxcric", BENGALI 4K SDR [liveXXp] 30M
 #HS-CID:1540089743
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live12p.hotstar.com/cmaf/live/2024714/inallow-indvssl-2026/hin/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a.m3u8?a=ns&hdnea=exp=1797688358~acl=%2fcmaf%2flive%2f2024714%2finallow-indvssl-2026%2fhin%2f1540089743%2f15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026%2fmaster_a%2a~data=ip%3d1iDO1zu8S5nPk8ByrTC4Xp-userid%3de0HpfQhxL30MocSKSUPKk9mZpUFIlZcghUdBjgYWC36J-did%3du0VucvRy0M6RZ6TGjl2XqXy8GxuOCmTIFOcnKMOcnWsS-cc%3din-bl%3djhs-sp%3dHotstarPremiumSmp-ctype%3dsport_live-de%3d5-pl%3dandroidtv-ap%3d26.12.07.0-ut%3dpaid-ttl%3d1800-type%3dpaid-~hmac=bad226832e63bdcf02a34161620d009fcea4b3c2c4169d03d1762e312fddc60d
+https://live13p.hotstar.com/cmaf/live/2024715/inallow-indvssl-2026/ben/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089743&language=bengali&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live13p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728161&hdnea=exp=1797693300~acl=/cmaf/live/2024715/inallow-indvssl-2026/ben/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=29wZejPSC9k9lo5H6AY9gkg92ZSI9Vy8HH06ab6I1C3T-did=Cm1kJGhRYHmeHipJK4OZvrluCnoA0RvZ4P8tkIkkcGGl-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=6-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1797692100-~hmac=145b36c5904a18d5904c31bd6c005ae605bd39529b8439376df20597ff67ad91
 
-#EXTINF:-1 tvg-id="9366240382" tvg-name="India vs Sri Lanka: 3rd ODI @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2480/1797592282480-h" group-title="AMAIRA India vs Sri Lanka: 3rd ODI @rtxcric", TAMIL 4K SDR <10M
+#EXTINF:-1 tvg-id="9146491850" tvg-name="India vs Sri Lanka: 3rd ODI @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2480/1797592282480-h" group-title="AMAIRA India vs Sri Lanka: 3rd ODI @rtxcric", BHOJPURI 4K SDR [liveXXp] 30M
 #HS-CID:1540089743
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live13p.hotstar.com/cmaf/live/2024712/inallow-indvssl-2026/tam/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089743&language=tamil&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live13p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728161&hdnea=exp=1797690281~acl=/cmaf/live/2024712/inallow-indvssl-2026/tam/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=e0HpfQhxL30MocSKSUPKk9mZpUFIlZcghUdBjgYWC36J-did=u0VucvRy0M6RZ6TGjl2XqXy8GxuOCmTIFOcnKMOcnWsS-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1797689081-~hmac=74bd4c7f35887c0ec2cde93b8a482cd7136a16608b31415dd043a78b96e83af6
+https://live14p.hotstar.com/cmaf/live/2117794/inallow-indvssl-2026/bho/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a.m3u8?a=ns&hdnea=exp=1797693300~acl=/cmaf/live/2117794/inallow-indvssl-2026/bho/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=29wZejPSC9k9lo5H6AY9gkg92ZSI9Vy8HH06ab6I1C3T-did=Cm1kJGhRYHmeHipJK4OZvrluCnoA0RvZ4P8tkIkkcGGl-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=6-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1797692100-~hmac=f18793917f25ff25be08b81c707b0bdfd133869d3965ed5fae251ee5e306d485
 
-#EXTINF:-1 tvg-id="8824096003" tvg-name="India vs Sri Lanka: 3rd ODI @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2480/1797592282480-h" group-title="AMAIRA India vs Sri Lanka: 3rd ODI @rtxcric", TELUGU 4K SDR EXP
+#EXTINF:-1 tvg-id="6444800876" tvg-name="India vs Sri Lanka: 3rd ODI @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2480/1797592282480-h" group-title="AMAIRA India vs Sri Lanka: 3rd ODI @rtxcric", HARYANVI 4K SDR [liveXXp] 30M
 #HS-CID:1540089743
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live14p.hotstar.com/cmaf/live/2024716/inallow-indvssl-2026/tel/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089743&language=telugu&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live14p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728161&hdnea=exp=1797688460~acl=%2fcmaf%2flive%2f2024716%2finallow-indvssl-2026%2ftel%2f1540089743%2f15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026%2fmaster_a%2a~data=ip%3dlwH1IafE4IJTTAaE0VxEIM-userid%3de0HpfQhxL30MocSKSUPKk9mZpUFIlZcghUdBjgYWC36J-did%3du0VucvRy0M6RZ6TGjl2XqXy8GxuOCmTIFOcnKMOcnWsS-cc%3din-bl%3djhs-sp%3dHotstarPremiumSmp-ctype%3dsport_live-de%3d5-pl%3dandroidtv-ap%3d26.12.07.0-ut%3dpaid-ttl%3d1800-type%3dpaid-~hmac=9d8b98118d525f88614febf46b7951919ec721c552459aa651965b8c614072ce
-
-#EXTINF:-1 tvg-id="4159525656" tvg-name="India vs Sri Lanka: 3rd ODI @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2480/1797592282480-h" group-title="AMAIRA India vs Sri Lanka: 3rd ODI @rtxcric", KANNADA 4K SDR <10M
-#HS-CID:1540089743
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live15p.hotstar.com/cmaf/live/2024718/inallow-indvssl-2026/kan/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a.m3u8?a=ns&hdnea=exp=1797690281~acl=/cmaf/live/2024718/inallow-indvssl-2026/kan/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=e0HpfQhxL30MocSKSUPKk9mZpUFIlZcghUdBjgYWC36J-did=u0VucvRy0M6RZ6TGjl2XqXy8GxuOCmTIFOcnKMOcnWsS-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1797689081-~hmac=37aad49b20373220cbd3ae4986eb6f70d11966af48a259412b5df57c4102eefc
-
-#EXTINF:-1 tvg-id="7137789926" tvg-name="India vs Sri Lanka: 3rd ODI @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2480/1797592282480-h" group-title="AMAIRA India vs Sri Lanka: 3rd ODI @rtxcric", BENGALI 4K SDR <10M
-#HS-CID:1540089743
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live13p.hotstar.com/cmaf/live/2024715/inallow-indvssl-2026/ben/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089743&language=bengali&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live13p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728161&hdnea=exp=1797690281~acl=/cmaf/live/2024715/inallow-indvssl-2026/ben/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=e0HpfQhxL30MocSKSUPKk9mZpUFIlZcghUdBjgYWC36J-did=u0VucvRy0M6RZ6TGjl2XqXy8GxuOCmTIFOcnKMOcnWsS-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1797689081-~hmac=a7c8c9d98777af600c8ea0035eebd2bdc937f1ae248372ebc78e9c48e74ca9c1
-
-#EXTINF:-1 tvg-id="3986085755" tvg-name="India vs Sri Lanka: 3rd ODI @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2480/1797592282480-h" group-title="AMAIRA India vs Sri Lanka: 3rd ODI @rtxcric", HARYANVI 4K SDR <10M
-#HS-CID:1540089743
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live14p.hotstar.com/cmaf/live/2024717/inallow-indvssl-2026/har/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a.m3u8?a=ns&hdnea=exp=1797690281~acl=/cmaf/live/2024717/inallow-indvssl-2026/har/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=e0HpfQhxL30MocSKSUPKk9mZpUFIlZcghUdBjgYWC36J-did=u0VucvRy0M6RZ6TGjl2XqXy8GxuOCmTIFOcnKMOcnWsS-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-magic-raf=1797688781-~hmac=696a9c6e6bc041f8529421d74a387b46c96c547f9ab057a79cfec90380dd5df6
-
-#EXTINF:-1 tvg-id="9315240875" tvg-name="India vs Sri Lanka: 3rd ODI @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2480/1797592282480-h" group-title="AMAIRA India vs Sri Lanka: 3rd ODI @rtxcric", BHOJPURI 4K SDR EXP
-#HS-CID:1540089743
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live14p.hotstar.com/cmaf/live/2117794/inallow-indvssl-2026/bho/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a.m3u8?a=ns&hdnea=exp=1797688474~acl=%2fcmaf%2flive%2f2117794%2finallow-indvssl-2026%2fbho%2f1540089743%2f15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026%2fmaster_a%2a~data=ip%3dlwH1IafE4IJTTAaE0VxEIM-userid%3de0HpfQhxL30MocSKSUPKk9mZpUFIlZcghUdBjgYWC36J-did%3du0VucvRy0M6RZ6TGjl2XqXy8GxuOCmTIFOcnKMOcnWsS-cc%3din-bl%3djhs-sp%3dHotstarPremiumSmp-ctype%3dsport_live-de%3d5-pl%3dandroidtv-ap%3d26.12.07.0-ut%3dpaid-ttl%3d1800-type%3dpaid-~hmac=f8a060fc08f3aabbe8106869dac4a04127371e03905fc4cc7ba3a9181fb92f02
-# Playlist Name  : primevideo
-# Developer      : MD ANAMUL HOQUE
-# Telegram       : https://t.me/ireentv
-# Website        : https://anamul.pages.dev
-# Channels Amount: 8
-# Live Count     : 8
-# Last Update    : 08:16 PM 19-12-2026 BST
+https://live14p.hotstar.com/cmaf/live/2024717/inallow-indvssl-2026/har/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a.m3u8?a=ns&hdnea=exp=1797693300~acl=/cmaf/live/2024717/inallow-indvssl-2026/har/1540089743/15mindvrm0118291a9c51f546b794c6d40ca241c46419december2026/master_a*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=29wZejPSC9k9lo5H6AY9gkg92ZSI9Vy8HH06ab6I1C3T-did=Cm1kJGhRYHmeHipJK4OZvrluCnoA0RvZ4P8tkIkkcGGl-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=6-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1797692100-~hmac=e3786c744b356589dc02b21f196aa1c0916acfc4085f45b004c1250ffb8fcc68
 
 #===== AMAIRA LIVE SHOW BB @rtxcric (4 channels) =====
-#EXTINF:-1 tvg-id="7301095330" tvg-name="BBS20: 24 HRS Channel [Deferred] @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2305/1788708712305-h" group-title="AMAIRA LIVE SHOW BB @rtxcric", HINDI FHD 15M
+#EXTINF:-1 tvg-id="1657739914" tvg-name="BBS20: 24 HRS Channel [Deferred] @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2305/1788708712305-h" group-title="AMAIRA LIVE SHOW BB @rtxcric", HINDI FHD 4.8Mbps 30M
 #HS-CID:1271698275
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live12mp.hotstar.com/out/v1/hin/1540082116_hindi_10265c69/incagbsgallow-biggboss-hin-2026_hls_unencrypted/master-ap.m3u8?a=ns&hdnea=exp=1797690280~acl=/out/v1/hin/1540082116_hindi_10265c69/incagbsgallow-biggboss-hin-2026_hls_unencrypted/**~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=0hplyWjs9CwDBSyFhqzcIX4bPZmpJEEu7KwsdvA186D3-did=SLQom6JLDr5O9Yn7Iq1Big4nVsNLavRUorE9YwufNdsJ-cc=in-bl=jhs-ctype=show_live-de=1-pl=androidtv-ap=26.01.06.8-ut=free-fpassv2-ttl=1800-type=paid-raf=1797689080-rd=7200-ad=7200-ce=1797688480-~hmac=d17e1c67463b42bd5674585f9c1c95fcc4791ff37387093261bbbf450d6fa542
+https://live12mp.hotstar.com/out/v1/hin/1540082116_hindi_51490118/incagbsgallow-biggboss-hin-2026_hls_unencrypted/master-ap.m3u8?a=ns&hdnea=exp=1797693300~acl=/out/v1/hin/1540082116_hindi_51490118/incagbsgallow-biggboss-hin-2026_hls_unencrypted/**~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=ProvK9R8fLLOcdW0qebiTmtiOyMs0PZpyuYkIVNWdNDQ-did=OIbzkLvgQ6VpjT4n0ckAU7HkAFwGIT3dY9O9gjYOaGQS-cc=in-bl=jhs-sp=HotstarBundle-ctype=show_live-de=6-pl=androidtv-ap=26.05.26.8-ut=paid-ttl=1800-type=paid-raf=1797692100-~hmac=288df902685be170884328a54fa54230806522274c6e86ea0795f340c9e7df73
 
-#EXTINF:-1 tvg-id="5301432110" tvg-name="BBS10: 24X7 Stream [Deferred] @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/804/1789157990804-h" group-title="AMAIRA LIVE SHOW BB @rtxcric", TAMIL FHD 15M
+#EXTINF:-1 tvg-id="5591686567" tvg-name="BBS10: 24X7 Stream [Deferred] @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/804/1789157990804-h" group-title="AMAIRA LIVE SHOW BB @rtxcric", TAMIL FHD 4.8Mbps 30M
 #HS-CID:1271698289
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live13mp.hotstar.com/out/v1/tam/1540082119_tamil_0061275a/incagbsgallow-biggboss-tam-2026_hls_unencrypted/master-ap.m3u8?a=ns&hdnea=exp=1797690280~acl=/out/v1/tam/1540082119_tamil_0061275a/incagbsgallow-biggboss-tam-2026_hls_unencrypted/**~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=e0HpfQhxL30MocSKSUPKk9mZpUFIlZcghUdBjgYWC36J-did=u0VucvRy0M6RZ6TGjl2XqXy8GxuOCmTIFOcnKMOcnWsS-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=show_live-de=5-pl=androidtv-ap=25.02.04.4-ut=paid-ttl=1800-type=paid-raf=1797689080-~hmac=41eaa21a95888494c7870ea6aa978bb3a76e37f7a28b51e2e33f84c2e14deea5
+https://live13mp.hotstar.com/out/v1/tam/1540082119_tamil_d734e26f/incagbsgallow-biggboss-tam-2026_hls_unencrypted/master-ap.m3u8?a=ns&hdnea=exp=1797693300~acl=/out/v1/tam/1540082119_tamil_d734e26f/incagbsgallow-biggboss-tam-2026_hls_unencrypted/**~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=B1hmePPRWZdlX8nPAfhUwM7xEbLL8DpRb5I1L4jexHn2-did=2DuBjp6VeTDcz1zReb3x8DtMrgUcn3qUDZlVincxk0hX-cc=in-bl=jhs-sp=HotstarBundle-ctype=show_live-de=7-pl=androidtv-ap=25.05.13.9-ut=paid-ttl=1800-type=paid-raf=1797692100-~hmac=8a4e247833d10c590c6b60cbdcc4364ae6bc7d4ab75f3cf67c01b0280a547023
 
-#EXTINF:-1 tvg-id="8283029194" tvg-name="BBS10: 24X7 Stream [Deferred] @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/6862/1794426446862-h" group-title="AMAIRA LIVE SHOW BB @rtxcric", TELUGU FHD 15M
+#EXTINF:-1 tvg-id="546505902" tvg-name="BBS10: 24X7 Stream [Deferred] @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/6862/1794426446862-h" group-title="AMAIRA LIVE SHOW BB @rtxcric", TELUGU FHD 4.8Mbps 30M
 #HS-CID:1271698292
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live13mp.hotstar.com/out/v1/tel/1540082122_telugu_2218ad5b/incagbsgallow-biggboss-tel-2026_hls_unencrypted/master-ap.m3u8?a=ns&hdnea=exp=1797690280~acl=/out/v1/tel/1540082122_telugu_2218ad5b/incagbsgallow-biggboss-tel-2026_hls_unencrypted/**~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=e0HpfQhxL30MocSKSUPKk9mZpUFIlZcghUdBjgYWC36J-did=u0VucvRy0M6RZ6TGjl2XqXy8GxuOCmTIFOcnKMOcnWsS-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=show_live-de=5-pl=androidtv-ap=24.02.18.1-ut=paid-ttl=1800-type=paid-raf=1797689080-~hmac=f0ed4bb7c52d30cf7b02cdbe1758ed18b9c96848fa7bcdf26d15d9c697093b08
+https://live13mp.hotstar.com/out/v1/tel/1540082122_telugu_c0c039de/incagbsgallow-biggboss-tel-2026_hls_unencrypted/master-ap.m3u8?a=ns&hdnea=exp=1797693300~acl=/out/v1/tel/1540082122_telugu_c0c039de/incagbsgallow-biggboss-tel-2026_hls_unencrypted/**~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=uqXAnB3Y3k4LRQcKQOLZ4my8B4c3xsx5psb7lqouqMii-did=UT1OppNgCmBvQy0UQKt6MWaysngjVD8imX1v6xjnIXge-cc=in-bl=jhs-sp=HotstarBundle-ctype=show_live-de=6-pl=androidtv-ap=25.11.20.3-ut=paid-ttl=1800-type=paid-raf=1797692100-~hmac=9f5ccda29cbf3903bc205a6b867d78d1f97b3434458bf6a00f29bc925dd0c1f8
 
-#EXTINF:-1 tvg-id="6572513269" tvg-name="BBS13: 24X7 Stream [Deferred] @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/5282/1788795265282-h" group-title="AMAIRA LIVE SHOW BB @rtxcric", KANNADA FHD 4.8Mbps 15M
+#EXTINF:-1 tvg-id="1434717943" tvg-name="BBS13: 24X7 Stream [Deferred] @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/5282/1788795265282-h" group-title="AMAIRA LIVE SHOW BB @rtxcric", KANNADA FHD 4.8Mbps 30M
 #HS-CID:1271698294
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live13mp.hotstar.com/out/v1/kan/1540082125_kannada_eaa18dac/incagbsgallow-biggboss-kan-2026_hls_unencrypted/master-ap.m3u8?a=ns&hdnea=exp=1797690280~acl=/out/v1/kan/1540082125_kannada_eaa18dac/incagbsgallow-biggboss-kan-2026_hls_unencrypted/**~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=M4TMgRxIKcIAon0zV89rFXK5Uk3ps5ui97RaZlvrzUun-did=xZSWU365S90mdjvWctjKGRcrgtFIy81lKSr7akXjtXJG-cc=in-bl=jhs-sp=HotstarBundle-ctype=show_live-de=6-pl=androidtv-ap=24.04.21.7-ut=paid-ttl=1800-type=paid-raf=1797689080-~hmac=2d7ebf9a80c79b264725c3888e5aee220d04c74440049fc27c949d4a55ead754
+https://live13mp.hotstar.com/out/v1/kan/1540082125_kannada_eaa18dac/incagbsgallow-biggboss-kan-2026_hls_unencrypted/master-ap.m3u8?a=ns&hdnea=exp=1797693300~acl=/out/v1/kan/1540082125_kannada_eaa18dac/incagbsgallow-biggboss-kan-2026_hls_unencrypted/**~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=eNKjvzu2SFqjfn7SBuf32YfNqjzZNACALwIkB7HzaDb7-did=nujaeMA803Ipxrs5TOjVwpNywpr3UknSadRZxbLJLQcn-cc=in-bl=jhs-sp=HotstarBundle-ctype=show_live-de=7-pl=androidtv-ap=24.07.20.3-ut=paid-ttl=1800-type=paid-raf=1797692100-~hmac=39fd66576ea3513bb40bafff27e6f8de89f6e16cdf449fb8b9e3675fe7ee45e0
 
 #===== AMAIRA Others (3 channels) =====
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="AMAIRA Others", GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF FHD
@@ -10410,120 +10413,118 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="AMAIRA Others", GOLF EVENTOS vs GOLF EVENTOS - SD SERVER
 http://193.47.62.59/hls/UUUU.m3u8
 
-#===== AMAIRA Premier: Brentford vs Newcastle @rtxcric (2 channels) =====
-#EXTINF:-1 tvg-id="6378415121" tvg-name="Brentford vs Newcastle @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/684/1797590500684-h" group-title="AMAIRA Premier: Brentford vs Newcastle @rtxcric", ENGLISH 4K 15Mbps 24H
-#HS-CID:1540089792
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d4655762d47a4f2c8bce7b6c3ca60000:a23fc78efe7b44ffb4e6f2bf216e85aa
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#===== AMAIRA Premier: Bournemouth vs Coventry @rtxcric (1 channels) =====
+#EXTINF:-1 tvg-id="4155878821" tvg-name="Bournemouth vs Coventry @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/3311/1797591693311-h" group-title="AMAIRA Premier: Bournemouth vs Coventry @rtxcric", ENGLISH 4K SDR [liveXXp] 30M
+#HS-CID:1540089795
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-cookie=hdntl=exp=1797743934~acl=%2f*~id=5d56780d7b8fa296203c9b074b88826a~data=hdntl~hmac=24dd114d872dcf3c426a7ab4cb3bf47ce5e79ae510116be25731ac3ca3367d04
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","Cookie":"hdntl=exp=1797743934~acl=%2f*~id=5d56780d7b8fa296203c9b074b88826a~data=hdntl~hmac=24dd114d872dcf3c426a7ab4cb3bf47ce5e79ae510116be25731ac3ca3367d04"}
-https://live09p.hotstar.com/mp1/inallow-epl-2026-27-1540089792/f5e53403312f4638ba648e46a4309eb4/index.mpd?|cookie=hdntl=exp=1797743934~acl=%2f*~id=5d56780d7b8fa296203c9b074b88826a~data=hdntl~hmac=24dd114d872dcf3c426a7ab4cb3bf47ce5e79ae510116be25731ac3ca3367d04&referer=https://www.hotstar.com/&origin=https://www.hotstar.com&user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)&drmScheme=clearkey&drmLicense=d4655762d47a4f2c8bce7b6c3ca60000:a23fc78efe7b44ffb4e6f2bf216e85aa
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
+https://live09p.hotstar.com/mp2/inallow-epl-2026-27-1540089795/0f653b1726bf4b5faed61cd5cea4ab0e/qo9tdh/index.m3u8?hdnea=exp=1797693302~acl=/*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=Pqmu5c5fO0yetZvcLcc2UNpMnKqaWYAiPJzR7vXFSba2-did=gst5dVoRufigLs9BJrPj4YdbTtxT02r7vKiuQ2D7vXiC-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=6-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1797692102-~hmac=bac3ccd4a10256d0e53cd24e84414c99d58733602eb1abc4a7f453e6c7fe3364
 
-#EXTINF:-1 tvg-id="3864809490" tvg-name="Brentford vs Newcastle @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/684/1797590500684-h" group-title="AMAIRA Premier: Brentford vs Newcastle @rtxcric", ENGLISH FHD 4Mbps 24H
+#===== AMAIRA Premier: Brentford vs Newcastle @rtxcric (2 channels) =====
+#EXTINF:-1 tvg-id="7572801806" tvg-name="Brentford vs Newcastle @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/684/1797590500684-h" group-title="AMAIRA Premier: Brentford vs Newcastle @rtxcric", ENGLISH 4K SDR [liveXXp] 30M
 #HS-CID:1540089792
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d4655762d47a4f2c8bce7b6c3ca60000:a23fc78efe7b44ffb4e6f2bf216e85aa
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-cookie=hdntl=exp=1797743934~acl=%2f*~id=5d56780d7b8fa296203c9b074b88826a~data=hdntl~hmac=24dd114d872dcf3c426a7ab4cb3bf47ce5e79ae510116be25731ac3ca3367d04
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","Cookie":"hdntl=exp=1797743934~acl=%2f*~id=5d56780d7b8fa296203c9b074b88826a~data=hdntl~hmac=24dd114d872dcf3c426a7ab4cb3bf47ce5e79ae510116be25731ac3ca3367d04"}
-https://live09p.hotstar.com/mp2/inallow-epl-2026-27-1540089792/8b41a3752fc5450aa8d2fabb6a95d50d/index.mpd?aws.manifestfilter=video_height:0-1080|cookie=hdntl=exp=1797743934~acl=%2f*~id=5d56780d7b8fa296203c9b074b88826a~data=hdntl~hmac=24dd114d872dcf3c426a7ab4cb3bf47ce5e79ae510116be25731ac3ca3367d04&referer=https://www.hotstar.com/&origin=https://www.hotstar.com&user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)&drmScheme=clearkey&drmLicense=d4655762d47a4f2c8bce7b6c3ca60000:a23fc78efe7b44ffb4e6f2bf216e85aa
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
+https://live11mp.hotstar.com/out/v1/eng/1540089792_english4kssai_59e0a9aa/inallow-epl-2026-27_cmaf_hls_widevine_encrypted/master-a.m3u8?a=s&asn_id=tffsz&content_id=1540089792&language=english&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live11mp-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-epl-2026-27&si_match_id=728174&hdnea=exp=1797693302~acl=/out/v1/eng/1540089792_english4kssai_59e0a9aa/inallow-epl-2026-27_cmaf_hls_widevine_encrypted/master-a*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=arlGPUQ2XNBZIskl9jp7TsIp0UO5OAScdxML0CBjJzIk-did=tkL9k6nEY5NRaF3k33yvoa2YXd7hK0xHK-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1797692102-~hmac=da8e38d9130acba4afd9446b75dcb41f1613e61c309b38eb7a66db81df54451b
+
+#EXTINF:-1 tvg-id="5657538317" tvg-name="Brentford vs Newcastle @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/684/1797590500684-h" group-title="AMAIRA Premier: Brentford vs Newcastle @rtxcric", HINDI 4K SDR [liveXXp] 30M
+#HS-CID:1540089792
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
+https://live09p.hotstar.com/mp1/inallow-epl-2026-27-1540089792/416e3cd8a3194077b775ce6cd4e87dfc/l0ia99/index.m3u8?hdnea=exp=1797693302~acl=/*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=arlGPUQ2XNBZIskl9jp7TsIp0UO5OAScdxML0CBjJzIk-did=tkL9k6nEY5NRaF3k33yvoa2YXd7hK0xHK-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1797692102-~hmac=2c3dfcb3df1af3f1df49180d2a8395a883e9b03415fe7e7ef3f0bed24b02d680
+
+#===== AMAIRA Premier: Leeds vs Fulham @rtxcric (1 channels) =====
+#EXTINF:-1 tvg-id="3659126501" tvg-name="Leeds vs Fulham @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/6405/1797591456405-h" group-title="AMAIRA Premier: Leeds vs Fulham @rtxcric", ENGLISH 4K SDR [liveXXp] 30M
+#HS-CID:1540089798
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
+https://live09p.hotstar.com/mp1/inallow-epl-2026-27-1540089798/153d95d0454d45b2a85239d02c50a305/31wjzo/index.m3u8?hdnea=exp=1797693302~acl=/*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=whfxkzkUN0BOOs4L5KUOrwp191FrzS8wbFX5Dvc2rCbp-did=Dfssm6DUEPhRqlYSD653F4CG1ef82DRs1GMIFXzb9axt-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=6-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1797692102-~hmac=efc20e7582233118cf291e927abdf1a8d86d08118379ceb89981d67975556eb0
+
+#===== AMAIRA Premier: Manchester City vs Hull City @rtxcric (1 channels) =====
+#EXTINF:-1 tvg-id="1774445322" tvg-name="Manchester City vs Hull City @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/1036/1797590701036-h" group-title="AMAIRA Premier: Manchester City vs Hull City @rtxcric", ENGLISH 4K SDR [liveXXp] 30M
+#HS-CID:1540089816
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
+https://live09p.hotstar.com/mp1/inallow-epl-2026-27-1540089816/693ef373b2194d87bd59d6bada560306/wfoo79/index.m3u8?hdnea=exp=1797693302~acl=/*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=7eYSL4iAQbt1NEqfyeyzQtt6IL86P9AjAnMIYO3hRP3W-did=41n62NntHaJv0ToSVlMcpmiTcBdDcVozAHyxO5qGksXl-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1797692102-~hmac=c4c0f2cb1b251b9cde6c18d27bfd9b22e416edcfb9086dd735b19e6ad2c41f85
 
 #===== AMAIRA Prime Video Sports (5 channels) =====
-#EXTINF:-1 tvg-id="B0HRN4LFVF" tvg-name="Birmingham City vs. West Ham United" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8e3b4fe1-9a3f-46d7-ac57-2e9c5c7b4430/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",Birmingham City vs. West Ham United
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
-
 #EXTINF:-1 tvg-id="B0HHJ7V5N2" tvg-name="South Africa vs. India" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f5626b10-ebf8-42dd-8b60-7c46b3ae802c/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",South Africa vs. India
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
 
-#EXTINF:-1 tvg-id="B0HS7F4Y96" tvg-name="India vs. Sri Lanka" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c4649146-7991-4b79-b3b7-51f1c80a6f6e/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",India vs. Sri Lanka
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd
-
-#EXTINF:-1 tvg-id="B0HS5K661R" tvg-name="England tour of South Africa 2026-27 - 1st Test - South Africa vs England" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/7/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",England tour of South Africa 2026-27 - 1st Test - South Africa vs England
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=764f0b6d1ca4f33451b5643147ab7dac:a0306cb521bdc21cf420326b8b005985
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/essdrccgsp/out/v1/ec34f31e848043da9b5ab4c48cbdf89f/cenc.mpd
-
-#EXTINF:-1 tvg-id="B0HTFPQCKZ" tvg-name="South Africa Women vs. India Women" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c6c60ef9-14ca-4bb3-9223-a5f15ced22ac/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",South Africa Women vs. India Women
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d68aeff39fdd85e8db1278a79fa76a8d:1f3835bf503d430c68fa98bf02f846b0
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/wglhcorvok/out/v1/692f569cdefa495d943a103afeaaf6b9/cenc.mpd
-#PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:08:02 PM 19-12-2026
-#TELEGRAM:https://t.me/livesportsplay
-#OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:3
-#UPCOMING_COUNT:17
-
-#===== AMAIRA South Africa vs India: 2nd ODI @rtxcric (1 channels) =====
-#EXTINF:-1 tvg-id="3407129533" tvg-name="South Africa vs India: 2nd ODI @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/8712/1797592728712-h" group-title="AMAIRA South Africa vs India: 2nd ODI @rtxcric", ENGLISH FHD 15M
-#HS-CID:1540089856
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live15p.hotstar.com/hls/live/2123178/inallow-indvssa-2026/eng/1540089856/15mindvrm01fc0fc6bd78ec45c6893dd8e1e9c65da819december2026/master_ap.m3u8?a=ns&hdnea=exp=1797690280~acl=/hls/live/2123178/inallow-indvssa-2026/eng/1540089856/15mindvrm01fc0fc6bd78ec45c6893dd8e1e9c65da819december2026/master_ap*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=H4UM0gLJL8xV2Rc2SGN4u7SGSHOzVyMZlgxHFJy7nDr5-did=yaVwF70TNEvFkgVHdlACi2gKoz1iwi3hkUlkHQVoBS5S-cc=in-bl=jhs-sp=HotstarSuper-ctype=sport_live-de=3-pl=androidtv-ap=25.01.13.4-ut=paid-ttl=1800-type=paid-raf=1797689080-~hmac=d0fe268575cee40b3dae8ac1e200565588855e3ae127fb0c2b00fba48643adf3
-
-#===== AMAIRA Tennis Premier: Game Changers Falcons vs Aussie Mavericks Kites @rtxcric (1 channels) =====
-#EXTINF:-1 tvg-id="8113467943" tvg-name="Game Changers Falcons vs Aussie Mavericks Kites @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/5920/1797591675920-h" group-title="AMAIRA Tennis Premier: Game Changers Falcons vs Aussie Mavericks Kites @rtxcric", ENGLISH FHD 6Mbps 15M
-#HS-CID:1540090040
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live14p.hotstar.com/hls/live/2123119/inallow-tennis-2026/eng/1540090040/15mindvrm012a17ec61f84e4fc3b6926cb3bc89aaa419december2026/master_ap.m3u8?a=ns&hdnea=exp=1797690280~acl=/hls/live/2123119/inallow-tennis-2026/eng/1540090040/15mindvrm012a17ec61f84e4fc3b6926cb3bc89aaa419december2026/master_ap*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=lDEZqWqNWnOvVxigwHnyYkdOVFZQewGEkHU5hAH1u4Wp-did=SI2X5m7a7eKeauugMhmNpKf8ru4XiWNdp8juHaOO0pvY-cc=in-bl=jhs-sp=HotstarBundle-ctype=sport_live-de=6-pl=androidtv-ap=26.06.17.5-ut=paid-ttl=1800-type=paid-raf=1797689080-~hmac=53300e706d7b7a9f5e9d1591ec7e7e86016c215bf073f4e0a12adf485935f728
-
-#===== AMAIRA primevideo (22 channels) =====
-#EXTINF:-1 tvg-name="Birmingham City vs. West Ham United (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8e3b4fe1-9a3f-46d7-ac57-2e9c5c7b4430/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Birmingham City vs. West Ham United (Fastly Server)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
-
-#EXTINF:-1 tvg-name="Birmingham City vs. West Ham United (Amazon Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8e3b4fe1-9a3f-46d7-ac57-2e9c5c7b4430/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Birmingham City vs. West Ham United (Amazon Server)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
-
-#EXTINF:-1 tvg-name="Birmingham City vs. West Ham United (Cloudfront Server 1)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8e3b4fe1-9a3f-46d7-ac57-2e9c5c7b4430/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Birmingham City vs. West Ham United (Cloudfront Server 1)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
-
-#EXTINF:-1 tvg-name="Birmingham City vs. West Ham United (Cloudfront Server 2)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8e3b4fe1-9a3f-46d7-ac57-2e9c5c7b4430/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Birmingham City vs. West Ham United (Cloudfront Server 2)
+#EXTINF:-1 tvg-id="B0HRN4LFVF" tvg-name="Birmingham City vs. West Ham United" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8e3b4fe1-9a3f-46d7-ac57-2e9c5c7b4430/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",Birmingham City vs. West Ham United
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
 
+#EXTINF:-1 tvg-id="B0HS5K661R" tvg-name="England tour of South Africa 2026-27 - 1st Test - South Africa vs England" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/7/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",England tour of South Africa 2026-27 - 1st Test - South Africa vs England
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=764f0b6d1ca4f33451b5643147ab7dac:a0306cb521bdc21cf420326b8b005985
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/essdrccgsp/out/v1/ec34f31e848043da9b5ab4c48cbdf89f/cenc.mpd
+
+#EXTINF:-1 tvg-id="B0HS7F4Y96" tvg-name="India vs. Sri Lanka" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c4649146-7991-4b79-b3b7-51f1c80a6f6e/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",India vs. Sri Lanka
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd
+
+#EXTINF:-1 tvg-id="B0HTFPQCKZ" tvg-name="South Africa Women vs. India Women" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c6c60ef9-14ca-4bb3-9223-a5f15ced22ac/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",South Africa Women vs. India Women
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d68aeff39fdd85e8db1278a79fa76a8d:1f3835bf503d430c68fa98bf02f846b0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wglhcorvok/out/v1/692f569cdefa495d943a103afeaaf6b9/cenc.mpd
+#PLAYLIST:Willow Cricket Event Info
+#LAST_UPDATE:08:32 PM 19-12-2026
+#TELEGRAM:https://t.me/livesportsplay
+#OWNER:Md Sohanur Rahman Hady
+#LIVE_COUNT:3
+#UPCOMING_COUNT:17
+
+#===== AMAIRA South Africa vs India: 2nd ODI @rtxcric (1 channels) =====
+#EXTINF:-1 tvg-id="8047372988" tvg-name="South Africa vs India: 2nd ODI @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/8712/1797592728712-h" group-title="AMAIRA South Africa vs India: 2nd ODI @rtxcric", ENGLISH FHD 6Mbps 30M
+#HS-CID:1540089856
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
+https://live15p.hotstar.com/hls/live/2123180/inallow-indvssa-2026/eng/1540089856/15mindvrm01fc0fc6bd78ec45c6893dd8e1e9c65da819december2026/master_ap.m3u8?a=ns&hdnea=exp=1797693303~acl=/hls/live/2123180/inallow-indvssa-2026/eng/1540089856/15mindvrm01fc0fc6bd78ec45c6893dd8e1e9c65da819december2026/master_ap*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=1CToL9LCAg1l1B1cPdraGtp1EdZd3XjhfTHthvOh1WiL-did=HkSgusJQZf4DmBlrgxYZ2wwSVmQed8383Bk5hqU6eF3m-cc=in-bl=jhs-sp=HotstarBundle-ctype=sport_live-de=6-pl=androidtv-ap=24.12.28.8-ut=paid-ttl=1800-type=paid-raf=1797692103-~hmac=b39e10c394da2363b29e28d7a6d9d34a674c36cd404f795162f1aada55a7d817
+
+#===== AMAIRA Tennis Premier: Akrixx Eagles vs Manzi Hawks @rtxcric (1 channels) =====
+#EXTINF:-1 tvg-id="3879369458" tvg-name="Akrixx Eagles vs Manzi Hawks @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/5920/1797591675920-h" group-title="AMAIRA Tennis Premier: Akrixx Eagles vs Manzi Hawks @rtxcric", ENGLISH FHD 6Mbps 30M
+#HS-CID:1540090040
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
+https://live14p.hotstar.com/hls/live/2123119/inallow-tennis-2026/eng/1540090040/15mindvrm012a17ec61f84e4fc3b6926cb3bc89aaa419december2026/master_ap.m3u8?a=ns&hdnea=exp=1797693303~acl=/hls/live/2123119/inallow-tennis-2026/eng/1540090040/15mindvrm012a17ec61f84e4fc3b6926cb3bc89aaa419december2026/master_ap*~data=ip=lwH1IafE4IJTTAaE0VxEIM-userid=uKyySCCBWhkLCvlKiLNemH4fqqgbkiKsq0Z7LXf3vhmo-did=6ls7KTUluqkSva3n5QSWxgG1qQctpQChjyVEEi7fvfmD-cc=in-bl=jhs-sp=HotstarBundle-ctype=sport_live-de=6-pl=androidtv-ap=25.09.23.5-ut=paid-ttl=1800-type=paid-raf=1797692103-~hmac=91f72d58fc0fc2b5b87725bbcd7ba4a454274bba282a3b0afe70acfcf3ffd712
+# Playlist Name  : primevideo
+# Developer      : MD ANAMUL HOQUE
+# Telegram       : https://t.me/ireentv
+# Website        : https://anamul.pages.dev
+# Channels Amount: 8
+# Live Count     : 8
+# Last Update    : 08:47 PM 19-12-2026 BST
+
+#===== AMAIRA primevideo (22 channels) =====
 #EXTINF:-1 tvg-name="South Africa vs. India (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f5626b10-ebf8-42dd-8b60-7c46b3ae802c/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",South Africa vs. India (Fastly Server)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -10552,33 +10553,33 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapix
 #KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
 
-#EXTINF:-1 tvg-name="India vs. Sri Lanka (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c4649146-7991-4b79-b3b7-51f1c80a6f6e/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",India vs. Sri Lanka (Fastly Server)
+#EXTINF:-1 tvg-name="Birmingham City vs. West Ham United (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8e3b4fe1-9a3f-46d7-ac57-2e9c5c7b4430/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Birmingham City vs. West Ham United (Fastly Server)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
 
-#EXTINF:-1 tvg-name="India vs. Sri Lanka (Amazon Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c4649146-7991-4b79-b3b7-51f1c80a6f6e/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",India vs. Sri Lanka (Amazon Server)
+#EXTINF:-1 tvg-name="Birmingham City vs. West Ham United (Amazon Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8e3b4fe1-9a3f-46d7-ac57-2e9c5c7b4430/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Birmingham City vs. West Ham United (Amazon Server)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
 
-#EXTINF:-1 tvg-name="India vs. Sri Lanka (Cloudfront Server 1)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c4649146-7991-4b79-b3b7-51f1c80a6f6e/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",India vs. Sri Lanka (Cloudfront Server 1)
+#EXTINF:-1 tvg-name="Birmingham City vs. West Ham United (Cloudfront Server 1)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8e3b4fe1-9a3f-46d7-ac57-2e9c5c7b4430/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Birmingham City vs. West Ham United (Cloudfront Server 1)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
 
-#EXTINF:-1 tvg-name="India vs. Sri Lanka (Cloudfront Server 2)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c4649146-7991-4b79-b3b7-51f1c80a6f6e/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",India vs. Sri Lanka (Cloudfront Server 2)
+#EXTINF:-1 tvg-name="Birmingham City vs. West Ham United (Cloudfront Server 2)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8e3b4fe1-9a3f-46d7-ac57-2e9c5c7b4430/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Birmingham City vs. West Ham United (Cloudfront Server 2)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
 
 #EXTINF:-1 tvg-name="England tour of South Africa 2026-27 - 1st Test - South Africa vs England (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/7/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",England tour of South Africa 2026-27 - 1st Test - South Africa vs England (Fastly Server)
 #KODIPROP:inputstream=inputstream.adaptive
@@ -10607,6 +10608,34 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/essdrccg
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=764f0b6d1ca4f33451b5643147ab7dac:a0306cb521bdc21cf420326b8b005985
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/essdrccgsp/out/v1/ec34f31e848043da9b5ab4c48cbdf89f/cenc.mpd
+
+#EXTINF:-1 tvg-name="India vs. Sri Lanka (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c4649146-7991-4b79-b3b7-51f1c80a6f6e/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",India vs. Sri Lanka (Fastly Server)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd
+
+#EXTINF:-1 tvg-name="India vs. Sri Lanka (Amazon Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c4649146-7991-4b79-b3b7-51f1c80a6f6e/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",India vs. Sri Lanka (Amazon Server)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd
+
+#EXTINF:-1 tvg-name="India vs. Sri Lanka (Cloudfront Server 1)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c4649146-7991-4b79-b3b7-51f1c80a6f6e/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",India vs. Sri Lanka (Cloudfront Server 1)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd
+
+#EXTINF:-1 tvg-name="India vs. Sri Lanka (Cloudfront Server 2)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c4649146-7991-4b79-b3b7-51f1c80a6f6e/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",India vs. Sri Lanka (Cloudfront Server 2)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd
 
 #EXTINF:-1 tvg-name="South Africa Women vs. India Women (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c6c60ef9-14ca-4bb3-9223-a5f15ced22ac/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",South Africa Women vs. India Women (Fastly Server)
 #KODIPROP:inputstream=inputstream.adaptive
@@ -10650,7 +10679,7 @@ https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk
 #KODIPROP:inputstream.adaptive.license_key=08f8f01c2c53de6c5f9da58605640b12:05bc54890d6ae067fc8590983b40f105
 https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprOhy4BhprJlY4A2ZmYXN0bHkCeChmaWQ6MDFhMjhkYzAtY2RmZS03NTBmLTkwOGYtNTI2OTMxODE1MzUwGQE4oQWhAngzL3B1dWZqd2ZzcWEvb3V0L3YxL2UzMzcwZDcyNWVkNzQ1NDc4YzQxMGM1ZWQxNWViNGQwWCCagnvUydU5jH_a-UVUHTm-T6sXeHK_4klnp19vLzY65g/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/puufjwfsqa/out/v1/e3370d725ed745478c410c5ed15eb4d0/197066e9-89fc-4c07-88df-5a7fae369770-cenc.mpd
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:08:02 PM 19-12-2026
+#LAST_UPDATE:08:32 PM 19-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:7
@@ -14428,8 +14457,8 @@ https://jiotvpllive.cdn.jio.com/bpk-tv/Globetrotter/HLSPartner/index.m3u8
 #EXTINF:-1 tvg-logo="https://df6d.short.gy/churl2.png" group-title="SCRIPT BY AMAIRA",AMARIA INFO
 https://df6d.short.gy/chuum
 # Playlist generated by @rtxcric
-# Generated: 2026-12-19 19:48:31
-# Auto Updated: 2026-12-19 19:48:31
+# Generated: 2026-12-19 20:24:35
+# Auto Updated: 2026-12-19 20:24:35
 # Mode: LIVE all-lang · no-dupe · high-bitrate · event-poll 2m · cookie 10m
 
 #===== Sony Live (23 channels) =====
