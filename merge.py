@@ -16,7 +16,7 @@ PLAYLISTS = [
     {"name": "Jio Hotstar", "icon": "⭐", "url": "https://cricsaga-tstar.pages.dev/tstar.m3u"},
     {"name": "PrimexSliv",  "icon": "📺", "url": "https://raw.githubusercontent.com/srhady/sonyliv_X_prime/refs/heads/main/live.m3u"},
     {"name": "LiveEvents",  "icon": "🏏", "url": "https://kliv.in/live-events"}, 
-    {"name": "JIOTV++",     "icon": "📡", "url": "https://premiumplugx.live/stb/playlist.php"},
+    {"name": "JIOTV++",     "icon": "📡", "url": "https://fucker.onlygulshan12th.workers.dev/p/heudkr8r8rnrnrhr8rkrbridnd8dnridnrirnrirnrirb.m3u"},
     {"name": "SONY1",       "icon": "📺", "url": "https://sonydismthjgdtarsadfsghdjf.higuifytdrseaw.workers.dev/m3u"},
     {"name": "JIO-TV",      "icon": "📡", "url": "https://premiumplugx.live/jiotv/playlist.php"},
     {"name": "KIDS",         "icon": "📺", "url": "https://pastefy.app/W1p1VecD/raw"},
