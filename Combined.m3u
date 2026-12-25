@@ -6,7 +6,7 @@
 
 #===== Willow (1 channels) =====
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:08:32 AM 25-12-2026
+#LAST_UPDATE:03:32 PM 25-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:0
@@ -16,166 +16,14 @@
 #DATE:- 03-12-2026 13:19
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 
-#===== Hotstar (20 channels) =====
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", ENGLISH 4K HDR BACK-UP 30M
-#HS-CID:1540089749
+#===== Hotstar (1 channels) =====
+#EXTINF:-1 tvg-id="1475856539" tvg-name="BBS13: 24X7 Stream [Deferred]" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/5282/1788795265282-h" group-title="Hotstar", KANNADA FHD 4.8Mbps 30M
+#HS-CID:1271698294
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live11mp.hotstar.com/out/v1/eng/1540089749_english4khdr10ssai_150fb393/inallow-indvssl-2026_cmaf_hls_unencrypted/master-a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=english&layer=master&media_codec=codec%3Dh265%3Adr%3Dhdr10&playback_host=live11mp-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798137296~acl=/out/v1/eng/1540089749_english4khdr10ssai_150fb393/inallow-indvssl-2026_cmaf_hls_unencrypted/master-a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=qyMmsNqGhaHLm6ccvy6oYST0YPdzx4FjWTPGLZqUbA3F-did=mC54U75s4DO384ocCUDWrMqYbwfS1w7Gp5DXz94talYb-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136096-~hmac=0a54637b111276e5cea7846138c099b52d0c22990c1e7259eba20993dc857fae
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", ENGLISH 4K SDR ADSFREE 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live11p-pristine-akt.cdn.hotstar.com/cmaf/live/2108387/inallow-indvssl-2026/eng/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=english&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live11p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798137294~acl=/cmaf/live/2108387/inallow-indvssl-2026/eng/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=ADlLzVcr2OmAo6orUeNR6ideU29LyEn8o1rO3fhxAhVS-did=KKlDViCiU5hqoE7obRU0L7FTiNfAYQuXhPSGJT6DkIN4-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=11-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136094-~hmac=23c62ba93c80225a476d12ede45f2844acd1f790f0c9b7ddb9a3172fbca02e96
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", ENGLISH 4K SDR BACK-UP 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live11p.hotstar.com/cmaf/live/2108387/inallow-indvssl-2026/eng/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=english&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live11p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798137295~acl=/cmaf/live/2108387/inallow-indvssl-2026/eng/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=ADlLzVcr2OmAo6orUeNR6ideU29LyEn8o1rO3fhxAhVS-did=KKlDViCiU5hqoE7obRU0L7FTiNfAYQuXhPSGJT6DkIN4-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=11-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136095-~hmac=b71bfcc01dc06898b4f6cd3bb83cc5580915de4abc24749e763d336a4dad9d87
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", ENGLISH 4K DV ADSFREE 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live11p-pristine-akt.cdn.hotstar.com/cmaf/live/2122742/inallow-indvssl-2026/eng/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=english&layer=master&media_codec=codec%3Ddvh265%3Adr%3Ddv&playback_host=live11p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798137296~acl=/cmaf/live/2122742/inallow-indvssl-2026/eng/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=8T2hkUFTDFr4lo7aBfFuQF3omug2zRXkvYW466laRnNA-did=2JY00EDsFOz37KOr1pxmajfmq5jfA2JPxUz3XrmOMo18-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136096-~hmac=c6a51353d86ddb76b7a80ab08ab87bf1d6352e8fa514ddccccbf9e4e47da49d9
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", ENGLISH 4K DV BACK-UP 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live11p.hotstar.com/cmaf/live/2122742/inallow-indvssl-2026/eng/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=english&layer=master&media_codec=codec%3Ddvh265%3Adr%3Ddv&playback_host=live11p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798137294~acl=/cmaf/live/2122742/inallow-indvssl-2026/eng/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=8T2hkUFTDFr4lo7aBfFuQF3omug2zRXkvYW466laRnNA-did=2JY00EDsFOz37KOr1pxmajfmq5jfA2JPxUz3XrmOMo18-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136094-~hmac=618fb8d3e515c903efd2d3a6de0617a21535b429d94a7473ea4f9cc570e9644a
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", HINDI 4K DV ADSFREE 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live12p-pristine-akt.cdn.hotstar.com/cmaf/live/2024714/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=ns&hdnea=exp=1798137296~acl=/cmaf/live/2024714/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=SCZFr09UzIhWI9rpAMzuqF90BZgRIi5CgpTkgmBhaPuo-did=E3y4EJMi4wTWa7SDZjpkEdCdflchAlCQBzNcDuiqXdKG-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136096-~hmac=62f4b01e5c4032167da5930c4e94509ebb7258b17096cac19d42d89846b119bf
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", HINDI 4K DV BACK-UP 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live12mp.hotstar.com/out/v1/hin/1540089749_hindi4kdvssai_a581775d/inallow-indvssl-2026_cmaf_hls_unencrypted/master-a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=hindi&layer=master&media_codec=codec%3Ddvh265%3Adr%3Ddv&playback_host=live12mp-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798137296~acl=/out/v1/hin/1540089749_hindi4kdvssai_a581775d/inallow-indvssl-2026_cmaf_hls_unencrypted/master-a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=SCZFr09UzIhWI9rpAMzuqF90BZgRIi5CgpTkgmBhaPuo-did=E3y4EJMi4wTWa7SDZjpkEdCdflchAlCQBzNcDuiqXdKG-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136096-~hmac=bf2347f088776f1684fc27e8796374e14cea91c542792ab9334789d8211a695c
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", HINDI 4K SDR ADSFREE 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live12p-pristine-akt.cdn.hotstar.com/cmaf/live/2108404/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=hindi&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live12p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798137296~acl=/cmaf/live/2108404/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=FbvWWDs5imwJ1uvMMN761Br2RBlXuHuEYKcEeeZ74qC9-did=FCs4BXa4QZwnLZGbcJZUbVI7tDNOzIvGFnhZ4GS1JlFs-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136096-~hmac=5b898637b0c62fae687e1dd5fcf2ae5bf10a9743198357e6c4aeb6e4bda728f7
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", HINDI 4K SDR BACK-UP 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live12p.hotstar.com/cmaf/live/2108404/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=hindi&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live12p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798137296~acl=/cmaf/live/2108404/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=FbvWWDs5imwJ1uvMMN761Br2RBlXuHuEYKcEeeZ74qC9-did=FCs4BXa4QZwnLZGbcJZUbVI7tDNOzIvGFnhZ4GS1JlFs-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136096-~hmac=5b898637b0c62fae687e1dd5fcf2ae5bf10a9743198357e6c4aeb6e4bda728f7
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", HINDI 4K HDR ADSFREE 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live12p-pristine-akt.cdn.hotstar.com/cmaf/live/2024711/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=ns&hdnea=exp=1798137296~acl=/cmaf/live/2024711/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=q7dURIH44hXUGvw1Kb2uwoBt9WdsfxIOdgKHnTZqyaRp-did=4wAHwEuMyjeitJIxg07ZOboWxw8JJqZS4mFI5WJPMh8q-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=6-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136096-~hmac=be2f1d5c599fe7fd8b03fceda9f60303de8f7731c2ac7ff62abfa80f3e4d29f5
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", HINDI 4K HDR BACK-UP 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live12p.hotstar.com/cmaf/live/2024711/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=ns&hdnea=exp=1798137299~acl=/cmaf/live/2024711/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=q7dURIH44hXUGvw1Kb2uwoBt9WdsfxIOdgKHnTZqyaRp-did=4wAHwEuMyjeitJIxg07ZOboWxw8JJqZS4mFI5WJPMh8q-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=6-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136099-~hmac=4b66bbf712eae455cc3e301a1318cd89697f18958185c1b5724eca2bbaee5858
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", TELUGU 4K SDR BACK-UP 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live14p.hotstar.com/cmaf/live/2024716/inallow-indvssl-2026/tel/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=telugu&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live14p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798137296~acl=/cmaf/live/2024716/inallow-indvssl-2026/tel/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=3MOPpRAbRnYijOE3vRx4119sFYEX0mk9R1f32CL4YvQc-did=pobIRwmOeR9PayPfXuqAIdUMYdaH6QNuOSXtMVG1p0QE-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136096-~hmac=bba1f13879bb014ef9501dab44b709a149b72cb9b7ee4ce3d6df2233f9c54b4f
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", BHOJPURI 4K SDR BACK-UP 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live14p.hotstar.com/cmaf/live/2117794/inallow-indvssl-2026/bho/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=bhojpuri&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live14p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798137298~acl=/cmaf/live/2117794/inallow-indvssl-2026/bho/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=VLpkDl4ZPIHHgKLKv04tz2y6dB3wuHhxLlPHLsmn9R8E-did=AyCroh1dmdza3bDkr9NXcFRz4qGdnpeeJSCi7MBCw0bj-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136098-~hmac=65ebb68158d75ec34ea2ba85391d66fb349859026aa0c14a8efde8ec47a99df2
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", TAMIL 4K SDR ADSFREE 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live13p-pristine-akt.cdn.hotstar.com/cmaf/live/2024712/inallow-indvssl-2026/tam/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=ns&hdnea=exp=1798137299~acl=/cmaf/live/2024712/inallow-indvssl-2026/tam/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=aCFNJ4fHTruV3GP6VIMZr5NDA0gqExPeocGDjKIQZOpl-did=5ENIr7McuAE4kHNE1yX0sqjDPhTldUascZ0dCNehmGPt-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=7-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136099-~hmac=f7741e1b3c81af0ab4c8e5274c132eb6efb05574b407f739e2459c0db620b991
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", TAMIL 4K SDR BACK-UP 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live13p.hotstar.com/cmaf/live/2024712/inallow-indvssl-2026/tam/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=ns&hdnea=exp=1798137302~acl=/cmaf/live/2024712/inallow-indvssl-2026/tam/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=aCFNJ4fHTruV3GP6VIMZr5NDA0gqExPeocGDjKIQZOpl-did=5ENIr7McuAE4kHNE1yX0sqjDPhTldUascZ0dCNehmGPt-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=7-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136102-~hmac=ea14ac1adb77a1ac2c867742a88b3d7198b67fb145f77e1819fde28998bbce87
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", KANNADA 4K SDR ADSFREE 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live15p-pristine-akt.cdn.hotstar.com/cmaf/live/2024718/inallow-indvssl-2026/kan/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=ns&hdnea=exp=1798137300~acl=/cmaf/live/2024718/inallow-indvssl-2026/kan/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=EhmxYJgYUNxdaUWiNhq217P7ENcXx3epiNFrgw6MKLTP-did=XVwISpEmb6UOk5kEcgDv7t9F6Bkr0sjKGXaWqWCmGCKh-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136100-~hmac=6c5afdb6c29301e693c85733a16b373745ec50c41fa52ebdd389b8baa1fc2643
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", KANNADA 4K SDR BACK-UP 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live15p.hotstar.com/cmaf/live/2024718/inallow-indvssl-2026/kan/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=ns&hdnea=exp=1798137300~acl=/cmaf/live/2024718/inallow-indvssl-2026/kan/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=EhmxYJgYUNxdaUWiNhq217P7ENcXx3epiNFrgw6MKLTP-did=XVwISpEmb6UOk5kEcgDv7t9F6Bkr0sjKGXaWqWCmGCKh-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136100-~hmac=6c5afdb6c29301e693c85733a16b373745ec50c41fa52ebdd389b8baa1fc2643
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", BENGALI 4K SDR ADSFREE 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live13p-pristine-akt.cdn.hotstar.com/cmaf/live/2024715/inallow-indvssl-2026/ben/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=bengali&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live13p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798137300~acl=/cmaf/live/2024715/inallow-indvssl-2026/ben/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=O1TXyLkbPlsPDcCmB4NV3Fv0ukQidIbc4362Br7WDX8i-did=FvGVG2XDSvHuMz3IqEIIx9Augq03sLUVnzhYywQx8FFP-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136100-~hmac=fb53bb789582be00fb22c47a54f6c2204e28f8ae43121972de14ec6f46ba540a
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", HARYANVI 4K SDR ADSFREE 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live14p-pristine-akt.cdn.hotstar.com/cmaf/live/2024717/inallow-indvssl-2026/har/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=haryanvi&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live14p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798137302~acl=/cmaf/live/2024717/inallow-indvssl-2026/har/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=Tucfr9Q3PrOYVT3Nn0CFgsMXD3lxQmHpakDzsKTvjbxU-did=PZicIEx5Yl5OwVk1PtYe38nE1NK0RIBOrNmdn0Z7GUGc-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=11-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136102-~hmac=0c191ae964ab05740ec68fe263dc283160bc0283de2ba7c78e0237bdb8c336cb
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", HARYANVI 4K SDR BACK-UP 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live14p.hotstar.com/cmaf/live/2024717/inallow-indvssl-2026/har/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=haryanvi&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live14p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798137298~acl=/cmaf/live/2024717/inallow-indvssl-2026/har/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=Tucfr9Q3PrOYVT3Nn0CFgsMXD3lxQmHpakDzsKTvjbxU-did=PZicIEx5Yl5OwVk1PtYe38nE1NK0RIBOrNmdn0Z7GUGc-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=11-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136098-~hmac=b6f1443050e08ba75e2f915cf4385af252e4edfb62c41a239487ed35bac2a0d6
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)
+https://live13mp.hotstar.com/out/v1/kan/1540082125_kannada_eaa18dac/incagbsgallow-biggboss-kan-2026_hls_unencrypted/master-ap.m3u8?a=ns&hdnea=exp=1798185339~acl=/out/v1/kan/1540082125_kannada_eaa18dac/incagbsgallow-biggboss-kan-2026_hls_unencrypted/**~data=ip=HQK6PxZuwgFDP8dYOR924n-userid=2HQKWx6N1p3sIC2XfH4jCgxpc66p5glqrFYePQbaYoAE-did=4TlDr50qqavlZNG2R1mcXflijgUGHhJrdJxwmW4VE8LM-cc=in-bl=jhs-sp=HotstarBundle-ctype=show_live-de=8-pl=androidtv-ap=24.12.01.1-ut=paid-ttl=1800-type=paid-raf=1798184139-~hmac=394a416845092563e51ac1e8bd15073243fa0ffdd606f6e7ece345aba17f7b05
 
 #===== Jio Hotstar (114 channels) =====
 #DATE:- 25-12-2026 03:12
@@ -1458,7 +1306,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=165
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=182
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/b4u_movies/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/b4u_movies/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="185" group-title="Movies" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/AndPicturesHD.png",And Pictures HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1530,7 +1378,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=1119
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1295
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/b4u_kadak/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/b4u_kadak/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1450" group-title="Movies" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ColorsCineplexSuperhit.png",Colors Cineplex Superhit
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1798,7 +1646,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=1961
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=2077
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/Gangaur/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/Gangaur/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="2078" group-title="Entertainment" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Shemaroo_Umang.png",Shemaroo Umang
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1822,7 +1670,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3028
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3029
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/bollywoodmasala/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/bollywoodmasala/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3434" group-title="Entertainment" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/IDHDHindi.png",Investigation Discovery HD Hindi
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1900,7 +1748,7 @@ https://livestream.sunnxt.com/ed4c67ad957644b69361651d9101107e/ChintuTVB_IN_inde
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=183
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/b4u_music/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/b4u_music/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="248" group-title="Music" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/MTV.png",MTV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1918,7 +1766,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=250
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=440
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/9XJalwa/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/9XJalwa/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="585" group-title="Music" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeZing.png",Zing
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1930,7 +1778,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=585
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=587
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/9xm/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/9xm/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="591" group-title="Music" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/E_24.png",E 24
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -2432,7 +2280,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=1551
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1553
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/abstarnews/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/abstarnews/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1594" group-title="News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Samachar_24.png",Samachar 24
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -2582,7 +2430,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=1999
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=2005
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/in24news/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/in24news/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="2008" group-title="News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News_21.png",News 21
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -2834,7 +2682,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3050
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3053
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/tnpnews/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/tnpnews/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3063" group-title="News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/PR_News.png",PR News
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -3150,233 +2998,48 @@ https://live20.bozztv.com/giatvplayout7/giatv-209902/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIHYx5JQbJK6JalkTrEKm8UlLfLnVjLYBtt2-UIS7pKQ&s=10" group-title="24/7 Channels",24/7 Oggy and the Cockroaches · BrowserPlay
 https://live20.bozztv.com/giatvplayout7/giatv-210728/index.m3u8
 
-#===== AMAIRA American football (13 channels) =====
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Philadelphia%20Eagles%20vs%20Houston%20Texans.jpg" group-title="AMAIRA American football", Philadelphia Eagles vs Houston Texans - TSN SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+#===== AMAIRA Football (6 channels) =====
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Mohammedan%20SC%20vs%20Chattogram%20City%20FC.jpg" group-title="AMAIRA Football", Mohammedan SC vs Chattogram City FC - TAPMAD - AQ
+https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Philadelphia%20Eagles%20vs%20Houston%20Texans.jpg" group-title="AMAIRA American football", Philadelphia Eagles vs Houston Texans - TSN SPORTS 3 AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Mohammedan%20SC%20vs%20Chattogram%20City%20FC.jpg" group-title="AMAIRA Football", Mohammedan SC vs Chattogram City FC - HD SERVER
+https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=7d7a6cd048245b413e2fd0e7240e42ba&wsABSTime=1798229157
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Philadelphia%20Eagles%20vs%20Houston%20Texans.jpg" group-title="AMAIRA American football", Philadelphia Eagles vs Houston Texans - TSN SPORTS 4 AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/PWD%20SC%20vs%20Bashundhara%20Kings.jpg" group-title="AMAIRA Football", PWD SC vs Bashundhara Kings - TAPMAD - AQ
+https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Philadelphia%20Eagles%20vs%20Houston%20Texans.jpg" group-title="AMAIRA American football", Philadelphia Eagles vs Houston Texans - TSN SPORTS 5 AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/PWD%20SC%20vs%20Bashundhara%20Kings.jpg" group-title="AMAIRA Football", PWD SC vs Bashundhara Kings - HD SERVER
+https://live1080.nyxelledgepipeline.com/live/channel10.flv
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Philadelphia%20Eagles%20vs%20Houston%20Texans.jpg" group-title="AMAIRA American football", Philadelphia Eagles vs Houston Texans - SKY TOP EVENT
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Dhaka%20Wanderers%20Club%20vs%20Bangladesh%20Police%20FC.jpg" group-title="AMAIRA Football", Dhaka Wanderers Club vs Bangladesh Police FC - TAPMAD - AQ
+https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Philadelphia%20Eagles%20vs%20Houston%20Texans.jpg" group-title="AMAIRA American football", Philadelphia Eagles vs Houston Texans - SporTV BR FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Dhaka%20Wanderers%20Club%20vs%20Bangladesh%20Police%20FC.jpg" group-title="AMAIRA Football", Dhaka Wanderers Club vs Bangladesh Police FC - HD SERVER
+https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=fd63949be818c4477209be43412744b1&wsABSTime=1798229046
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Philadelphia%20Eagles%20vs%20Houston%20Texans.jpg" group-title="AMAIRA American football", Philadelphia Eagles vs Houston Texans - NFL PRIME HD
-https://chatgpt.hereisman.net/playlist/63390/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Philadelphia%20Eagles%20vs%20Houston%20Texans.jpg" group-title="AMAIRA American football", Philadelphia Eagles vs Houston Texans - SERVER 1 HD
-https://chatgpt.hereisman.net/playlist/63386/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Philadelphia%20Eagles%20vs%20Houston%20Texans.jpg" group-title="AMAIRA American football", Philadelphia Eagles vs Houston Texans - SERVER 2 HD
-https://chatgpt.hereisman.net/playlist/63387/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Philadelphia%20Eagles%20vs%20Houston%20Texans.jpg" group-title="AMAIRA American football", Philadelphia Eagles vs Houston Texans - SERVER 3 HD
-https://chatgpt.hereisman.net/playlist/63388/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Philadelphia%20Eagles%20vs%20Houston%20Texans.jpg" group-title="AMAIRA American football", Philadelphia Eagles vs Houston Texans - HD QUALITY
-http://193.47.62.59/hls/SZZZZX.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Philadelphia%20Eagles%20vs%20Houston%20Texans.jpg" group-title="AMAIRA American football", Philadelphia Eagles vs Houston Texans - SM IPTV Live
-https://khala.futvivosk.com/global/espn5/index.m3u8?token=631dd717e0510d976bc5d16303f2e6a3888936e4-92-1798162220-1798108220
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Philadelphia%20Eagles%20vs%20Houston%20Texans.jpg" group-title="AMAIRA American football", Philadelphia Eagles vs Houston Texans - LOW QUALITY
-http://193.47.62.50/hls/SZZZZ.m3u8
-
-#===== AMAIRA India vs Sri Lanka: 2nd T20I by @rtxcric (20 channels) =====
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="AMAIRA India vs Sri Lanka: 2nd T20I by @rtxcric", ENGLISH 4K HDR BACK-UP 30M
-#HS-CID:1540089749
+#===== AMAIRA LIVE SHOW BB @rtxcric (1 channels) =====
+#EXTINF:-1 tvg-id="1475856539" tvg-name="BBS13: 24X7 Stream [Deferred]" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/5282/1788795265282-h" group-title="AMAIRA LIVE SHOW BB @rtxcric", KANNADA FHD 4.8Mbps 30M
+#HS-CID:1271698294
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live11mp.hotstar.com/out/v1/eng/1540089749_english4khdr10ssai_150fb393/inallow-indvssl-2026_cmaf_hls_unencrypted/master-a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=english&layer=master&media_codec=codec%3Dh265%3Adr%3Dhdr10&playback_host=live11mp-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798137296~acl=/out/v1/eng/1540089749_english4khdr10ssai_150fb393/inallow-indvssl-2026_cmaf_hls_unencrypted/master-a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=qyMmsNqGhaHLm6ccvy6oYST0YPdzx4FjWTPGLZqUbA3F-did=mC54U75s4DO384ocCUDWrMqYbwfS1w7Gp5DXz94talYb-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136096-~hmac=0a54637b111276e5cea7846138c099b52d0c22990c1e7259eba20993dc857fae
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="AMAIRA India vs Sri Lanka: 2nd T20I by @rtxcric", ENGLISH 4K SDR ADSFREE 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live11p-pristine-akt.cdn.hotstar.com/cmaf/live/2108387/inallow-indvssl-2026/eng/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=english&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live11p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798137294~acl=/cmaf/live/2108387/inallow-indvssl-2026/eng/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=ADlLzVcr2OmAo6orUeNR6ideU29LyEn8o1rO3fhxAhVS-did=KKlDViCiU5hqoE7obRU0L7FTiNfAYQuXhPSGJT6DkIN4-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=11-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136094-~hmac=23c62ba93c80225a476d12ede45f2844acd1f790f0c9b7ddb9a3172fbca02e96
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="AMAIRA India vs Sri Lanka: 2nd T20I by @rtxcric", ENGLISH 4K SDR BACK-UP 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live11p.hotstar.com/cmaf/live/2108387/inallow-indvssl-2026/eng/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=english&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live11p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798137295~acl=/cmaf/live/2108387/inallow-indvssl-2026/eng/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=ADlLzVcr2OmAo6orUeNR6ideU29LyEn8o1rO3fhxAhVS-did=KKlDViCiU5hqoE7obRU0L7FTiNfAYQuXhPSGJT6DkIN4-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=11-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136095-~hmac=b71bfcc01dc06898b4f6cd3bb83cc5580915de4abc24749e763d336a4dad9d87
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="AMAIRA India vs Sri Lanka: 2nd T20I by @rtxcric", ENGLISH 4K DV ADSFREE 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live11p-pristine-akt.cdn.hotstar.com/cmaf/live/2122742/inallow-indvssl-2026/eng/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=english&layer=master&media_codec=codec%3Ddvh265%3Adr%3Ddv&playback_host=live11p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798137296~acl=/cmaf/live/2122742/inallow-indvssl-2026/eng/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=8T2hkUFTDFr4lo7aBfFuQF3omug2zRXkvYW466laRnNA-did=2JY00EDsFOz37KOr1pxmajfmq5jfA2JPxUz3XrmOMo18-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136096-~hmac=c6a51353d86ddb76b7a80ab08ab87bf1d6352e8fa514ddccccbf9e4e47da49d9
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="AMAIRA India vs Sri Lanka: 2nd T20I by @rtxcric", ENGLISH 4K DV BACK-UP 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live11p.hotstar.com/cmaf/live/2122742/inallow-indvssl-2026/eng/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=english&layer=master&media_codec=codec%3Ddvh265%3Adr%3Ddv&playback_host=live11p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798137294~acl=/cmaf/live/2122742/inallow-indvssl-2026/eng/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=8T2hkUFTDFr4lo7aBfFuQF3omug2zRXkvYW466laRnNA-did=2JY00EDsFOz37KOr1pxmajfmq5jfA2JPxUz3XrmOMo18-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136094-~hmac=618fb8d3e515c903efd2d3a6de0617a21535b429d94a7473ea4f9cc570e9644a
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="AMAIRA India vs Sri Lanka: 2nd T20I by @rtxcric", HINDI 4K DV ADSFREE 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live12p-pristine-akt.cdn.hotstar.com/cmaf/live/2024714/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=ns&hdnea=exp=1798137296~acl=/cmaf/live/2024714/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=SCZFr09UzIhWI9rpAMzuqF90BZgRIi5CgpTkgmBhaPuo-did=E3y4EJMi4wTWa7SDZjpkEdCdflchAlCQBzNcDuiqXdKG-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136096-~hmac=62f4b01e5c4032167da5930c4e94509ebb7258b17096cac19d42d89846b119bf
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="AMAIRA India vs Sri Lanka: 2nd T20I by @rtxcric", HINDI 4K DV BACK-UP 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live12mp.hotstar.com/out/v1/hin/1540089749_hindi4kdvssai_a581775d/inallow-indvssl-2026_cmaf_hls_unencrypted/master-a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=hindi&layer=master&media_codec=codec%3Ddvh265%3Adr%3Ddv&playback_host=live12mp-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798137296~acl=/out/v1/hin/1540089749_hindi4kdvssai_a581775d/inallow-indvssl-2026_cmaf_hls_unencrypted/master-a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=SCZFr09UzIhWI9rpAMzuqF90BZgRIi5CgpTkgmBhaPuo-did=E3y4EJMi4wTWa7SDZjpkEdCdflchAlCQBzNcDuiqXdKG-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136096-~hmac=bf2347f088776f1684fc27e8796374e14cea91c542792ab9334789d8211a695c
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="AMAIRA India vs Sri Lanka: 2nd T20I by @rtxcric", HINDI 4K SDR ADSFREE 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live12p-pristine-akt.cdn.hotstar.com/cmaf/live/2108404/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=hindi&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live12p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798137296~acl=/cmaf/live/2108404/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=FbvWWDs5imwJ1uvMMN761Br2RBlXuHuEYKcEeeZ74qC9-did=FCs4BXa4QZwnLZGbcJZUbVI7tDNOzIvGFnhZ4GS1JlFs-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136096-~hmac=5b898637b0c62fae687e1dd5fcf2ae5bf10a9743198357e6c4aeb6e4bda728f7
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="AMAIRA India vs Sri Lanka: 2nd T20I by @rtxcric", HINDI 4K SDR BACK-UP 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live12p.hotstar.com/cmaf/live/2108404/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=hindi&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live12p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798137296~acl=/cmaf/live/2108404/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=FbvWWDs5imwJ1uvMMN761Br2RBlXuHuEYKcEeeZ74qC9-did=FCs4BXa4QZwnLZGbcJZUbVI7tDNOzIvGFnhZ4GS1JlFs-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136096-~hmac=5b898637b0c62fae687e1dd5fcf2ae5bf10a9743198357e6c4aeb6e4bda728f7
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="AMAIRA India vs Sri Lanka: 2nd T20I by @rtxcric", HINDI 4K HDR ADSFREE 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live12p-pristine-akt.cdn.hotstar.com/cmaf/live/2024711/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=ns&hdnea=exp=1798137296~acl=/cmaf/live/2024711/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=q7dURIH44hXUGvw1Kb2uwoBt9WdsfxIOdgKHnTZqyaRp-did=4wAHwEuMyjeitJIxg07ZOboWxw8JJqZS4mFI5WJPMh8q-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=6-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136096-~hmac=be2f1d5c599fe7fd8b03fceda9f60303de8f7731c2ac7ff62abfa80f3e4d29f5
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="AMAIRA India vs Sri Lanka: 2nd T20I by @rtxcric", HINDI 4K HDR BACK-UP 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live12p.hotstar.com/cmaf/live/2024711/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=ns&hdnea=exp=1798137299~acl=/cmaf/live/2024711/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=q7dURIH44hXUGvw1Kb2uwoBt9WdsfxIOdgKHnTZqyaRp-did=4wAHwEuMyjeitJIxg07ZOboWxw8JJqZS4mFI5WJPMh8q-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=6-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136099-~hmac=4b66bbf712eae455cc3e301a1318cd89697f18958185c1b5724eca2bbaee5858
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="AMAIRA India vs Sri Lanka: 2nd T20I by @rtxcric", TELUGU 4K SDR BACK-UP 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live14p.hotstar.com/cmaf/live/2024716/inallow-indvssl-2026/tel/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=telugu&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live14p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798137296~acl=/cmaf/live/2024716/inallow-indvssl-2026/tel/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=3MOPpRAbRnYijOE3vRx4119sFYEX0mk9R1f32CL4YvQc-did=pobIRwmOeR9PayPfXuqAIdUMYdaH6QNuOSXtMVG1p0QE-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136096-~hmac=bba1f13879bb014ef9501dab44b709a149b72cb9b7ee4ce3d6df2233f9c54b4f
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="AMAIRA India vs Sri Lanka: 2nd T20I by @rtxcric", BHOJPURI 4K SDR BACK-UP 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live14p.hotstar.com/cmaf/live/2117794/inallow-indvssl-2026/bho/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=bhojpuri&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live14p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798137298~acl=/cmaf/live/2117794/inallow-indvssl-2026/bho/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=VLpkDl4ZPIHHgKLKv04tz2y6dB3wuHhxLlPHLsmn9R8E-did=AyCroh1dmdza3bDkr9NXcFRz4qGdnpeeJSCi7MBCw0bj-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136098-~hmac=65ebb68158d75ec34ea2ba85391d66fb349859026aa0c14a8efde8ec47a99df2
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="AMAIRA India vs Sri Lanka: 2nd T20I by @rtxcric", TAMIL 4K SDR ADSFREE 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live13p-pristine-akt.cdn.hotstar.com/cmaf/live/2024712/inallow-indvssl-2026/tam/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=ns&hdnea=exp=1798137299~acl=/cmaf/live/2024712/inallow-indvssl-2026/tam/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=aCFNJ4fHTruV3GP6VIMZr5NDA0gqExPeocGDjKIQZOpl-did=5ENIr7McuAE4kHNE1yX0sqjDPhTldUascZ0dCNehmGPt-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=7-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136099-~hmac=f7741e1b3c81af0ab4c8e5274c132eb6efb05574b407f739e2459c0db620b991
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="AMAIRA India vs Sri Lanka: 2nd T20I by @rtxcric", TAMIL 4K SDR BACK-UP 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live13p.hotstar.com/cmaf/live/2024712/inallow-indvssl-2026/tam/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=ns&hdnea=exp=1798137302~acl=/cmaf/live/2024712/inallow-indvssl-2026/tam/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=aCFNJ4fHTruV3GP6VIMZr5NDA0gqExPeocGDjKIQZOpl-did=5ENIr7McuAE4kHNE1yX0sqjDPhTldUascZ0dCNehmGPt-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=7-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136102-~hmac=ea14ac1adb77a1ac2c867742a88b3d7198b67fb145f77e1819fde28998bbce87
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="AMAIRA India vs Sri Lanka: 2nd T20I by @rtxcric", KANNADA 4K SDR ADSFREE 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live15p-pristine-akt.cdn.hotstar.com/cmaf/live/2024718/inallow-indvssl-2026/kan/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=ns&hdnea=exp=1798137300~acl=/cmaf/live/2024718/inallow-indvssl-2026/kan/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=EhmxYJgYUNxdaUWiNhq217P7ENcXx3epiNFrgw6MKLTP-did=XVwISpEmb6UOk5kEcgDv7t9F6Bkr0sjKGXaWqWCmGCKh-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136100-~hmac=6c5afdb6c29301e693c85733a16b373745ec50c41fa52ebdd389b8baa1fc2643
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="AMAIRA India vs Sri Lanka: 2nd T20I by @rtxcric", KANNADA 4K SDR BACK-UP 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live15p.hotstar.com/cmaf/live/2024718/inallow-indvssl-2026/kan/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=ns&hdnea=exp=1798137300~acl=/cmaf/live/2024718/inallow-indvssl-2026/kan/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=EhmxYJgYUNxdaUWiNhq217P7ENcXx3epiNFrgw6MKLTP-did=XVwISpEmb6UOk5kEcgDv7t9F6Bkr0sjKGXaWqWCmGCKh-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136100-~hmac=6c5afdb6c29301e693c85733a16b373745ec50c41fa52ebdd389b8baa1fc2643
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="AMAIRA India vs Sri Lanka: 2nd T20I by @rtxcric", BENGALI 4K SDR ADSFREE 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live13p-pristine-akt.cdn.hotstar.com/cmaf/live/2024715/inallow-indvssl-2026/ben/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=bengali&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live13p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798137300~acl=/cmaf/live/2024715/inallow-indvssl-2026/ben/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=O1TXyLkbPlsPDcCmB4NV3Fv0ukQidIbc4362Br7WDX8i-did=FvGVG2XDSvHuMz3IqEIIx9Augq03sLUVnzhYywQx8FFP-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136100-~hmac=fb53bb789582be00fb22c47a54f6c2204e28f8ae43121972de14ec6f46ba540a
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="AMAIRA India vs Sri Lanka: 2nd T20I by @rtxcric", HARYANVI 4K SDR ADSFREE 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live14p-pristine-akt.cdn.hotstar.com/cmaf/live/2024717/inallow-indvssl-2026/har/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=haryanvi&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live14p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798137302~acl=/cmaf/live/2024717/inallow-indvssl-2026/har/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=Tucfr9Q3PrOYVT3Nn0CFgsMXD3lxQmHpakDzsKTvjbxU-did=PZicIEx5Yl5OwVk1PtYe38nE1NK0RIBOrNmdn0Z7GUGc-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=11-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136102-~hmac=0c191ae964ab05740ec68fe263dc283160bc0283de2ba7c78e0237bdb8c336cb
-
-#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="AMAIRA India vs Sri Lanka: 2nd T20I by @rtxcric", HARYANVI 4K SDR BACK-UP 30M
-#HS-CID:1540089749
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
-https://live14p.hotstar.com/cmaf/live/2024717/inallow-indvssl-2026/har/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=haryanvi&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live14p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798137298~acl=/cmaf/live/2024717/inallow-indvssl-2026/har/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=V9yy8xLDLPE8K6lYRoyerz-userid=Tucfr9Q3PrOYVT3Nn0CFgsMXD3lxQmHpakDzsKTvjbxU-did=PZicIEx5Yl5OwVk1PtYe38nE1NK0RIBOrNmdn0Z7GUGc-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=11-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798136098-~hmac=b6f1443050e08ba75e2f915cf4385af252e4edfb62c41a239487ed35bac2a0d6
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)
+https://live13mp.hotstar.com/out/v1/kan/1540082125_kannada_eaa18dac/incagbsgallow-biggboss-kan-2026_hls_unencrypted/master-ap.m3u8?a=ns&hdnea=exp=1798193097~acl=/out/v1/kan/1540082125_kannada_eaa18dac/incagbsgallow-biggboss-kan-2026_hls_unencrypted/**~data=ip=HQK6PxZuwgFDP8dYOR924n-userid=2HQKWx6N1p3sIC2XfH4jCgxpc66p5glqrFYePQbaYoAE-did=4TlDr50qqavlZNG2R1mcXflijgUGHhJrdJxwmW4VE8LM-cc=in-bl=jhs-sp=HotstarBundle-ctype=show_live-de=8-pl=androidtv-ap=24.12.01.1-ut=paid-ttl=1800-type=paid-raf=1798191897-~hmac=43de4e22eaecc8da1b1f74b005afcd1da6f0fd441315c0f39775dcc438b985eb
 # Playlist Name  : primevideo
 # Developer      : MD ANAMUL HOQUE
 # Telegram       : https://t.me/ireentv
 # Website        : https://anamul.pages.dev
 # Channels Amount: 1
 # Live Count     : 1
-# Last Update    : 08:34 AM 25-12-2026 BST
+# Last Update    : 03:36 PM 25-12-2026 BST
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:08:32 AM 25-12-2026
+#LAST_UPDATE:03:32 PM 25-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:0
 #UPCOMING_COUNT:0
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:08:32 AM 25-12-2026
+#LAST_UPDATE:03:32 PM 25-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:0
@@ -3385,8 +3048,8 @@ https://live14p.hotstar.com/cmaf/live/2024717/inallow-indvssl-2026/har/154008974
 #  Developed by: Monirul Islam
 #  Telegram: https://t.me/monirul_Islam_SM
 #  Telegram channel : https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-25 08:37:00 AM (BD Time)
-#  Live Channels Count: 13
+#  Last Updated: 2026-12-25 03:36:45 PM (BD Time)
+#  Live Channels Count: 6
 #=================================
 
 #===== Action & Live Action (1 channels) =====
@@ -3679,7 +3342,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=1669
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1725
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/24hourstv/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/24hourstv/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1735" group-title="Bengali" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV9_Bangla.png",TV9 Bangla
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -3703,7 +3366,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=1977
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=2027
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/raatdinbangla/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/raatdinbangla/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="2184" group-title="Bengali" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/U_Bangla.png",U Bangla
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -4003,7 +3666,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=879
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=887
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/swarshreejio/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/swarshreejio/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="939" group-title="Devotional" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bhaktisagar.png",Bhakti Sagar TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -4045,7 +3708,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=1212
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1224
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/nimbarktv/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/nimbarktv/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1278" group-title="Devotional" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Prarthana_Bhawan.png",Prarthana Bhawan
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -4081,7 +3744,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=1549
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1554
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/sanatan/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/sanatan/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1560" group-title="Devotional" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/35mm.png",35mm
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -4123,7 +3786,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=1885
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1901
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/adhyatmatv/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/adhyatmatv/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1967" group-title="Devotional" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/PMC_Hindi.png",PMC Hindi
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -4203,7 +3866,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=146
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=151
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://times-ott-live.akamaized.net/moviesnow_wv_drm/index.mpd?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://times-ott-live.akamaized.net/moviesnow_wv_drm/index.mpd?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="164" group-title="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Travel_XP_HD.png",Travelxp HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -4341,7 +4004,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=463
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=477
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://times-ott-live.akamaized.net/mnplus_wv_drm/index.mpd?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://times-ott-live.akamaized.net/mnplus_wv_drm/index.mpd?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="479" group-title="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TLCHDEnglish.png",TLC HD English
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -4485,7 +4148,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=876
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=877
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://times-ott-live.akamaized.net/mnxhd_wv_drm/index.mpd?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://times-ott-live.akamaized.net/mnxhd_wv_drm/index.mpd?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="885" group-title="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV_5_Monde.png",TV5 Monde
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -4719,7 +4382,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=1338
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1401
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://times-ott-live.akamaized.net/romedynow_wv_drm/index.mpd?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://times-ott-live.akamaized.net/romedynow_wv_drm/index.mpd?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1405" group-title="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png",NHK World Japan
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -5625,7 +5288,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=1324
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1454
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/shikshatvhd/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/shikshatvhd/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1747" group-title="Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/India_News_Gujarat.png",India News Gujarat
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -6485,7 +6148,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=414
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=441
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/9xjhakaas/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/9xjhakaas/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="442" group-title="Marathi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Zee_24_Taas.png",Zee 24 Taas
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -6599,7 +6262,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=1452
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1972
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/topnewsmarathi/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/topnewsmarathi/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="2424" group-title="Marathi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sun_Marathi.png",Sun Marathi
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -6758,7 +6421,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3267
 # ============================================================
 
 #PLAYLIST:SonyLIV Sports Event Info
-#LAST_UPDATE:08:31 AM 25-12-2026
+#LAST_UPDATE:03:31 PM 25-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:0
@@ -6850,7 +6513,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=715
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=732
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/9xTashan/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/9xTashan/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="742" group-title="Punjabi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/mh1_Music.png",mh1 (Music)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -6886,13 +6549,13 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=946
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=951
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/livesamacharbharat/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/livesamacharbharat/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="952" group-title="Punjabi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/garvgurbani.png",Garv Punjabi Gurbani
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=952
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/garvgurbani/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/garvgurbani/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="959" group-title="Punjabi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/JUSPunjabi.png",JUS PUNJABI HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -7012,7 +6675,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=1871
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=2019
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/globalpunjab/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/globalpunjab/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="2224" group-title="Punjabi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/India_News_Punjab.png",India News Punjab
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -7042,7 +6705,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=2752
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=2754
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/SikhRatnavali/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/SikhRatnavali/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="2778" group-title="Punjabi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Tabbar_Hits.png",Tabbar Hits
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -7080,10 +6743,9 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3043
 #===== SCRIPT BY AMAIRA (1 channels) =====
 #EXTINF:-1 tvg-logo="https://df6d.short.gy/churl2.png" group-title="SCRIPT BY AMAIRA",AMARIA INFO
 https://df6d.short.gy/chuum
-# Playlist generated by live_4k.py
-# Title: India vs Sri Lanka: 2nd T20I
-# Generated: 2026-12-24 23:35:02
-# Mode: LIVE 4K · all-lang · cookie-refresh 6m · health-check 15m · full-extract 60m
+# Playlist generated by live_m3u.py
+# Generated: 2026-12-25 15:04:59
+# Mode: LIVE all-lang · no-dupe · high-bitrate · event-poll 2m · cookie 10m
 
 #===== SONYLIV (22 channels) =====
 #EXTINF:-1 tvg-id="sony-hd" tvg-name="SONY HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_HD.png" tvg-language="Hindi" group-title="SONYLIV",SONY HD
@@ -7737,7 +7399,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=1356
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=11414
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_Tamil_HD/dash/ZEE_Tamil_HD.mpd?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_Tamil_HD/dash/ZEE_Tamil_HD.mpd?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1371" group-title="Tamil" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Colors_Tamil.png",Colors Tamil
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -8333,7 +7995,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=919
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1246
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/headlinestripura/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/headlinestripura/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1431" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/BBC_Hindi.png",BBC News Hindi
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -8351,115 +8013,115 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=1475
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1495
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://nw18live.cdn.jio.com/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://nw18live.cdn.jio.com/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1496" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBC_Awaaz_NW18.png",CNBC Awaaz.
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1496
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://nw18live.cdn.jio.com/bpk-tv/CNBC_Awaaz_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://nw18live.cdn.jio.com/bpk-tv/CNBC_Awaaz_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1497" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBC_Bajar_NW18.png",CNBC Bazaar.
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1497
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://nw18live.cdn.jio.com/bpk-tv/CNBC_Bazaar_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://nw18live.cdn.jio.com/bpk-tv/CNBC_Bazaar_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1498" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN_News18_NW18.png",CNN News18.
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1498
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://nw18live.cdn.jio.com/bpk-tv/CNN_News18_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://nw18live.cdn.jio.com/bpk-tv/CNN_News18_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1499" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18_India_NW18.png",News18 India.
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1499
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://nw18live.cdn.jio.com/bpk-tv/News18_India_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://nw18live.cdn.jio.com/bpk-tv/News18_India_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1500" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18_Urdu_NW18.png",News18 Urdu.
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1500
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://nw18live.cdn.jio.com/bpk-tv/News18_Urdu_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://nw18live.cdn.jio.com/bpk-tv/News18_Urdu_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1501" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18_Punjab_Haryana_HP_NW18.png",News18 Punjab Haryana HP.
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1501
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://nw18live.cdn.jio.com/bpk-tv/News18_Punjab_Haryana_HP_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://nw18live.cdn.jio.com/bpk-tv/News18_Punjab_Haryana_HP_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1502" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18_MP_Chhattisgarh_NW18.png",News18 MP Chhattisgarh.
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1502
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://nw18live.cdn.jio.com/bpk-tv/News18_MP_Chhattisgarh_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://nw18live.cdn.jio.com/bpk-tv/News18_MP_Chhattisgarh_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1503" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18_UP_Uttarakhand_NW18.png",News18 UP Uttarakhand.
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1503
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://nw18live.cdn.jio.com/bpk-tv/News18_UP_Uttarakhand_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://nw18live.cdn.jio.com/bpk-tv/News18_UP_Uttarakhand_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1504" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18_Bihar_Jharkhand_NW18.png",News18 Bihar Jharkhand.
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1504
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://nw18live.cdn.jio.com/bpk-tv/News18_Bihar_Jharkhand_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://nw18live.cdn.jio.com/bpk-tv/News18_Bihar_Jharkhand_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1505" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18_Rajasthan_NW18.png",News18 Rajasthan.
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1505
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://nw18live.cdn.jio.com/bpk-tv/News18_Rajasthan_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://nw18live.cdn.jio.com/bpk-tv/News18_Rajasthan_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1506" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18_Lokmat_NW18.png",News18 Lokmat.
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1506
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://nw18live.cdn.jio.com/bpk-tv/News18_Lokmat_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://nw18live.cdn.jio.com/bpk-tv/News18_Lokmat_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1507" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18_Bangla_NW18.png",News18 Bangla.
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1507
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://nw18live.cdn.jio.com/bpk-tv/News18_Bangla_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://nw18live.cdn.jio.com/bpk-tv/News18_Bangla_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1508" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18_Gujarati_NW18.png",News18 Gujarati.
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1508
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://nw18live.cdn.jio.com/bpk-tv/News18_Gujarati_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://nw18live.cdn.jio.com/bpk-tv/News18_Gujarati_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1509" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18_Kannada_NW18.png",News18 Kannada.
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1509
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://nw18live.cdn.jio.com/bpk-tv/News18_Kannada_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://nw18live.cdn.jio.com/bpk-tv/News18_Kannada_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1510" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18_Odia_NW18.png",News18 Odia.
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1510
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://nw18live.cdn.jio.com/bpk-tv/News18_Odia_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://nw18live.cdn.jio.com/bpk-tv/News18_Odia_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1511" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18_Tamil_Nadu_NW18.png",News18 Tamil Nadu.
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1511
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://nw18live.cdn.jio.com/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://nw18live.cdn.jio.com/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1512" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18_Kerala_NW18.png",News18 Kerala.
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1512
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://nw18live.cdn.jio.com/bpk-tv/News18_Kerala_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://nw18live.cdn.jio.com/bpk-tv/News18_Kerala_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1513" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18_Assam_North_East_NW18.png",News18 Assam North East.
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1513
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://nw18live.cdn.jio.com/bpk-tv/News18_Assam_North_East_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://nw18live.cdn.jio.com/bpk-tv/News18_Assam_North_East_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="1736" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Luxe_TV.png",LUXE TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -8471,25 +8133,25 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=1736
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=2124
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://nw18live.cdn.jio.com/bpk-tv/History_HD_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://nw18live.cdn.jio.com/bpk-tv/History_HD_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="2125" group-title="Unknown" tvg-logo="",CNBC Tv18 Prime HD NW18
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=2125
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://nw18live.cdn.jio.com/bpk-tv/CNBC_Tv18_Prime_HD_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://nw18live.cdn.jio.com/bpk-tv/CNBC_Tv18_Prime_HD_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="2857" group-title="Unknown" tvg-logo="",History TV18 Hindi NW18
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=2857
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://nw18live.cdn.jio.com/bpk-tv/History_TV18_Hindi_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://nw18live.cdn.jio.com/bpk-tv/History_TV18_Hindi_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="2919" group-title="Unknown" tvg-logo="",Firstpost NW18
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=2919
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://nw18live.cdn.jio.com/bpk-tv/Firstpost_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://nw18live.cdn.jio.com/bpk-tv/Firstpost_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3032" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Pogo_Kan.png",Pogo Kannada
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -8525,19 +8187,19 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3036
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3074
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/smrfgn/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/smrfgn/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3075" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/smrbol.png",Shemaroo Bollywood
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3075
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/smrbol/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/smrbol/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3090" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/kbcnews.png",KBC News
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3090
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/kbcnews/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/kbcnews/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3105" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/National_Tv_India.png",National Tv India
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -8549,13 +8211,13 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3105
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3106
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://nw18live.cdn.jio.com/bpk-tv/News18_JKLH_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://nw18live.cdn.jio.com/bpk-tv/News18_JKLH_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3107" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/bhakhtisiri.png",Bhakthi Siri
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3107
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/bhakthisiri/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/bhakthisiri/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3108" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Garvi_Gujarat_Gujarati.png",Garvi Gujarat Gujarati
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -8585,7 +8247,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3155
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3179
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/newsmarathi/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/newsmarathi/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3182" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/AnimalPlanetHDTel.png",Animal Planet HD Telugu
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -8609,7 +8271,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3185
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3201
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/sanatv/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/sanatv/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3223" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SharkTankIndia.png",Shark Tank India S5
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -8621,73 +8283,73 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3223
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3233
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://nw18live.cdn.jio.com/bpk-tv/News18_International_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://nw18live.cdn.jio.com/bpk-tv/News18_International_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3253" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/unmute.png",The Unmute
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3253
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/unmute/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/unmute/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3259" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/p_pktflm.png",Pocket Films
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3259
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/p_pktflm/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/p_pktflm/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3282" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/mahuakhabar.png",Mahua Khabar
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3282
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/mahuakhabar/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/mahuakhabar/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3285" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/naturescape-a003s-dhaka.png",Stingray Naturescape
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3285
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/naturescape-a003s-dhaka/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/naturescape-a003s-dhaka/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3286" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/zenlife-zen001-seoul.png",ZenLIFE by Stingray
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3286
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/zenlife-zen001-seoul/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/zenlife-zen001-seoul/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3287" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/holidayscapes.png",Holidaycapes by Stingray
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3287
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/holidayscapes/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/holidayscapes/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3288" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/cmusic-cme004-dhaka.png",Movie Music by Stingray
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3288
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/cmusic-cme004-dhaka/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/cmusic-cme004-dhaka/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3289" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/qello-qello001-dhaka.png",Qello Concerts by Stingray
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3289
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/qello-qello001-dhaka/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/qello-qello001-dhaka/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3290" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/djazz-djaads-dhaka.png",Stingray Djazz
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3290
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/djazz-djaads-dhaka/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/djazz-djaads-dhaka/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3302" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/tsatnipuna.png",T SAT Nipuna
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3302
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/tsatnipuna/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/tsatnipuna/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3304" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/tsatvidya.png",T SAT Vidya
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3304
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/tsatvidya/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/tsatvidya/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3313" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Love_World.png",LOVEWORLD TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -8699,67 +8361,67 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3313
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3317
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/zillarbarta/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/zillarbarta/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3319" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/zbmusic.png",ZB Music
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3319
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/zbmusic/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/zbmusic/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3320" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/zbbhakti.png",ZB Bhakti
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3320
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/zbbhakti/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/zbbhakti/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3321" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/zbcatun.png",ZB Cartoon
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3321
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/zbcatun/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/zbcatun/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3322" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZBCINEMA.png",ZB Cinema
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3322
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/ZBCINEMA/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZBCINEMA/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3323" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ose-122ads-montreal.png",Stingray The Spa
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3323
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/ose-122ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/ose-122ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3324" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ose-317ads-montreal.png",Stingray Todays K-Pop
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3324
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/ose-317ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/ose-317ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3325" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ose-137ads-montreal.png",Stingray Easy Listening
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3325
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/ose-137ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/ose-137ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3327" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ose-232ads-montreal.png",Stingray 2000s
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3327
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/ose-232ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/ose-232ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3328" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/aagaaztimes.png",Aagaaz Times
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3328
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/aagaaztimes/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/aagaaztimes/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3329" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Mirror_Media.png",Mirror Media
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3329
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/mirrormedia/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/mirrormedia/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3330" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten_News.png",Ten News
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -8771,7 +8433,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3330
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3331
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/sailendar/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/sailendar/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3332" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Awaaz_India_TV.png",Awaaz India TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -8795,37 +8457,37 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3334
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3336
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/blyflx/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/blyflx/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3338" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/blygld.png",NH BollyGold
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3338
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/blygld/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/blygld/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3343" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/blyrag.png",NH BollyRaga
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3343
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/blyrag/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/blyrag/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3345" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/p_supjio.png",Superfine Films
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3345
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/p_supjio/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/p_supjio/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3346" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Yahoo_Finance.png",Yahoo Finance
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3346
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/Yahoo_Finance/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/Yahoo_Finance/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3352" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/janataanews.png",Janataa TV Kannada
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3352
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/janataanews/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/janataanews/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3353" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NE_Bharat24.png",NE Bharat24
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -8843,31 +8505,31 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3354
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3356
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/suriyantvtamil/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/suriyantvtamil/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3357" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/dharshantvtamil.png",Dharsan TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3357
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/dharshantvtamil/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/dharshantvtamil/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3358" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/aanadhamtvtamil.png",Bhagyam TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3358
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/aanadhamtvtamil/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/aanadhamtvtamil/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3359" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/sanaplus.png",Sana Plus
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3359
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/sanaplus/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/sanaplus/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3360" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/subintvtamil.png",Subin TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3360
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/subintvtamil/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/subintvtamil/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3361" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Shri_Shyam_TV.png",Shri Shyam TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -8963,49 +8625,49 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3384
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3386
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/p18news/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/p18news/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3389" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Inwild.png",INWILD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3389
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/Inwild/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/Inwild/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3392" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Intravel.png",INTRAVEL
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3392
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/Intravel/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/Intravel/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3393" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ntvtamil.png",NTC TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3393
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/ntvtamil/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/ntvtamil/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3394" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/suryatvtamil.png",Suriya TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3394
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/suryatvtamil/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/suryatvtamil/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3395" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/aryatvtamil.png",Aaryaa TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3395
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/aryatvtamil/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/aryatvtamil/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3396" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/utvtamil.png",Ultimate TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3396
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/utvtamil/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/utvtamil/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3401" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swastik_Stories.png",Swastik Stories
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3401
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/Swastik_Stories/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/Swastik_Stories/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3402" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DocuBay.png",DocuBay
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -9023,19 +8685,19 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3405
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3406
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/metrotv/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/metrotv/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3409" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/rojatv.png",Roja TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3409
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/rojatv/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/rojatv/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3417" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/rojamovies.png",Roja Movies
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3417
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/rojamovies/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/rojamovies/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3425" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DiscoveryMal.png",Discovery Malayalam
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -9065,19 +8727,19 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3432
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3438
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/nationnews/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/nationnews/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3440" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/npnhm84gz9.png",TOI Global
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3440
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/npnhm84gz9/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/npnhm84gz9/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3443" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/raatdintripura.png",Raatdin Tripura
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3443
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/raatdintripura/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/raatdintripura/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3445" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DiscoveryHDTam.png",Discovery HD Tamil
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -9143,7 +8805,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3457
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3459
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/swastiktv/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/swastiktv/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3460" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/G94News.png",G94 News
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -9179,13 +8841,13 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3464
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3467
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/greengold/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/greengold/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3469" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/nsc9.png",NSC9 News
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3469
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/nsc9/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/nsc9/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3470" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/GTCPunjabi.png",GTC Punjabi
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -9209,25 +8871,25 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3476
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3478
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/ose-101ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/ose-101ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3479" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ose-155ads-montreal.png",Stingray Greatest Hits
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3479
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/ose-155ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/ose-155ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3481" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/cozycafe-400ads_cafe001-tokyo.png",Stingray Cozy Cafe
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3481
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/cozycafe-400ads_cafe001-tokyo/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/cozycafe-400ads_cafe001-tokyo/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3483" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/amarujala.png",Amar Ujala
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3483
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/amarujala/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/amarujala/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3484" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TheHind24News.png",The Hind24 News
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -9257,7 +8919,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3490
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3492
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/alrght/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/alrght/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3493" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ShreeSanatan_TV.png",Shree Sanatan TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -9269,7 +8931,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3493
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3494
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://nw18live.cdn.jio.com/bpk-tv/Kadak_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://nw18live.cdn.jio.com/bpk-tv/Kadak_NW18_MOB/output01/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3497" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/VillageTV.png",Village TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -9299,7 +8961,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3503
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3504
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/rmaxx/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/rmaxx/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3508" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ValamTVDayro.png",Valam TV Dayro
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -9311,7 +8973,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3508
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3518
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/Cine_Jomjomat/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/Cine_Jomjomat/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3519" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ShreeSalangpurDham.png",Shree Salangpur Dham
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -9323,7 +8985,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3519
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3524
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/amg02159c11/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/amg02159c11/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="3526" group-title="Unknown" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/RashtriyaPahal.png",Rashtriya Pahal
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -9335,7 +8997,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3526
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3529
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/4sites/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/4sites/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 #
 # ======= CATEGORY: KIDS =======
 #
@@ -9399,7 +9061,7 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=1252
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=1699
 #EXTVLCOPT:http-user-agent=@allinone_reborn
-https://jiotvmblive.cdn.jio.com/bpk-tv/annnews/HLSPartner/index.m3u8?__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637&__hdnea__=st=1798146007~exp=1798232407~acl=/*~hmac=d24a8db966046b43dea07c048dfe5361b25e05b19a59be71316f85e3df211637
+https://jiotvmblive.cdn.jio.com/bpk-tv/annnews/HLSPartner/index.m3u8?__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a&__hdnea__=st=1798167621~exp=1798254021~acl=/*~hmac=b5ffa5fe522299db86f9a6e395639dc77bf8fc0c20ff5b46f3d0b8eb01c6895a
 
 #EXTINF:-1 tvg-id="2017" group-title="Urdu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Munsif_TV.png",Munsif TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
