@@ -18,7 +18,7 @@ PLAYLISTS = [
     {"name": "LiveEvents",  "icon": "🏏", "url": "https://kliv.in/live-events"}, 
     {"name": "JIOTV++",     "icon": "📡", "url": "https://raw.githubusercontent.com/rampagez71902iygameosoa8/strexyi4897forgamezcarnival/refs/heads/main/playlist.m3u"},
     {"name": "SONY1",       "icon": "📺", "url": "https://sonydismthjgdtarsadfsghdjf.higuifytdrseaw.workers.dev/m3u"},
-    {"name": "JIO-TV",      "icon": "📡", "url": "https://allinonereborn2.online/jiotv-m3u/jtv3889.m3u8"},
+    {"name": "JIO-TV",      "icon": "📡", "url": "https://allinonereborn2.online/jiotv-m3u/jtv2027.m3u8"},
     {"name": "KIDS",         "icon": "📺", "url": "https://pastefy.app/W1p1VecD/raw"},
     {"name": "WowKidz",     "icon": "📡", "url": "https://raw.githubusercontent.com/untitledbds1/My-Playlist-Project-/refs/heads/main/wowkidz.m3u"},
     {"name": "LiveEvents2", "icon": "📺", "url": "https://df6d.short.gy/ccxcvm.m3u"},
